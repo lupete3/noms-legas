@@ -129,6 +129,8 @@ Mkusanyiko wa Pierre Bulambo Lunanga (2004), ulioongezwa na Pierre Matabaro Chub
 |---|---|---|
 | `icon_512.png` | 512 × 512, PNG 32 bits, ≤ 1 Mo | ✅ |
 | `feature_graphic_1024x500.png` | 1024 × 500, PNG 24 bits ou JPEG | ✅ |
-| Captures d'écran téléphone | 2 minimum (8 max), côté court ≥ 320 px | À faire |
+| `screenshots/fr/1-3.png` | Captures téléphone 1080 × 1920 (9:16), 2 à 8 | ✅ fiche française |
+| `screenshots/en/1-3.png` | Mêmes captures, légendes en anglais | ✅ fiche anglaise |
 
-Captures conseillées (sur le téléphone, après installation de l'APK) : accueil avec le nom du jour, recherche, fiche détaillée, image partagée.
+Les captures ont été faites avec `make_screenshots.py` (légende, motif lega, téléphone sans barre d'état). Pour en refaire :
+`python store/make_screenshots.py <dossier des captures brutes> .` (adapter la liste `SHOTS` dans le script).

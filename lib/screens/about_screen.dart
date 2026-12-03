@@ -53,9 +53,9 @@ class AboutScreen extends StatelessWidget {
             SegmentedButton<ThemeMode>(
               showSelectedIcon: false,
               segments: [
-                ButtonSegment(value: ThemeMode.system, label: Text(s.t('themeSystem'))),
-                ButtonSegment(value: ThemeMode.light, label: Text(s.t('themeLight'))),
-                ButtonSegment(value: ThemeMode.dark, label: Text(s.t('themeDark'))),
+                ButtonSegment(value: ThemeMode.system, label: _OneLine(s.t('themeSystem'))),
+                ButtonSegment(value: ThemeMode.light, label: _OneLine(s.t('themeLight'))),
+                ButtonSegment(value: ThemeMode.dark, label: _OneLine(s.t('themeDark'))),
               ],
               selected: {app.themeMode},
               onSelectionChanged: (v) => app.setThemeMode(v.first),
@@ -144,4 +144,14 @@ class _Label extends StatelessWidget {
           color: context.lc.muted,
         ),
       );
+}
+
+/// Libellé de bouton sur une seule ligne : rétrécit au lieu de passer à la ligne.
+class _OneLine extends StatelessWidget {
+  const _OneLine(this.text);
+  final String text;
+
+  @override
+  Widget build(BuildContext context) =>
+      FittedBox(fit: BoxFit.scaleDown, child: Text(text, maxLines: 1, softWrap: false));
 }

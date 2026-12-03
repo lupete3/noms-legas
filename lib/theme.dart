@@ -137,3 +137,28 @@ class CircleDotPainter extends CustomPainter {
   @override
   bool shouldRepaint(CircleDotPainter old) => old.color != color;
 }
+
+/// Un seul motif « cercle et point », centré : la petite marque Kilega.
+class LegaMarkPainter extends CustomPainter {
+  LegaMarkPainter({required this.color});
+
+  final Color color;
+
+  @override
+  void paint(Canvas canvas, Size size) {
+    final center = size.center(Offset.zero);
+    final radius = size.shortestSide / 2 - 1;
+    canvas.drawCircle(
+      center,
+      radius,
+      Paint()
+        ..color = color
+        ..style = PaintingStyle.stroke
+        ..strokeWidth = 1.6,
+    );
+    canvas.drawCircle(center, radius * 0.32, Paint()..color = color);
+  }
+
+  @override
+  bool shouldRepaint(LegaMarkPainter old) => old.color != color;
+}

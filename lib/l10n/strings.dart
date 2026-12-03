@@ -59,7 +59,7 @@ class S {
     },
     'interfaceLanguage': {'fr': 'Langue de l’application', 'sw': 'Lugha ya programu', 'en': 'App language'},
     'theme': {'fr': 'Apparence', 'sw': 'Mwonekano', 'en': 'Appearance'},
-    'themeSystem': {'fr': 'Automatique', 'sw': 'Kiotomatiki', 'en': 'Automatic'},
+    'themeSystem': {'fr': 'Auto', 'sw': 'Kiotomatiki', 'en': 'Auto'},
     'themeLight': {'fr': 'Clair', 'sw': 'Mwanga', 'en': 'Light'},
     'themeDark': {'fr': 'Sombre', 'sw': 'Giza', 'en': 'Dark'},
     'aboutTitle': {'fr': 'Une mémoire vivante', 'sw': 'Kumbukumbu hai', 'en': 'A living memory'},

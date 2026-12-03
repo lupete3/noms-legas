@@ -249,7 +249,7 @@ class _HeroCard extends StatelessWidget {
                       width: 18,
                       height: 18,
                       child: CustomPaint(
-                        painter: CircleDotPainter(color: lc.pending, spacing: 18, radius: 6),
+                        painter: LegaMarkPainter(color: lc.pending),
                       ),
                     ),
                     const SizedBox(width: 8),
