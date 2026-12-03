@@ -56,7 +56,8 @@ Chaque entrée a ce format :
 
 `auto` liste les traductions ajoutées pour compléter le corpus : elles s'affichent avec un point orange « en attente de validation ». Une fois qu'une traduction est validée par le comité, retirez sa langue de `auto`.
 
-## Avant publication
+## Publication Play Store
 
-- Mettre l'e-mail de contact dans `lib/screens/about_screen.dart` (`kContactEmail`).
-- Héberger `privacy_policy.html` (dossier `store/`) et coller son URL dans la Play Console.
+- `store/` : textes de la fiche (FR, EN, SW), questionnaires, icône 512 et bannière 1024 × 500.
+- `docs/privacy_policy.html` : politique de confidentialité, publiée par GitHub Pages à l'adresse
+  https://lupete3.github.io/noms-legas/privacy_policy.html (Settings → Pages → branche `main`, dossier `/docs`).
