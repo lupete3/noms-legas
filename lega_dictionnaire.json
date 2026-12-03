@@ -1,0 +1,8663 @@
+[
+ {
+  "id": 1,
+  "kilega": "Ababili",
+  "fr": "Les deux",
+  "sw": "Wawili",
+  "en": "The two",
+  "note": "Nom donné à des jumeaux ou à une personne née dans une dualité",
+  "proverb": "Bili bisoka tube babili – Mieux vaut être à deux",
+  "type": "nom",
+  "letter": "A",
+  "auto": [
+   "sw",
+   "en"
+  ]
+ },
+ {
+  "id": 2,
+  "kilega": "Abala",
+  "fr": "Le beau",
+  "sw": "Mrembo",
+  "en": "The handsome one",
+  "note": "Homme très beau, admiré",
+  "proverb": "Mutu musoka; mutu wabala – L’homme à la belle allure",
+  "type": "nom",
+  "letter": "A",
+  "auto": [
+   "sw",
+   "en"
+  ]
+ },
+ {
+  "id": 3,
+  "kilega": "Abala-bala",
+  "fr": "Le très beau",
+  "sw": "Mrembo sana",
+  "en": "The very handsome one",
+  "note": "Intensification du précédent (variante emphatique de A bal a)",
+  "proverb": "",
+  "type": "nom",
+  "letter": "A",
+  "auto": [
+   "sw",
+   "en"
+  ]
+ },
+ {
+  "id": 4,
+  "kilega": "Abanga",
+  "fr": "Le craint",
+  "sw": "Anayeogopwa",
+  "en": "The feared one",
+  "note": "Personne redoutée ou respectée",
+  "proverb": "",
+  "type": "nom",
+  "letter": "A",
+  "auto": [
+   "sw",
+   "en"
+  ]
+ },
+ {
+  "id": 5,
+  "kilega": "Abenga / Abenya",
+  "fr": "L’appelant / L’invité",
+  "sw": "Mwenye kuita / mgeni aliyealikwa",
+  "en": "The caller / the invited one",
+  "note": "Celui qui appelle ou celui qui est appelé",
+  "proverb": "",
+  "type": "expression",
+  "letter": "A",
+  "auto": [
+   "sw",
+   "en"
+  ]
+ },
+ {
+  "id": 6,
+  "kilega": "Abitondwa / Abusha",
+  "fr": "La mère de jumeaux",
+  "sw": "Mama wa mapacha",
+  "en": "Mother of twins",
+  "note": "Femme ayant mis au monde des jumeaux",
+  "proverb": "",
+  "type": "expression",
+  "letter": "A",
+  "auto": [
+   "sw",
+   "en"
+  ]
+ },
+ {
+  "id": 7,
+  "kilega": "Akumbu muto wa ilema",
+  "fr": "L’idiot est le petit frère de l’handicapé",
+  "sw": "Mjinga ni mdogo wa mlemavu",
+  "en": "The fool is the younger brother of the disabled",
+  "note": "",
+  "proverb": "",
+  "type": "expression",
+  "letter": "A",
+  "auto": [
+   "sw",
+   "en"
+  ]
+ },
+ {
+  "id": 8,
+  "kilega": "Akyena akyenine batu",
+  "fr": "L’accableur accable les autres",
+  "sw": "Mwenye kulemea huwalemea wengine",
+  "en": "The oppressor burdens others",
+  "note": "",
+  "proverb": "",
+  "type": "expression",
+  "letter": "A",
+  "auto": [
+   "sw",
+   "en"
+  ]
+ },
+ {
+  "id": 9,
+  "kilega": "Ba ulumba",
+  "fr": "Les réputés non gros",
+  "sw": "Wenyi kuvuma siwanene",
+  "en": "Famous but not big",
+  "note": "Nom lié à la modestie ou à la réputation",
+  "proverb": "B’olumba ta banene – La taille ne fait pas l’homme",
+  "type": "nom",
+  "letter": "B",
+  "auto": []
+ },
+ {
+  "id": 10,
+  "kilega": "Babingwa",
+  "fr": "Les réfugiés",
+  "sw": "Wakimbizi",
+  "en": "Refugees",
+  "note": "Nom lié à l’exil, à la précarité ou à la prophétie",
+  "proverb": "",
+  "type": "nom",
+  "letter": "B",
+  "auto": []
+ },
+ {
+  "id": 11,
+  "kilega": "Baganzwa",
+  "fr": "Les comptés",
+  "sw": "Watu waliohesabiwa",
+  "en": "The counted ones",
+  "note": "Nom lié à la reconnaissance ou à l’élection",
+  "proverb": "Bakanjwa bali batubabalwa – Les hommes qui sont comptés",
+  "type": "nom",
+  "letter": "B",
+  "auto": []
+ },
+ {
+  "id": 12,
+  "kilega": "Baiye",
+  "fr": "Celui qui hait",
+  "sw": "Mwenye kuchukia",
+  "en": "The one who hates",
+  "note": "Nom lié à la rivalité ou à la méfiance",
+  "proverb": "Baiye luli luike lwa wausomba, taluna – Celui qui te hait",
+  "type": "nom",
+  "letter": "B",
+  "auto": []
+ },
+ {
+  "id": 13,
+  "kilega": "Balaamo",
+  "fr": "Les décideurs",
+  "sw": "Watu wa shauri",
+  "en": "Decision-makers",
+  "note": "Nom lié à la sagesse collective ou au conseil",
+  "proverb": "Balaamo ibaukikyaka lwango – Les hommes qui décident sont ensemble",
+  "type": "nom",
+  "letter": "B",
+  "auto": []
+ },
+ {
+  "id": 14,
+  "kilega": "Balandilwa",
+  "fr": "Le soupçonné",
+  "sw": "Niliyesingiiwa",
+  "en": "The suspected one",
+  "note": "Nom lié à l’injustice ou à la réputation",
+  "proverb": "Nalandilwa nam’kungya shalimbishe ewe – Soupçonné par une femme non courtisée",
+  "type": "nom",
+  "letter": "B",
+  "auto": []
+ },
+ {
+  "id": 15,
+  "kilega": "Balelwa",
+  "fr": "L’honoré / le protégé",
+  "sw": "Mwenye kuchungwa",
+  "en": "The protected one",
+  "note": "Nom lié à la dignité ou à la protection sociale",
+  "proverb": "Mutu wa lelwa – Celui qui est protégé ou respecté",
+  "type": "nom",
+  "letter": "B",
+  "auto": []
+ },
+ {
+  "id": 16,
+  "kilega": "Balibanga",
+  "fr": "Ceux qui préparent le bouclier",
+  "sw": "Wanaotayarisha ngao",
+  "en": "Shield-makers",
+  "note": "Nom lié à la défense, à la loyauté ou à la guerre",
+  "proverb": "Balibanga bamubakyila ngabo ? – Combien lui préparent un bouclier ?",
+  "type": "nom",
+  "letter": "B",
+  "auto": []
+ },
+ {
+  "id": 17,
+  "kilega": "Balolwa",
+  "fr": "Les agréables à voir",
+  "sw": "Watu wa kuvutia macho",
+  "en": "Pleasing to the eye",
+  "note": "Nom lié à la beauté, à la prestance ou à la joie",
+  "proverb": "Batu balolwa – Les hommes agréables à voir",
+  "type": "nom",
+  "letter": "B",
+  "auto": []
+ },
+ {
+  "id": 18,
+  "kilega": "Balongelwa",
+  "fr": "Les préoccupés",
+  "sw": "Watu wanaoshughulikiwa",
+  "en": "The cared-for ones",
+  "note": "Nom lié à la responsabilité ou à l’autodestruction",
+  "proverb": "Balongelwa bali ilumba... – Ceux dont on se préoccupe détruisent leur avenir",
+  "type": "nom",
+  "letter": "B",
+  "auto": []
+ },
+ {
+  "id": 19,
+  "kilega": "Banamwezi",
+  "fr": "Les voleurs",
+  "sw": "Watu wa wizi",
+  "en": "Thieves",
+  "note": "Nom lié à la perte, au vol ou à la ruse",
+  "proverb": "Banamweshi. Inyako (vol)",
+  "type": "nom",
+  "letter": "B",
+  "auto": []
+ },
+ {
+  "id": 20,
+  "kilega": "Banyakwa",
+  "fr": "Les dépouillés",
+  "sw": "Walioporwa",
+  "en": "The plundered ones",
+  "note": "Nom lié à la vulnérabilité ou à la prophétie",
+  "proverb": "Biashinda banyakwa ninyu muanyakwa – Après eux, vous serez aussi dépouillés",
+  "type": "nom",
+  "letter": "B",
+  "auto": []
+ },
+ {
+  "id": 21,
+  "kilega": "Basambila",
+  "fr": "Les unis",
+  "sw": "Walioungana",
+  "en": "The united ones",
+  "note": "Nom lié à l’unité, à la fraternité ou à la solidarité",
+  "proverb": "Bashu tuli batubasamba – Nous sommes unis en tout",
+  "type": "nom",
+  "letter": "B",
+  "auto": []
+ },
+ {
+  "id": 22,
+  "kilega": "Basikungoma",
+  "fr": "Absents du tambour",
+  "sw": "Wasiokuwa penyengoma",
+  "en": "Absent from the drum",
+  "note": "Nom lié à la distance critique ou à l’écoute",
+  "proverb": "Basikungoma ibikyishingwa mabongebonge – Ceux qui sont absents entendent mieux",
+  "type": "nom",
+  "letter": "B",
+  "auto": []
+ },
+ {
+  "id": 23,
+  "kilega": "Basilwango",
+  "fr": "Ceux sans conseil",
+  "sw": "Wasiokuwa na shauri",
+  "en": "Without counsel",
+  "note": "Nom lié à l’égarement ou à l’individualisme",
+  "proverb": "Basililwango... – Ceux qui ne tiennent pas conseil se trompent",
+  "type": "nom",
+  "letter": "B",
+  "auto": []
+ },
+ {
+  "id": 24,
+  "kilega": "Basubi",
+  "fr": "Le puîné remplaçant l’aîné",
+  "sw": "Mdogo aliyerithi",
+  "en": "The younger",
+  "note": "Nom lié à la succession ou au deuil",
+  "proverb": "Basubi asubila muiwela i’a munâke – Celui qui prend la place de l’aîné décédé",
+  "type": "nom",
+  "letter": "B",
+  "auto": []
+ },
+ {
+  "id": 25,
+  "kilega": "Basunga",
+  "fr": "Les conseillers divergents",
+  "sw": "Wanaosema tofauti",
+  "en": "Divergent counselors",
+  "note": "Nom lié à la diversité d’opinion ou au débat",
+  "proverb": "Basunga milomo tabatende bimo – Ceux qui tiennent conseil ne disent pas la même chose",
+  "type": "nom",
+  "letter": "B",
+  "auto": []
+ },
+ {
+  "id": 26,
+  "kilega": "Batenganya",
+  "fr": "Le perturbateur / haï",
+  "sw": "Mchokozi / mwenye kuchukiwa",
+  "en": "Troublemaker / hated one",
+  "note": "Nom lié au conflit ou à l’exclusion",
+  "proverb": "Mutu wa kutikisatikisa wengine – Celui qui bouscule les autres",
+  "type": "nom",
+  "letter": "B",
+  "auto": []
+ },
+ {
+  "id": 27,
+  "kilega": "Bazika",
+  "fr": "Les endeuillés fréquents",
+  "sw": "Watu wa misiba",
+  "en": "The bereaved ones",
+  "note": "Nom lié à la souffrance ou à la résilience",
+  "proverb": "Bashia bâli batubanyoka m’shio – Ceux frappés régulièrement par le deuil",
+  "type": "nom",
+  "letter": "B",
+  "auto": []
+ },
+ {
+  "id": 28,
+  "kilega": "Belya",
+  "fr": "Les insatiables",
+  "sw": "Wasiotosheka",
+  "en": "The insatiable ones",
+  "note": "Nom lié à la cruauté ou à l’avidité",
+  "proverb": "Wanaokula watoto wa wengine, hawatosheki – Ceux qui tuent les enfants des autres ne sont jamais rassasiés",
+  "type": "nom",
+  "letter": "B",
+  "auto": []
+ },
+ {
+  "id": 29,
+  "kilega": "Bendanampene",
+  "fr": "Ceux qui partagent la chèvre",
+  "sw": "Wanaogawa mbuzi",
+  "en": "Goat-sharers",
+  "note": "Solidarité, connaissance intime",
+  "proverb": "",
+  "type": "nom",
+  "letter": "B",
+  "auto": []
+ },
+ {
+  "id": 30,
+  "kilega": "Bengana",
+  "fr": "Ceux qui ne construisent pas ensemble",
+  "sw": "Wasiojenga pamoja",
+  "en": "Those who don’t build together",
+  "note": "Désunion, ignorance mutuelle",
+  "proverb": "",
+  "type": "nom",
+  "letter": "B",
+  "auto": []
+ },
+ {
+  "id": 31,
+  "kilega": "Betembula",
+  "fr": "Ceux qui ignorent les habitudes",
+  "sw": "Wasiojua tabia",
+  "en": "Unfamiliar with customs",
+  "note": "Manque de transmission culturelle",
+  "proverb": "",
+  "type": "nom",
+  "letter": "B",
+  "auto": []
+ },
+ {
+  "id": 32,
+  "kilega": "Bêne",
+  "fr": "L’homme d’autrui",
+  "sw": "Mtu wa jamii",
+  "en": "Man of the people",
+  "note": "Valeur sociale, appartenance",
+  "proverb": "",
+  "type": "nom",
+  "letter": "B",
+  "auto": []
+ },
+ {
+  "id": 33,
+  "kilega": "Biaba",
+  "fr": "Ignorance des événements familiaux",
+  "sw": "Kutokujua yatakayokuja",
+  "en": "Unawareness of family events",
+  "note": "Incertitude, mystère familial",
+  "proverb": "",
+  "type": "nom",
+  "letter": "B",
+  "auto": []
+ },
+ {
+  "id": 34,
+  "kilega": "Biangwa",
+  "fr": "Nourriture présentée au chef",
+  "sw": "Chakula cha heshima",
+  "en": "Food for the chief",
+  "note": "Respect, protocole coutumier",
+  "proverb": "",
+  "type": "nom",
+  "letter": "B",
+  "auto": []
+ },
+ {
+  "id": 35,
+  "kilega": "Bililo",
+  "fr": "Larmes",
+  "sw": "Machozi",
+  "en": "Tears",
+  "note": "Douleur, deuil, purification",
+  "proverb": "",
+  "type": "nom",
+  "letter": "B",
+  "auto": []
+ },
+ {
+  "id": 36,
+  "kilega": "Bilinganya",
+  "fr": "Pensées divergentes",
+  "sw": "Mawazo tofauti",
+  "en": "Conflicting thoughts",
+  "note": "Dualité corps / esprit",
+  "proverb": "",
+  "type": "nom",
+  "letter": "B",
+  "auto": []
+ },
+ {
+  "id": 37,
+  "kilega": "Bilola",
+  "fr": "Regarder sans parler",
+  "sw": "Kuangalia bila kusema",
+  "en": "Silent observer",
+  "note": "Discrétion, sagesse silencieuse",
+  "proverb": "",
+  "type": "nom",
+  "letter": "B",
+  "auto": []
+ },
+ {
+  "id": 38,
+  "kilega": "Bisobekwa",
+  "fr": "S’intégrer sans être aimé",
+  "sw": "Kujingiza bila kupendwa",
+  "en": "Unwelcome d joiner",
+  "note": "Exclusion, solitude sociale",
+  "proverb": "",
+  "type": "nom",
+  "letter": "B",
+  "auto": []
+ },
+ {
+  "id": 39,
+  "kilega": "Bisoshi",
+  "fr": "Fille de tel",
+  "sw": "Binti wa fulani",
+  "en": "Daughter of so-and-so",
+  "note": "Identité familiale",
+  "proverb": "",
+  "type": "nom",
+  "letter": "B",
+  "auto": []
+ },
+ {
+  "id": 40,
+  "kilega": "Bisungwa",
+  "fr": "Ce qu’on dit de quelqu’un",
+  "sw": "Maneno ya mtu",
+  "en": "What is said about someone",
+  "note": "Réputation, vérité sociale",
+  "proverb": "",
+  "type": "nom",
+  "letter": "B",
+  "auto": []
+ },
+ {
+  "id": 41,
+  "kilega": "Bitangalo",
+  "fr": "Merveilles",
+  "sw": "Maajabu",
+  "en": "Wonders",
+  "note": "Miracle, naissance inattendue",
+  "proverb": "",
+  "type": "nom",
+  "letter": "B",
+  "auto": []
+ },
+ {
+  "id": 42,
+  "kilega": "Bitembû",
+  "fr": "Rejeton de canne à sucre",
+  "sw": "Chipukizi cha muwa",
+  "en": "Sugarcane shoot",
+  "note": "Descendance, douceur",
+  "proverb": "",
+  "type": "nom",
+  "letter": "B",
+  "auto": []
+ },
+ {
+  "id": 43,
+  "kilega": "Bitendanwa",
+  "fr": "Fille de tel",
+  "sw": "Mtoto wa fulani",
+  "en": "Child of so-and-so",
+  "note": "Lignée, reconnaissance",
+  "proverb": "",
+  "type": "nom",
+  "letter": "B",
+  "auto": []
+ },
+ {
+  "id": 44,
+  "kilega": "Bitondo",
+  "fr": "Problèmes / paroles répétées",
+  "sw": "Maneno / matatizo",
+  "en": "Repeated words / troubles",
+  "note": "Polyvalence du mot, fatigue sociale",
+  "proverb": "",
+  "type": "nom",
+  "letter": "B",
+  "auto": []
+ },
+ {
+  "id": 45,
+  "kilega": "Bituku",
+  "fr": "Douceur",
+  "sw": "Upole",
+  "en": "Gentleness",
+  "note": "Caractère paisible",
+  "proverb": "",
+  "type": "nom",
+  "letter": "B",
+  "auto": []
+ },
+ {
+  "id": 46,
+  "kilega": "Bongwa",
+  "fr": "Regret / haine",
+  "sw": "Huzuni / chuki",
+  "en": "Regret / hatred",
+  "note": "Émotions négatives",
+  "proverb": "",
+  "type": "nom",
+  "letter": "B",
+  "auto": []
+ },
+ {
+  "id": 47,
+  "kilega": "Bose",
+  "fr": "Tous sont enfants / hommes",
+  "sw": "Wote ni watoto / watu",
+  "en": "All are children / people",
+  "note": "Égalité, inclusion",
+  "proverb": "",
+  "type": "nom",
+  "letter": "B",
+  "auto": []
+ },
+ {
+  "id": 48,
+  "kilega": "Buaba",
+  "fr": "L’avenir incertain",
+  "sw": "Yatakayokuj a hayajulikane",
+  "en": "Uncertain future",
+  "note": "Destin, confiance",
+  "proverb": "",
+  "type": "nom",
+  "letter": "B",
+  "auto": []
+ },
+ {
+  "id": 49,
+  "kilega": "Bubala",
+  "fr": "Enfant né dans la pauvreté",
+  "sw": "Mtoto wa umaskini",
+  "en": "Child of poverty",
+  "note": "Humilité, espérance",
+  "proverb": "",
+  "type": "nom",
+  "letter": "B",
+  "auto": []
+ },
+ {
+  "id": 50,
+  "kilega": "Bugoma",
+  "fr": "Petit tambour / forêt",
+  "sw": "Ngoma ndogo / msitu",
+  "en": "Small drum / forest",
+  "note": "de nature sacrée",
+  "proverb": "",
+  "type": "nom",
+  "letter": "B",
+  "auto": [
+   "sw"
+  ]
+ },
+ {
+  "id": 51,
+  "kilega": "Bugumba",
+  "fr": "Stérilité",
+  "sw": "Utasa",
+  "en": "Sterility",
+  "note": "Espoir, renaissance après l’épreuve",
+  "proverb": "",
+  "type": "nom",
+  "letter": "B",
+  "auto": [
+   "sw"
+  ]
+ },
+ {
+  "id": 52,
+  "kilega": "Bukanga",
+  "fr": "L’arbre du père",
+  "sw": "Mti wa baba",
+  "en": "Father’s tree",
+  "note": "Héritage, transmission",
+  "proverb": "",
+  "type": "nom",
+  "letter": "B",
+  "auto": [
+   "sw"
+  ]
+ },
+ {
+  "id": 53,
+  "kilega": "Bukangula",
+  "fr": "L’ennemi ne rend pas le bien",
+  "sw": "Adui hafanyi wema",
+  "en": "Enemy does no good",
+  "note": "Méfiance, sagesse sociale",
+  "proverb": "",
+  "type": "nom",
+  "letter": "B",
+  "auto": [
+   "sw"
+  ]
+ },
+ {
+  "id": 54,
+  "kilega": "Bukayu",
+  "fr": "Enfant né dans la pauvreté",
+  "sw": "Mtoto wa umaskini",
+  "en": "Child of poverty",
+  "note": "Humilité, espérance",
+  "proverb": "",
+  "type": "nom",
+  "letter": "B",
+  "auto": [
+   "sw"
+  ]
+ },
+ {
+  "id": 55,
+  "kilega": "Bukene",
+  "fr": "Négligence",
+  "sw": "Uzembe",
+  "en": "Negligence",
+  "note": "Manque de soin, insouciance",
+  "proverb": "",
+  "type": "nom",
+  "letter": "B",
+  "auto": [
+   "sw"
+  ]
+ },
+ {
+  "id": 56,
+  "kilega": "Bukeshi",
+  "fr": "Malignité / ruse",
+  "sw": "Ujanja / hila",
+  "en": "Cleverness / cunning",
+  "note": "Intelligence, prudence ou manipulation",
+  "proverb": "",
+  "type": "nom",
+  "letter": "B",
+  "auto": [
+   "sw"
+  ]
+ },
+ {
+  "id": 57,
+  "kilega": "Bukome",
+  "fr": "Habitude irréversible",
+  "sw": "Tabia isiyobadilika",
+  "en": "Unchangeable habit",
+  "note": "Nature profonde, fatalité",
+  "proverb": "",
+  "type": "nom",
+  "letter": "B",
+  "auto": [
+   "sw"
+  ]
+ },
+ {
+  "id": 58,
+  "kilega": "Bulabula",
+  "fr": "Homme complet",
+  "sw": "Mtu kamili",
+  "en": "Complete man",
+  "note": "Intégrité, plénitude",
+  "proverb": "",
+  "type": "nom",
+  "letter": "B",
+  "auto": [
+   "sw"
+  ]
+ },
+ {
+  "id": 59,
+  "kilega": "Bulambo",
+  "fr": "Prairie brûlée qui reverdit",
+  "sw": "Nyika iliyoungua inayochipuka tena",
+  "en": "Burnt field that regrows",
+  "note": "Résilience, renaissance",
+  "proverb": "",
+  "type": "nom",
+  "letter": "B",
+  "auto": [
+   "sw"
+  ]
+ },
+ {
+  "id": 60,
+  "kilega": "Bulande",
+  "fr": "Aiguillon de l’abeille",
+  "sw": "Mwiba wa nyuki",
+  "en": "Bee’s sting",
+  "note": "Douleur, défense naturelle",
+  "proverb": "",
+  "type": "nom",
+  "letter": "B",
+  "auto": [
+   "sw"
+  ]
+ },
+ {
+  "id": 61,
+  "kilega": "Bumona",
+  "fr": "Ce que j’ai vu n’est pas connu",
+  "sw": "Nilichoona hakijulikani",
+  "en": "What I saw is unknown",
+  "note": "Révélation, mystère",
+  "proverb": "",
+  "type": "nom",
+  "letter": "B",
+  "auto": [
+   "sw"
+  ]
+ },
+ {
+  "id": 62,
+  "kilega": "Bungilila",
+  "fr": "Grandir orphelin",
+  "sw": "Kukua ukiwa yatima",
+  "en": "Growing up orphaned",
+  "note": "Résilience, solitude, force intérieure",
+  "proverb": "",
+  "type": "nom",
+  "letter": "B",
+  "auto": [
+   "sw"
+  ]
+ },
+ {
+  "id": 63,
+  "kilega": "Buninga",
+  "fr": "État d’orphelin",
+  "sw": "Uyatima",
+  "en": "Orphanhood",
+  "note": "Compassion, vulnérabilité",
+  "proverb": "",
+  "type": "nom",
+  "letter": "B",
+  "auto": [
+   "sw",
+   "en"
+  ]
+ },
+ {
+  "id": 64,
+  "kilega": "Bunyemu",
+  "fr": "Honneur",
+  "sw": "Heshima",
+  "en": "Honor",
+  "note": "Dignité, respect social",
+  "proverb": "",
+  "type": "nom",
+  "letter": "B",
+  "auto": [
+   "sw"
+  ]
+ },
+ {
+  "id": 65,
+  "kilega": "Busambu",
+  "fr": "Homme désordonné",
+  "sw": "Mtu asiye na mpangilio",
+  "en": "Disordered man",
+  "note": "Instabilité, manque de maîtrise",
+  "proverb": "",
+  "type": "nom",
+  "letter": "B",
+  "auto": [
+   "sw"
+  ]
+ },
+ {
+  "id": 66,
+  "kilega": "Bushunde",
+  "fr": "Homme très riche",
+  "sw": "Tajiri mkubwa",
+  "en": "Wealthy man",
+  "note": "Abondance, responsabilité",
+  "proverb": "",
+  "type": "nom",
+  "letter": "B",
+  "auto": [
+   "sw"
+  ]
+ },
+ {
+  "id": 67,
+  "kilega": "Butikima",
+  "fr": "Règne éphémère",
+  "sw": "Utawala wa muda mfupi",
+  "en": "Short-lived reign",
+  "note": "Fragilité du pouvoir",
+  "proverb": "",
+  "type": "nom",
+  "letter": "B",
+  "auto": [
+   "sw"
+  ]
+ },
+ {
+  "id": 68,
+  "kilega": "Butunga",
+  "fr": "Sauver son corps",
+  "sw": "Okoa mwili wako",
+  "en": "Save your body",
+  "note": "Priorité à la vie, sagesse",
+  "proverb": "",
+  "type": "nom",
+  "letter": "B",
+  "auto": [
+   "sw"
+  ]
+ },
+ {
+  "id": 69,
+  "kilega": "Buulangwa",
+  "fr": "L’ivrognerie ne se cache pas",
+  "sw": "Ulevi haijifichi",
+  "en": "Drunkenness is not hidden",
+  "note": "Vice visible, perte de contrôle",
+  "proverb": "",
+  "type": "nom",
+  "letter": "B",
+  "auto": []
+ },
+ {
+  "id": 70,
+  "kilega": "Bûmbwa",
+  "fr": "Enfant né pendant la promotion d’un chef",
+  "sw": "Mtoto aliyezaliwa wakati wa kupandishwa cheo kwa mwami",
+  "en": "Child born during leadership",
+  "note": "Destin royal, bénédiction coutumière",
+  "proverb": "",
+  "type": "nom",
+  "letter": "B",
+  "auto": [
+   "sw"
+  ]
+ },
+ {
+  "id": 71,
+  "kilega": "Bwabula",
+  "fr": "Suivre les ancêtres",
+  "sw": "Kufuata mababu",
+  "en": "Follow the ancestors",
+  "note": "Tradition, respect des anciens",
+  "proverb": "",
+  "type": "nom",
+  "letter": "B",
+  "auto": []
+ },
+ {
+  "id": 72,
+  "kilega": "Bwato",
+  "fr": "L’enfant est comme une pirogue",
+  "sw": "Mtoto ni kamatumbwi",
+  "en": "Child is like a canoe",
+  "note": "Éducation, transmission",
+  "proverb": "",
+  "type": "nom",
+  "letter": "B",
+  "auto": []
+ },
+ {
+  "id": 73,
+  "kilega": "Bwâmi",
+  "fr": "Enfant né pendant l’installation d’un chef",
+  "sw": "Mtoto wa kusimikwa kwa mwami",
+  "en": "Child born during an enthronement",
+  "note": "Destin royal, bénédiction coutumière",
+  "proverb": "",
+  "type": "nom",
+  "letter": "B",
+  "auto": []
+ },
+ {
+  "id": 74,
+  "kilega": "Bwobâ",
+  "fr": "L’enfant que tu formes te portera",
+  "sw": "Mtoto utakayemlea atakubeba",
+  "en": "The child you shape will carry you",
+  "note": "Responsabilité parentale",
+  "proverb": "",
+  "type": "nom",
+  "letter": "B",
+  "auto": []
+ },
+ {
+  "id": 75,
+  "kilega": "Bya-Ômbe",
+  "fr": "Pensée divine inconnue",
+  "sw": "Mawazo ya Mungu hayajulikani",
+  "en": "God’s thoughts are unknowable",
+  "note": "",
+  "proverb": "",
+  "type": "nom",
+  "letter": "B",
+  "auto": []
+ },
+ {
+  "id": 76,
+  "kilega": "Byabele",
+  "fr": "Événements imprévus",
+  "sw": "Matukio yasiyotarajiwa",
+  "en": "Unexpected events",
+  "note": "Surprise, destin",
+  "proverb": "",
+  "type": "nom",
+  "letter": "B",
+  "auto": []
+ },
+ {
+  "id": 77,
+  "kilega": "Byabula",
+  "fr": "Ce qui manque / absence",
+  "sw": "Kitu kilichokosekana",
+  "en": "What is missing",
+  "note": "Manque, recherche, nostalgie",
+  "proverb": "",
+  "type": "nom",
+  "letter": "B",
+  "auto": []
+ },
+ {
+  "id": 78,
+  "kilega": "Byakilongo",
+  "fr": "Problèmes familiaux",
+  "sw": "Matatizo yakifamilia",
+  "en": "Family problems",
+  "note": "Complexité des liens familiaux",
+  "proverb": "",
+  "type": "nom",
+  "letter": "B",
+  "auto": []
+ },
+ {
+  "id": 79,
+  "kilega": "Byakubusho",
+  "fr": "Avenir inconnu",
+  "sw": "Yatakayokuja hayajulikani",
+  "en": "Unknown future",
+  "note": "Mystère, incertitude",
+  "proverb": "",
+  "type": "nom",
+  "letter": "B",
+  "auto": []
+ },
+ {
+  "id": 80,
+  "kilega": "Byakumbele",
+  "fr": "Dot issue du commerce",
+  "sw": "Mahari ya biashara",
+  "en": "Bride wealth from trade",
+  "note": "Mariage, richesse acquise",
+  "proverb": "",
+  "type": "nom",
+  "letter": "B",
+  "auto": []
+ },
+ {
+  "id": 81,
+  "kilega": "Byakusaka",
+  "fr": "Dot non productive",
+  "sw": "Mahari isiyozalisha",
+  "en": "Unfruitful bride wealth",
+  "note": "Perte, désillusion",
+  "proverb": "",
+  "type": "nom",
+  "letter": "B",
+  "auto": []
+ },
+ {
+  "id": 82,
+  "kilega": "Byalubi",
+  "fr": "Nourriture du léopard dévorée par le loup",
+  "sw": "Chakula cha chui kiliwa na mbwa mwitu",
+  "en": "Leopard’s food eaten by the wolf",
+  "note": "Méchanceté, injustice",
+  "proverb": "",
+  "type": "nom",
+  "letter": "B",
+  "auto": []
+ },
+ {
+  "id": 83,
+  "kilega": "Byangoyi",
+  "fr": "Cruauté / méchanceté",
+  "sw": "Ukali / uovu",
+  "en": "Wickedness",
+  "note": "",
+  "proverb": "",
+  "type": "nom",
+  "letter": "B",
+  "auto": []
+ },
+ {
+  "id": 84,
+  "kilega": "Byaômbe",
+  "fr": "Tout appartient à Dieu",
+  "sw": "Vyote ni vya Mungu",
+  "en": "All belongs to God",
+  "note": "Création divine, humilité",
+  "proverb": "",
+  "type": "nom",
+  "letter": "B",
+  "auto": []
+ },
+ {
+  "id": 85,
+  "kilega": "Byato",
+  "fr": "Ce qui est porté aux pieds",
+  "sw": "Viatu / kitu cha chini",
+  "en": "Footwear / base",
+  "note": "Fondation, marche, mission",
+  "proverb": "",
+  "type": "nom",
+  "letter": "B",
+  "auto": []
+ },
+ {
+  "id": 86,
+  "kilega": "Byeka",
+  "fr": "Ce que le cœur supporte, le dos ne peut porter",
+  "sw": "Moyo unabeba kitu mgongo hawezi",
+  "en": "What the heart bears, the back cannot",
+  "note": "Poids émotionnel, souffrance intérieure",
+  "proverb": "",
+  "type": "nom",
+  "letter": "B",
+  "auto": []
+ },
+ {
+  "id": 87,
+  "kilega": "Byemba",
+  "fr": "La renommée peut tuer",
+  "sw": "Sifa inaweza kuua",
+  "en": "Fame can kill",
+  "note": "Vanité, danger de la gloire",
+  "proverb": "",
+  "type": "nom",
+  "letter": "B",
+  "auto": []
+ },
+ {
+  "id": 88,
+  "kilega": "Byenda",
+  "fr": "L’évolution n’est pas la fin",
+  "sw": "Maendeleo si mwisho",
+  "en": "Progress is not the end",
+  "note": "Santé, transformation continue",
+  "proverb": "",
+  "type": "nom",
+  "letter": "B",
+  "auto": []
+ },
+ {
+  "id": 89,
+  "kilega": "Byoko",
+  "fr": "Support du bananier",
+  "sw": "Nguzo ya mgomba",
+  "en": "Banana stem support",
+  "note": "Soutien, stabilité, fondation",
+  "proverb": "",
+  "type": "nom",
+  "letter": "B",
+  "auto": []
+ },
+ {
+  "id": 90,
+  "kilega": "Byombo",
+  "fr": "Ce qui est caché ou enveloppé",
+  "sw": "Kitu kilichofunikwa",
+  "en": "Hidden or wrapped thing",
+  "note": "Mystère, secret, protection",
+  "proverb": "",
+  "type": "nom",
+  "letter": "B",
+  "auto": []
+ },
+ {
+  "id": 91,
+  "kilega": "Byondwa",
+  "fr": "Ce qui est retiré ou enlevé",
+  "sw": "Kitu kilichoondolewa",
+  "en": "Removed or taken away",
+  "note": "Perte, détachement, purification",
+  "proverb": "",
+  "type": "nom",
+  "letter": "B",
+  "auto": []
+ },
+ {
+  "id": 92,
+  "kilega": "Byoya",
+  "fr": "Plume / légèreté",
+  "sw": "Unyoya",
+  "en": "Feather / lightness",
+  "note": "Fragilité, douceur, spiritualité",
+  "proverb": "",
+  "type": "nom",
+  "letter": "B",
+  "auto": []
+ },
+ {
+  "id": 93,
+  "kilega": "Cha-mulungu",
+  "fr": "Village de Dieu",
+  "sw": "Mji wa Mungu",
+  "en": "Village of God",
+  "note": "Apparence trompeuse, précarité cachée",
+  "proverb": "",
+  "type": "nom",
+  "letter": "C",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 94,
+  "kilega": "Chapunda",
+  "fr": "Nom de lieu",
+  "sw": "Jina la mji",
+  "en": "Place name",
+  "note": "Toponyme, mémoire géographique",
+  "proverb": "",
+  "type": "nom",
+  "letter": "C",
+  "auto": []
+ },
+ {
+  "id": 95,
+  "kilega": "Chungula",
+  "fr": "Envahi par le deuil",
+  "sw": "Kushambuliwa na kifo",
+  "en": "Overwhelmed by grief",
+  "note": "Douleur, perte, fatalité",
+  "proverb": "",
+  "type": "nom",
+  "letter": "C",
+  "auto": []
+ },
+ {
+  "id": 96,
+  "kilega": "Chuwa",
+  "fr": "Chose incomplète ou fragile",
+  "sw": "Kitu kisichokamilika",
+  "en": "Incomplete or fragile thing",
+  "note": "Fragilité, imperfection humaine",
+  "proverb": "",
+  "type": "nom",
+  "letter": "C",
+  "auto": []
+ },
+ {
+  "id": 97,
+  "kilega": "I'abangwa",
+  "fr": "Collier bien orné",
+  "sw": "Buchanga nzuri",
+  "en": "Beautiful necklace",
+  "note": "Beauté, parure, valeur",
+  "proverb": "",
+  "type": "nom",
+  "letter": "I",
+  "auto": []
+ },
+ {
+  "id": 98,
+  "kilega": "I'ausha",
+  "fr": "Éducateur d’enfants",
+  "sw": "Mwenye kukomaza watoto",
+  "en": "Child nurture r",
+  "note": "Transmission, éducation",
+  "proverb": "",
+  "type": "nom",
+  "letter": "I",
+  "auto": []
+ },
+ {
+  "id": 99,
+  "kilega": "I'etê",
+  "fr": "Ce que plusieurs portent est léger",
+  "sw": "Kitu kinachobebwa na wengi si nzito",
+  "en": "Shared burden is lighter",
+  "note": "Solidarité, entraide",
+  "proverb": "",
+  "type": "nom",
+  "letter": "I",
+  "auto": []
+ },
+ {
+  "id": 100,
+  "kilega": "Ibungu",
+  "fr": "Champ mal brûlé",
+  "sw": "Shamba halikuungua vizuri",
+  "en": "Poorly burned field",
+  "note": "Travail incomplet, négligence",
+  "proverb": "",
+  "type": "nom",
+  "letter": "I",
+  "auto": []
+ },
+ {
+  "id": 101,
+  "kilega": "Igilima",
+  "fr": "Frère comme serpent, difficile à chasser",
+  "sw": "Ndugu kama nyoka, kuwindwa ni woga",
+  "en": "Brother like a snake, hard to hunt",
+  "note": "Trahison, peur familiale",
+  "proverb": "",
+  "type": "nom",
+  "letter": "I",
+  "auto": []
+ },
+ {
+  "id": 102,
+  "kilega": "Igomokelo",
+  "fr": "Héritier",
+  "sw": "Mrithi",
+  "en": "Heir",
+  "note": "Transmission, filiation",
+  "proverb": "",
+  "type": "nom",
+  "letter": "I",
+  "auto": []
+ },
+ {
+  "id": 103,
+  "kilega": "Igunzi",
+  "fr": "Mépriser l’herbe, être mouillé",
+  "sw": "Kudharau majani, kulowa",
+  "en": "Scorn the grass, get wet",
+  "note": "Humilité, prudence",
+  "proverb": "",
+  "type": "nom",
+  "letter": "I",
+  "auto": []
+ },
+ {
+  "id": 104,
+  "kilega": "Ikangamino",
+  "fr": "Enfant avec père ne décide pas seul",
+  "sw": "Mtoto mwenye baba hawezi kuamua peke yake",
+  "en": "Child with father doesn’t act alone",
+  "note": "Conseil, autorité paternelle",
+  "proverb": "",
+  "type": "nom",
+  "letter": "I",
+  "auto": []
+ },
+ {
+  "id": 105,
+  "kilega": "Ikombe",
+  "fr": "Chèvre grise détestée / femme préférée",
+  "sw": "Mbuzi ya majivu / kipenzi",
+  "en": "Ash-colored goat / favorite wife",
+  "note": "Préférence, rejet, réputation",
+  "proverb": "",
+  "type": "nom",
+  "letter": "I",
+  "auto": []
+ },
+ {
+  "id": 106,
+  "kilega": "Ilanga / Ilangi",
+  "fr": "Mauvaise réputation attribuée",
+  "sw": "Sifa mbaya",
+  "en": "Bad reputation",
+  "note": "Image sociale, injustice",
+  "proverb": "",
+  "type": "expression",
+  "letter": "I",
+  "auto": []
+ },
+ {
+  "id": 107,
+  "kilega": "Ililwa",
+  "fr": "Enfant désiré",
+  "sw": "Mtoto aliyetamaniwa",
+  "en": "Desired child",
+  "note": "",
+  "proverb": "",
+  "type": "nom",
+  "letter": "I",
+  "auto": [
+   "sw"
+  ]
+ },
+ {
+  "id": 108,
+  "kilega": "Ilimbo",
+  "fr": "Lieu d’où vient la guerre",
+  "sw": "Mahali pa vita",
+  "en": "Place of war origin",
+  "note": "Conflit, imprévisibilité",
+  "proverb": "",
+  "type": "nom",
+  "letter": "I",
+  "auto": []
+ },
+ {
+  "id": 109,
+  "kilega": "Ilindo",
+  "fr": "Garde / protection",
+  "sw": "Mlinzi",
+  "en": "Guardian",
+  "note": "Sécurité, vigilance",
+  "proverb": "",
+  "type": "nom",
+  "letter": "I",
+  "auto": []
+ },
+ {
+  "id": 110,
+  "kilega": "Iluba",
+  "fr": "Enfant né après un décès",
+  "sw": "Mtoto baada ya kifo",
+  "en": "Child born after death",
+  "note": "Renouveau, consolation",
+  "proverb": "",
+  "type": "nom",
+  "letter": "I",
+  "auto": []
+ },
+ {
+  "id": 111,
+  "kilega": "Imata",
+  "fr": "Fuite d’eau dès le début",
+  "sw": "Uvujo tangu mwanzo",
+  "en": "Leak from the start",
+  "note": "Problème persistant, défaut structurel",
+  "proverb": "",
+  "type": "nom",
+  "letter": "I",
+  "auto": []
+ },
+ {
+  "id": 112,
+  "kilega": "Imona",
+  "fr": "Les yeux voient mais ne mangent pas",
+  "sw": "Macho yanaona lakini hayali",
+  "en": "Eyes see but don’t eat",
+  "note": "Désir, frustration",
+  "proverb": "",
+  "type": "nom",
+  "letter": "I",
+  "auto": []
+ },
+ {
+  "id": 113,
+  "kilega": "Isali",
+  "fr": "Père de jumeaux",
+  "sw": "Baba wa mapacha",
+  "en": "Father of twins",
+  "note": "Fécondité, bénédiction spéciale",
+  "proverb": "",
+  "type": "nom",
+  "letter": "I",
+  "auto": []
+ },
+ {
+  "id": 114,
+  "kilega": "Isalimya",
+  "fr": "Ce que Dieu a créé ne peut être changé",
+  "sw": "Kiumbe cha Mungu hakiwezi kubadilishwa",
+  "en": "What God created cannot be changed",
+  "note": "Acceptation, ordre divin",
+  "proverb": "",
+  "type": "nom",
+  "letter": "I",
+  "auto": []
+ },
+ {
+  "id": 115,
+  "kilega": "Isambya",
+  "fr": "Rassembleur de personnes",
+  "sw": "Muunganishaji wa watu",
+  "en": "People gatherer",
+  "note": "Unité, leadership communautaire",
+  "proverb": "",
+  "type": "nom",
+  "letter": "I",
+  "auto": []
+ },
+ {
+  "id": 116,
+  "kilega": "Isanganano",
+  "fr": "Né à une bifurcation",
+  "sw": "Aliyezaliwa kwenye mashanganjia",
+  "en": "Born at a crossroads",
+  "note": "Destin, choix, carrefour de vie",
+  "proverb": "",
+  "type": "nom",
+  "letter": "I",
+  "auto": []
+ },
+ {
+  "id": 117,
+  "kilega": "Isango",
+  "fr": "Ce qui se trouve à la bifurcation",
+  "sw": "Kitu kilicho kwenye mashanganjia",
+  "en": "What lies at the crossroads",
+  "note": "Rencontre, destin croisé",
+  "proverb": "",
+  "type": "nom",
+  "letter": "I",
+  "auto": []
+ },
+ {
+  "id": 118,
+  "kilega": "Ishala",
+  "fr": "Nom de deuil / trou d’immondices",
+  "sw": "Jina la kilio / jalala",
+  "en": "Mourning name / garbage pit",
+  "note": "Douleur, rejet, humilité",
+  "proverb": "",
+  "type": "nom",
+  "letter": "I",
+  "auto": []
+ },
+ {
+  "id": 119,
+  "kilega": "Ishikanino",
+  "fr": "Héritage ancestral",
+  "sw": "Urithi wa mababu",
+  "en": "Ancestral inheritance",
+  "note": "Transmission, mémoire familiale",
+  "proverb": "",
+  "type": "nom",
+  "letter": "I",
+  "auto": []
+ },
+ {
+  "id": 120,
+  "kilega": "Ishikyibubi",
+  "fr": "Celui qui ne connaît pas le mal",
+  "sw": "Asiyejua ubaya",
+  "en": "One who doesn’t know evil",
+  "note": "Innocence, pureté",
+  "proverb": "",
+  "type": "nom",
+  "letter": "I",
+  "auto": []
+ },
+ {
+  "id": 121,
+  "kilega": "Ishindo",
+  "fr": "Le cœur du bananier pourrit, la parole reste",
+  "sw": "Moyo wa mgomba huoza, neno hubaki",
+  "en": "Banana heart rots, word remains",
+  "note": "Permanence de la parole, sagesse",
+  "proverb": "",
+  "type": "nom",
+  "letter": "I",
+  "auto": []
+ },
+ {
+  "id": 122,
+  "kilega": "Ishinga",
+  "fr": "Gardien et non voleur",
+  "sw": "Mlinzi si mwizi",
+  "en": "Guardian not thief",
+  "note": "Fidélité, protection",
+  "proverb": "",
+  "type": "nom",
+  "letter": "I",
+  "auto": []
+ },
+ {
+  "id": 123,
+  "kilega": "Ishukwe",
+  "fr": "Tronc inconnu qui deviendra tam-tam",
+  "sw": "Mti usiojulikana utatengeneza ngoma",
+  "en": "Unknown trunk becomes drum",
+  "note": "Potentiel caché, vocation",
+  "proverb": "",
+  "type": "nom",
+  "letter": "I",
+  "auto": []
+ },
+ {
+  "id": 124,
+  "kilega": "Ishumbi",
+  "fr": "Si pour le mal, alors pour le bien",
+  "sw": "Ikiwa si kwa ubaya, basi kwa wema",
+  "en": "If not for evil, then for good",
+  "note": "Ambivalence, providence",
+  "proverb": "",
+  "type": "nom",
+  "letter": "I",
+  "auto": []
+ },
+ {
+  "id": 125,
+  "kilega": "Isombya",
+  "fr": "Prêter n’est pas difficile, rembourser l’est",
+  "sw": "Kukopesha si ngumu, kurudisha ndiyongumu",
+  "en": "Lending is easy, repaying is hard",
+  "note": "Responsabilité, dette morale",
+  "proverb": "",
+  "type": "nom",
+  "letter": "I",
+  "auto": []
+ },
+ {
+  "id": 126,
+  "kilega": "Isumbisho",
+  "fr": "Lieu de rassemblement",
+  "sw": "Mahali pa mkutano",
+  "en": "Gathering place",
+  "note": "Communauté, unité",
+  "proverb": "",
+  "type": "nom",
+  "letter": "I",
+  "auto": []
+ },
+ {
+  "id": 127,
+  "kilega": "Itangasha",
+  "fr": "Arbre où se rassemblent les oiseaux",
+  "sw": "Mti wa kukusanyika ndege",
+  "en": "Tree where birds gather",
+  "note": "Refuge, rassemblement naturel",
+  "proverb": "",
+  "type": "nom",
+  "letter": "I",
+  "auto": []
+ },
+ {
+  "id": 128,
+  "kilega": "Itebo",
+  "fr": "Tromperie obscure",
+  "sw": "Udanganyifu wa giza",
+  "en": "Hidden deception",
+  "note": "Méfiance, manipulation",
+  "proverb": "",
+  "type": "nom",
+  "letter": "I",
+  "auto": []
+ },
+ {
+  "id": 129,
+  "kilega": "Itesha",
+  "fr": "Glisser doucement les mains",
+  "sw": "Kupaka kwa upole",
+  "en": "Gentle touch",
+  "note": "Tendresse, soin",
+  "proverb": "",
+  "type": "nom",
+  "letter": "I",
+  "auto": []
+ },
+ {
+  "id": 130,
+  "kilega": "Itongwa",
+  "fr": "Enfant préféré car mère chérie",
+  "sw": "Mtoto kipenzi kwa sababu ya mama",
+  "en": "Favorite child due to beloved mother",
+  "note": "Préférence, affection familiale",
+  "proverb": "",
+  "type": "nom",
+  "letter": "I",
+  "auto": []
+ },
+ {
+  "id": 131,
+  "kilega": "Itula",
+  "fr": "Celui qui ne suit pas le conseil porte un bâton tordu",
+  "sw": "Asiyefuata shauri hubeba mti uliopinda",
+  "en": "Without counsel, one carries a crooked stick",
+  "note": "Désobéissance, conséquences",
+  "proverb": "",
+  "type": "nom",
+  "letter": "I",
+  "auto": []
+ },
+ {
+  "id": 132,
+  "kilega": "Itulamya",
+  "fr": "Le préféré",
+  "sw": "Kipenzi",
+  "en": "The favored one",
+  "note": "Grâce, affection spéciale",
+  "proverb": "",
+  "type": "nom",
+  "letter": "I",
+  "auto": []
+ },
+ {
+  "id": 133,
+  "kilega": "Itumbâ",
+  "fr": "Grande étoile",
+  "sw": "Nyota kubwa",
+  "en": "Great star",
+  "note": "Brillance, destin élevé",
+  "proverb": "",
+  "type": "nom",
+  "letter": "I",
+  "auto": []
+ },
+ {
+  "id": 134,
+  "kilega": "Itunga",
+  "fr": "Entrer dans le combat",
+  "sw": "Kuingia vitani",
+  "en": "Entering battle",
+  "note": "Engagement, lutte",
+  "proverb": "",
+  "type": "nom",
+  "letter": "I",
+  "auto": []
+ },
+ {
+  "id": 135,
+  "kilega": "Ituunyema",
+  "fr": "Respect de la chose et de son propriétaire",
+  "sw": "Heshima ya kitu na mwenyewe",
+  "en": "Respect for thing and owner",
+  "note": "Propriété, respect mutuel",
+  "proverb": "",
+  "type": "nom",
+  "letter": "I",
+  "auto": []
+ },
+ {
+  "id": 136,
+  "kilega": "Iwanya",
+  "fr": "Engagement dans un combat sans savoir",
+  "sw": "Vita bila kujua",
+  "en": "Unaware battle",
+  "note": "Naïveté, destin imprévu",
+  "proverb": "",
+  "type": "nom",
+  "letter": "I",
+  "auto": []
+ },
+ {
+  "id": 137,
+  "kilega": "Iyakya",
+  "fr": "Arbre où les abeilles ne font pas de miel",
+  "sw": "Mti usiozalisha asali",
+  "en": "Tree that yields no honey",
+  "note": "Stérilité, inutilité",
+  "proverb": "",
+  "type": "nom",
+  "letter": "I",
+  "auto": []
+ },
+ {
+  "id": 138,
+  "kilega": "Iyungu",
+  "fr": "Œuf qui ne se casse pas",
+  "sw": "Yai lisilovunjika",
+  "en": "Egg that doesn’t break",
+  "note": "Protection, promesse de vie",
+  "proverb": "",
+  "type": "nom",
+  "letter": "I",
+  "auto": []
+ },
+ {
+  "id": 139,
+  "kilega": "I’oba",
+  "fr": "Champignons",
+  "sw": "Uyoga mwingi",
+  "en": "Abundant",
+  "note": "Fertilité",
+  "proverb": "",
+  "type": "nom",
+  "letter": "I",
+  "auto": []
+ },
+ {
+  "id": 140,
+  "kilega": "I’obanda",
+  "fr": "Corps de jeunesse ≠ vieillesse",
+  "sw": "Mwili wa ujana ≠ uzee",
+  "en": "Youthful body ≠ old age",
+  "note": "Temps, transformation physique",
+  "proverb": "",
+  "type": "nom",
+  "letter": "I",
+  "auto": [
+   "sw",
+   "en"
+  ]
+ },
+ {
+  "id": 141,
+  "kilega": "Kabalanganya",
+  "fr": "Semeur de désordre",
+  "sw": "Mvunjaji wa amani",
+  "en": "Troublemaker",
+  "note": "Provocation, satire sociale",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 142,
+  "kilega": "Kabali",
+  "fr": "Fille au bon caractère",
+  "sw": "Msichana wa tabia nzuri",
+  "en": "Girl of good character",
+  "note": "Beauté morale, douceur",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 143,
+  "kilega": "Kabamba",
+  "fr": "Le grand / le puissant",
+  "sw": "Mwenye nguvu / mkubwa",
+  "en": "The great one",
+  "note": "Force, autorité, respect naturel",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 144,
+  "kilega": "Kabanga",
+  "fr": "Celui qui cherche à progresser",
+  "sw": "Mwenye kutaka kuendelea",
+  "en": "One who seeks to grow",
+  "note": "Ambition, evolution, persévérance",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 145,
+  "kilega": "Kabesha",
+  "fr": "Enfant né avec mousse dans la bouche",
+  "sw": "Mtoto aliyezaliwa na povu",
+  "en": "Child born with foam",
+  "note": "Mystère, présage, parole puissante",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 146,
+  "kilega": "Kabika",
+  "fr": "Aîné des jumeaux",
+  "sw": "Mkubwa wa mapacha",
+  "en": "Elder twin",
+  "note": "Pré c éden ce, responsabilité",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 147,
+  "kilega": "Kabisuba",
+  "fr": "Remplacement d’un enfant décédé",
+  "sw": "Mbadala wa mtoto aliyekufa",
+  "en": "Replacement child",
+  "note": "Consolation, renaissance",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 148,
+  "kilega": "Kabonga",
+  "fr": "Qui s’oint le corps",
+  "sw": "Mwenye kujipaka mafuta",
+  "en": "One who a no int s himself",
+  "note": "Beauté, soin, noblesse",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 149,
+  "kilega": "Kabungo",
+  "fr": "Bois dur pour lance",
+  "sw": "Mti wa mkuki",
+  "en": "Spear wood",
+  "note": "Force, courage, guerrier",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 150,
+  "kilega": "Kabungulu",
+  "fr": "Dignitaire déshonoré",
+  "sw": "Mwenye heshima anayejidhalilisha",
+  "en": "Dishonored dignitary",
+  "note": "Chute, ironie sociale",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 151,
+  "kilega": "Kabusimbi",
+  "fr": "Famine / manque de biens",
+  "sw": "Njaa / ukosefu wa mali",
+  "en": "Hunger / lack",
+  "note": "Pénurie, appel à la solidarité",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 152,
+  "kilega": "Kakenga",
+  "fr": "Feuille abrasive",
+  "sw": "Jani la kusafisha",
+  "en": "Scrubbing leaf",
+  "note": "Nettoyage, purification",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 153,
+  "kilega": "Kakisingi",
+  "fr": "Homme mince",
+  "sw": "Mtu mwembamba",
+  "en": "Thin man",
+  "note": "Fragilité, discrétion",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 154,
+  "kilega": "Kakoma",
+  "fr": "Celui qui rassemble ou qui appelle",
+  "sw": "Mwenye kuwaita / kuunganisha",
+  "en": "One who calls or gathers",
+  "note": "Leadership, rassemblement, voix forte",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 155,
+  "kilega": "Kakubwami",
+  "fr": "Issu de famille royale",
+  "sw": "Mwana wa kifalme",
+  "en": "Royal descendant",
+  "note": "Noblesse, héritage",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 156,
+  "kilega": "Kakulu",
+  "fr": "Arbre que la hache ne peut abattre",
+  "sw": "Mti mgumu",
+  "en": "Uncut table tree",
+  "note": "Résilience, invincibilité",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 157,
+  "kilega": "Kakumbwa",
+  "fr": "Porteur de tout (bien ou mal)",
+  "sw": "Mwenye kubeba yote",
+  "en": "Bearer of all",
+  "note": "Fardeau, responsabilité",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 158,
+  "kilega": "Kakumulanga",
+  "fr": "Issu d’une réalité dure",
+  "sw": "Kutoka kwa hali ngumu",
+  "en": "From a hard reality",
+  "note": "Résilience, vérité brute",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 159,
+  "kilega": "Kakutu",
+  "fr": "Chauve-souris vagabonde",
+  "sw": "Popo mtangatanga",
+  "en": "Wandering bat",
+  "note": "Errance, marginalité",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 160,
+  "kilega": "Kalalu",
+  "fr": "Ivrogne quotidien",
+  "sw": "Mlevi wa kila siku",
+  "en": "Daily drunkard",
+  "note": "Addiction, satire",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 161,
+  "kilega": "Kalanga",
+  "fr": "Arachide / culture de janvier",
+  "sw": "Karanga / kilimo cha Januari",
+  "en": "Peanut / January crop",
+  "note": "Nourriture, cycle agricole, commencement",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 162,
+  "kilega": "Kaleba",
+  "fr": "Ne peut être fier dans un village vide",
+  "sw": "Hawezi kujivuna kijijini bila watu",
+  "en": "No pride in empty village",
+  "note": "Vanité inutile",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 163,
+  "kilega": "Kalema",
+  "fr": "Idiot",
+  "sw": "Mjinga",
+  "en": "Fool",
+  "note": "Faiblesse mentale, satire",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 164,
+  "kilega": "Kalenga",
+  "fr": "Oiseau qui vole dans l’espace",
+  "sw": "Ndege arukaye angani",
+  "en": "Bird flying in space",
+  "note": "Liberté, spiritualité",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 165,
+  "kilega": "Kalenga-lenga",
+  "fr": "Qui ne reste pas en place",
+  "sw": "Mtu wa kupitapita",
+  "en": "Restless wanderer",
+  "note": "Instabilité, agitation",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 166,
+  "kilega": "Kaleshu",
+  "fr": "La barbe",
+  "sw": "Ndevu",
+  "en": "Beard",
+  "note": "Sagesse, maturité, virilité",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 167,
+  "kilega": "Kalimbwa",
+  "fr": "Sourd / éloigné",
+  "sw": "Kiziwi / aliyembali",
+  "en": "Deaf / distant",
+  "note": "Isolement, mystère, silence intérieur",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 168,
+  "kilega": "Kalozo",
+  "fr": "Singe à la chair savoureuse",
+  "sw": "Kima wa nyama tamu",
+  "en": "Monkey with tasty flesh",
+  "note": "Satire, désir, nature sauvage",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 169,
+  "kilega": "Kamalebo",
+  "fr": "Homme fier / soigné",
+  "sw": "Mtu mwenye kujitunza",
+  "en": "Proud man / well-groomed",
+  "note": "Estime de soi, noblesse",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 170,
+  "kilega": "Kamamba",
+  "fr": "Oiseau qui mange les fruits du Mashukwe",
+  "sw": "Ndege wa matunda ya Mashukwe",
+  "en": "Bird eating Mashukwe fruits",
+  "note": "Goût, habitude, nature",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 171,
+  "kilega": "Kamanya",
+  "fr": "Connaisseur",
+  "sw": "Mtaalamu",
+  "en": "Expert / knower",
+  "note": "Savoir, expérience, autorité",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 172,
+  "kilega": "Kamengele",
+  "fr": "Rancune / enfant né dans la haine",
+  "sw": "Fitina / mtoto wa chuki",
+  "en": "Child born in resentment",
+  "note": "Conflit, mémoire familiale",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 173,
+  "kilega": "Kamituga",
+  "fr": "Ce qui est dans le vase en terre",
+  "sw": "Ndani ya chungu cha udongo",
+  "en": "Inside the clay pot",
+  "note": "Mystère, ignorance, intériorité",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 174,
+  "kilega": "Kamukuta",
+  "fr": "Celui qui ne suit pas les autres",
+  "sw": "Asiye sikia wengine",
+  "en": "One who disagrees",
+  "note": "Indépendance, marginalité",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 175,
+  "kilega": "Kamusaho",
+  "fr": "Ce qui est caché dans la gibécière du chef refusé",
+  "sw": "Kitu kilichofichwa kwa mwami",
+  "en": "Hidden in the chief’s pouch",
+  "note": "Secret, pouvoir, mystère",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 176,
+  "kilega": "Kamwene",
+  "fr": "Celui qui se connaît lui-même",
+  "sw": "Mwenye kujitambua",
+  "en": "One who knows himself",
+  "note": "Conscience, sagesse intérieure",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 177,
+  "kilega": "Kanganjo",
+  "fr": "Objet vérifiable",
+  "sw": "Kitu kinachohesabiwa",
+  "en": "Verifiable object",
+  "note": "Vérité, transparence",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 178,
+  "kilega": "Kangeta",
+  "fr": "Objet oblique",
+  "sw": "Kitu kilichopinda",
+  "en": "Crooked object",
+  "note": "Complexité, ambiguïté",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 179,
+  "kilega": "Kanino",
+  "fr": "Enfant né après une rancune",
+  "sw": "Mtoto baada ya chuki",
+  "en": "Child born after resentment",
+  "note": "Réconciliation, paix",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 180,
+  "kilega": "Kanyanya",
+  "fr": "Petite aubergine / ornement",
+  "sw": "Bilinganya ndogo / pambo",
+  "en": "Small eggplant / ornament",
+  "note": "Beauté, délicatesse",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 181,
+  "kilega": "Kanyoka",
+  "fr": "Le serpent / rusé",
+  "sw": "Nyoka / mjanja",
+  "en": "The snake / cunning one",
+  "note": "Prudence, danger, intelligence détournée",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 182,
+  "kilega": "Kapele",
+  "fr": "Initiateur de sorcellerie refusé",
+  "sw": "Mfundishaji wa ulozi aliyekataliwa",
+  "en": "Rejected initiator of sorcery",
+  "note": "Rejet, résistance",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 183,
+  "kilega": "Kapinda",
+  "fr": "Orgueilleux",
+  "sw": "Mwenye kiburi",
+  "en": "Proud one",
+  "note": "Vanité, satire",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 184,
+  "kilega": "Kasanganjo",
+  "fr": "Épervier mouillé incapable de présider",
+  "sw": "Tai aliyejaa maji",
+  "en": "Wet hawk can’t lead",
+  "note": "Honte, incapacité",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 185,
+  "kilega": "Kaseke",
+  "fr": "Provoque les conflits sans les résoudre",
+  "sw": "Mwenye kuleta ugomvi bila suluhisho",
+  "en": "Provoke r without resolution",
+  "note": "Chaos, irresponsabilité",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 186,
+  "kilega": "Kashala",
+  "fr": "Celui qui reste / le survivant",
+  "sw": "Aliyebaki / aliyesalia",
+  "en": "The one who remains",
+  "note": "Résilience, solitude, mémoire",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 187,
+  "kilega": "Kashikwa",
+  "fr": "Enfant orphelin de père",
+  "sw": "Mtoto aliyepoteza baba akiwa mchanga",
+  "en": "Fatherless child",
+  "note": "Perte, vulnérabilité",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 188,
+  "kilega": "Kashingwa",
+  "fr": "Celui sur qui tout retombe",
+  "sw": "Mwenye kubeba lawama zote",
+  "en": "Scapegoat",
+  "note": "Bouc émissaire, sacrifice",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 189,
+  "kilega": "Kasindi",
+  "fr": "Enfant né les pieds en premier",
+  "sw": "Mtoto anayezaliwa kwa miguu",
+  "en": "Breech birth child",
+  "note": "Naissance difficile, destin spécial",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 190,
+  "kilega": "Kasuangolo",
+  "fr": "Homme fier et rusé",
+  "sw": "Mtu mjanja na mwenye kiburi",
+  "en": "Clever and proud man",
+  "note": "Fierté, stratégie",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 191,
+  "kilega": "Kasuku",
+  "fr": "Torche qui éclaire les bons",
+  "sw": "Mwenge unaoangaza wema",
+  "en": "Torch revealing beauty",
+  "note": "Lumière, discernement",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 192,
+  "kilega": "Kasunguti",
+  "fr": "Arbre qui ne produit pas de champignons",
+  "sw": "Mti usiozaa uyoga",
+  "en": "Tree that yields no fungi",
+  "note": "Stérilité, inutilité",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 193,
+  "kilega": "Katanga",
+  "fr": "Connaisseur",
+  "sw": "Mwenye maarifa",
+  "en": "Knower",
+  "note": "Savoir, autorité",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 194,
+  "kilega": "Katanga-tanga",
+  "fr": "Organisateur qui ne peut se surveiller",
+  "sw": "Mwandaji asiyejisimamia",
+  "en": "Leader who can’t self-monitor",
+  "note": "Limite humaine, délégation",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 195,
+  "kilega": "Katembo",
+  "fr": "Le calme / la paix",
+  "sw": "Utulivu / amani",
+  "en": "Calm / peace",
+  "note": "Sérénité, stabilité, harmonie",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 196,
+  "kilega": "Katewa",
+  "fr": "Celui qui est suspendu / en attente",
+  "sw": "Aliyecheleweshwa",
+  "en": "Delayed one",
+  "note": "Patience, destin en suspens",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 197,
+  "kilega": "Katomotomo",
+  "fr": "Celui qui préside / guide",
+  "sw": "Mwenye kuongoza",
+  "en": "Leader / guide",
+  "note": "Direction, autorité",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 198,
+  "kilega": "Katumbo",
+  "fr": "Nom lié à un conflit entre générations",
+  "sw": "Jina la ugomvi wa kizazi",
+  "en": "Name from generational conflict",
+  "note": "Mémoire, tension familiale",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 199,
+  "kilega": "Katumbu",
+  "fr": "Aîné des jumeaux",
+  "sw": "Mkubwa wa mapacha",
+  "en": "Elder twin",
+  "note": "Pré c éden ce, sagesse",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 200,
+  "kilega": "Kavula",
+  "fr": "Celui qui a franchi / traversé",
+  "sw": "Aliyepita / kuvuka",
+  "en": "The one who crossed",
+  "note": "Passage, transformation, délivrance",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 201,
+  "kilega": "Kawindi",
+  "fr": "Homme trapu / court",
+  "sw": "Mtu mfupi",
+  "en": "Short man",
+  "note": "Force concentrée, singularité",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 202,
+  "kilega": "Kazamwali",
+  "fr": "Fille exposée / non cachée",
+  "sw": "Msichana asiyejificha",
+  "en": "Exposed girl",
+  "note": "Transparence, vulnérabilité",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 203,
+  "kilega": "Kelenge",
+  "fr": "Oiseau qui vole",
+  "sw": "Ndege arukaye",
+  "en": "Flying bird",
+  "note": "Liberté, spiritualité",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 204,
+  "kilega": "Kibasomba",
+  "fr": "Celui qui plonge / explore",
+  "sw": "Mwenye kuchunguza",
+  "en": "Explorer / diver",
+  "note": "Curiosité, profondeur",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 205,
+  "kilega": "Kibenda",
+  "fr": "Celui qui plie / s’adapte",
+  "sw": "Mwenye kunyenyekea",
+  "en": "One who bends",
+  "note": "Humilité, flexibilité",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 206,
+  "kilega": "Kibengwa",
+  "fr": "Celui qui est rejeté / exclu",
+  "sw": "Aliyekataliwa",
+  "en": "Rejected one",
+  "note": "Exclusion, solitude",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 207,
+  "kilega": "Kibishingo",
+  "fr": "Celui qui résiste / têtu",
+  "sw": "Mwenye ukaidi",
+  "en": "Stubborn one",
+  "note": "Résistance, entêtement",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 208,
+  "kilega": "Kibiswa",
+  "fr": "Celui qui est silencieux / caché",
+  "sw": "Aliye kimya",
+  "en": "Silent one",
+  "note": "Mystère, discrétion",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 209,
+  "kilega": "Kiboba",
+  "fr": "Celui qui est lourd / imposant",
+  "sw": "Mwenye uzito",
+  "en": "Heavy one",
+  "note": "Gravité, importance",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 210,
+  "kilega": "Kiboko",
+  "fr": "Le bâton de justice",
+  "sw": "Fimbo ya haki",
+  "en": "Rod of justice",
+  "note": "Autorité, discernement, jugement",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 211,
+  "kilega": "Kibukila",
+  "fr": "Celui qui revient / qui se répète",
+  "sw": "Mwenye kurudi",
+  "en": "One who returns",
+  "note": "Cycle, répétition, mémoire",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 212,
+  "kilega": "Kibukusa",
+  "fr": "Nourrice / serpent doux mais mordant",
+  "sw": "Yaya / nyoka mpole",
+  "en": "Nurturer / gentle snake",
+  "note": "Protection ambivalente, danger caché",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 213,
+  "kilega": "Kibula",
+  "fr": "Celui qui éclaire / illumine",
+  "sw": "Mwenye kuangaza",
+  "en": "The one who brings light",
+  "note": "Guide spirituel",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 214,
+  "kilega": "Kibuyi",
+  "fr": "Celui qui est humble / petit",
+  "sw": "Mnyenyekevu / mdogo",
+  "en": "The humble / small one",
+  "note": "Humilité",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 215,
+  "kilega": "Kika",
+  "fr": "Enfant né par l’épaule",
+  "sw": "Mtotoaliyezaliwa kwa bega",
+  "en": "Shoulder-born child",
+  "note": "Naissance difficile, destin spécial",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 216,
+  "kilega": "Kikoma",
+  "fr": "Celui qui frappe / qui agit",
+  "sw": "Mwenye kupiga / kutenda",
+  "en": "The one who strikes",
+  "note": "Action, force, transformation",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": [
+   "sw"
+  ]
+ },
+ {
+  "id": 217,
+  "kilega": "Kilambo",
+  "fr": "Celui qui est stable / fondé",
+  "sw": "Mwenye msimamo thabiti",
+  "en": "The grounded one",
+  "note": "Stabilité, fondation, endurance",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": [
+   "sw"
+  ]
+ },
+ {
+  "id": 218,
+  "kilega": "Kilembo",
+  "fr": "Celui qui est noble / digne",
+  "sw": "Mtu mwenye heshima",
+  "en": "The noble one",
+  "note": "Dignité, royauté, respect",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": [
+   "sw",
+   "en"
+  ]
+ },
+ {
+  "id": 219,
+  "kilega": "Kilimo",
+  "fr": "Saison sèche / bonté",
+  "sw": "Kipindi cha jua/ wema",
+  "en": "Dry season / kindness",
+  "note": "Résilience, générosité",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 220,
+  "kilega": "Kilindila",
+  "fr": "Gardien des paroles",
+  "sw": "Mlinzi wa maneno",
+  "en": "Keeper of words",
+  "note": "Mémoire, sagesse, responsabilité",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 221,
+  "kilega": "Kilomo(Kigonza)",
+  "fr": "Indiscrétion du chef",
+  "sw": "Domo lamwami",
+  "en": "Chief’s indiscretion",
+  "note": "Parole dangereuse, pouvoir mal maîtrisé",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 222,
+  "kilega": "Kilosho",
+  "fr": "Ce que vous montrez ne m’appartient pas",
+  "sw": "Vitu si vyangu",
+  "en": "What you show isn’t mine",
+  "note": "Détachement, discernement",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 223,
+  "kilega": "Kilumba",
+  "fr": "Celui qui a une renommée",
+  "sw": "Mwenye sifa",
+  "en": "Renowned person",
+  "note": "Réputation, influence",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 224,
+  "kilega": "Kilungu",
+  "fr": "Enfant né après grande sueur",
+  "sw": "Mtoto baada ya jasho",
+  "en": "Child born after sweat",
+  "note": "Effort, récompense, persévérance",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 225,
+  "kilega": "Kimbulungu",
+  "fr": "Animal aux abois / encerclé",
+  "sw": "Nyama hatarini / imezingirwa",
+  "en": "Cornered animal",
+  "note": "Danger, survie, vulnérabilité",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 226,
+  "kilega": "Kimeso",
+  "fr": "Celui qui voit / qui observe",
+  "sw": "Mwenye kuona / kuchunguza",
+  "en": "The one who sees",
+  "note": "Vigilance, vision, sagesse",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": [
+   "sw"
+  ]
+ },
+ {
+  "id": 227,
+  "kilega": "Kimputu (Kigonza)",
+  "fr": "Petit poisson qui mord si provoqué",
+  "sw": "Samaki mdogo mwenye kuuma",
+  "en": "Small fish that bites",
+  "note": "Réaction, défense, sensibilité",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 228,
+  "kilega": "Kinyatilo",
+  "fr": "Plante du pied",
+  "sw": "Kishingo cha mguu",
+  "en": "Sole of the foot",
+  "note": "Fondement, marche, humilité",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 229,
+  "kilega": "Kinyoka",
+  "fr": "Celui qui se faufile / discret",
+  "sw": "Mwenye kujipenyeza / mtulivu",
+  "en": "The discreet one",
+  "note": "Prudence, stratégie, discrétion",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": [
+   "sw",
+   "en"
+  ]
+ },
+ {
+  "id": 230,
+  "kilega": "Kisa",
+  "fr": "Chenille qui démange",
+  "sw": "Kidudu chenye kuwasha",
+  "en": "Itchy caterpillar",
+  "note": "Irritation, avertissement, transformation",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 231,
+  "kilega": "Kiseka",
+  "fr": "Grelot de pied",
+  "sw": "Kengele ya mguu",
+  "en": "Foot bell",
+  "note": "Présence, alerte, rituel",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 232,
+  "kilega": "Kisembelesha",
+  "fr": "Qui grandit seul",
+  "sw": "Mwenye kujilea",
+  "en": "Self-raised person",
+  "note": "Autonomie, résilience",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 233,
+  "kilega": "Kishashi",
+  "fr": "Objet sans valeur",
+  "sw": "Kitu kisicho na thamani",
+  "en": "Worthless object",
+  "note": "Humilité, rejet des apparences",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 234,
+  "kilega": "Kishibisha",
+  "fr": "Qui cache ses défauts",
+  "sw": "Mwenye kuficha ubaya",
+  "en": "One who hides faults",
+  "note": "Hypocrisie, prudence",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 235,
+  "kilega": "Kishilo",
+  "fr": "Né après guérison d’une stérilité",
+  "sw": "Mtoto baada ya ugonjwa wa uzazi",
+  "en": "Child after infertility",
+  "note": "Espoir, miracle, bénédiction",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 236,
+  "kilega": "Kishimbwa",
+  "fr": "Personne encerclée",
+  "sw": "Mwenye kuzingirwa",
+  "en": "Surrounded person",
+  "note": "Pression sociale, isolement",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 237,
+  "kilega": "Kisi",
+  "fr": "Beau pays habité",
+  "sw": "Nchi nzuri yenye watu",
+  "en": "Beautiful land with people",
+  "note": "Abondance, communauté",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 238,
+  "kilega": "Kisimba",
+  "fr": "L’animal sacré / le totem",
+  "sw": "Mnyama mtakatifu / mzimu wa ukoo",
+  "en": "Sacred beast / totem",
+  "note": "Totémisme, force naturelle, identité clanique",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": [
+   "sw"
+  ]
+ },
+ {
+  "id": 239,
+  "kilega": "Kitambo",
+  "fr": "Celui qui dure / qui persiste",
+  "sw": "Mwenye kudumu",
+  "en": "The enduring one",
+  "note": "Patience, longévité, constance",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": [
+   "sw"
+  ]
+ },
+ {
+  "id": 240,
+  "kilega": "Kitangoyi",
+  "fr": "Jeune qui attrape un léopard mais ne peut l’égorger",
+  "sw": "Kijana anayeshika chui lakini hawezi kumchinja",
+  "en": "Youth who traps but can’t slay",
+  "note": "Limite du pouvoir, respect des traditions",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 241,
+  "kilega": "Kito",
+  "fr": "L’une des jumelles / sœur de Song a",
+  "sw": "Dada wa Songa",
+  "en": "One of the twins",
+  "note": "Lignée, fraternité",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 242,
+  "kilega": "Kitoga",
+  "fr": "Enfant chéri / gâté",
+  "sw": "Mtoto mpendwa",
+  "en": "Spoiled child",
+  "note": "Amour excessif, favoritisme",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 243,
+  "kilega": "Kitumbula",
+  "fr": "Homme capable d’engendrer",
+  "sw": "Mtu mwenye kuzaa",
+  "en": "Fertile man",
+  "note": "Fécondité, virilité",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 244,
+  "kilega": "Kitungano",
+  "fr": "Nouveau-né considéré comme essentiel",
+  "sw": "Mtoto wa maana",
+  "en": "Important newborn",
+  "note": "Espoir familial, héritier",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 245,
+  "kilega": "Kivula",
+  "fr": "Celui qui protège / abrite",
+  "sw": "Mlinzi / kimbilio",
+  "en": "The protector / shelter",
+  "note": "Refuge, sécurité, compassion",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": [
+   "sw",
+   "en"
+  ]
+ },
+ {
+  "id": 246,
+  "kilega": "Kiweshe",
+  "fr": "Habitude / comportement naturel",
+  "sw": "Tabia ya kawaida",
+  "en": "Habit / instinct",
+  "note": "Nature, coutume, sagesse populaire",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 247,
+  "kilega": "Kiyamba",
+  "fr": "Celui qui commence / initie",
+  "sw": "Mwenye kuanzisha",
+  "en": "The one who begins",
+  "note": "",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": [
+   "sw"
+  ]
+ },
+ {
+  "id": 248,
+  "kilega": "Kiyenga",
+  "fr": "Celui qui bouge / qui danse",
+  "sw": "Mwenye kucheza",
+  "en": "The mover / dancer",
+  "note": "",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": [
+   "sw"
+  ]
+ },
+ {
+  "id": 249,
+  "kilega": "Kiyoka",
+  "fr": "Celui qui est clairvoyant / qui comprend vite",
+  "sw": "Mwenye kuelewa haraka",
+  "en": "The quick-witted one",
+  "note": "Intelligence, intuition, vivacité d’esprit",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": [
+   "sw"
+  ]
+ },
+ {
+  "id": 250,
+  "kilega": "Kiyombo",
+  "fr": "Celui qui est fort / robuste",
+  "sw": "Mwenye nguvu",
+  "en": "The strong one",
+  "note": "Solidité, protection, force physique ou morale",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": [
+   "sw",
+   "en"
+  ]
+ },
+ {
+  "id": 251,
+  "kilega": "Kiyomboa",
+  "fr": "Celui qui libère / sauve",
+  "sw": "Mkombozi",
+  "en": "The liberator",
+  "note": "Sauveur",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": [
+   "sw"
+  ]
+ },
+ {
+  "id": 252,
+  "kilega": "Kiyombozi",
+  "fr": "Celui qui gouverne / dirige",
+  "sw": "Mtawala / kiongozi",
+  "en": "The ruler / leader",
+  "note": "Quand les justes gouvernent, le peuple est dans la joie",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": [
+   "sw",
+   "en"
+  ]
+ },
+ {
+  "id": 253,
+  "kilega": "Kizenga",
+  "fr": "Celui qui construit / bâtisseur",
+  "sw": "Mjenzi",
+  "en": "The builder",
+  "note": "",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": [
+   "sw"
+  ]
+ },
+ {
+  "id": 254,
+  "kilega": "Kizimba",
+  "fr": "Le coffre / le trésor caché",
+  "sw": "Sanduku / hazina iliyofichwa",
+  "en": "The chest / hidden treasure",
+  "note": "",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": [
+   "sw"
+  ]
+ },
+ {
+  "id": 255,
+  "kilega": "Kizungu",
+  "fr": "Celui qui parle comme les Blancs / lettré",
+  "sw": "Mwenye kusema kama Wazungu / msomi",
+  "en": "One who speaks like Europeans / the educated one",
+  "note": "Éducation, modernité, ouverture au monde",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": [
+   "sw"
+  ]
+ },
+ {
+  "id": 256,
+  "kilega": "Kondokelo",
+  "fr": "Celui qui est écarté",
+  "sw": "Aliyetengwa",
+  "en": "One who is removed",
+  "note": "Exclusion, purification",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 257,
+  "kilega": "Kondokelwa",
+  "fr": "Celui qui s’est retiré",
+  "sw": "Aliyejiondoa",
+  "en": "One who withdrew",
+  "note": "Retrait, sagesse, solitude",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 258,
+  "kilega": "Kongolo",
+  "fr": "Nom de dignité / noblesse",
+  "sw": "Jina la heshima",
+  "en": "Noble name",
+  "note": "Prestige, royauté",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 259,
+  "kilega": "Kôkya",
+  "fr": "Celui qui observe / qui attend",
+  "sw": "Mwenye kungoja",
+  "en": "Watcher / patient one",
+  "note": "Attente, foi, vigilance",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 260,
+  "kilega": "Kundukilo",
+  "fr": "Ce qui est caché",
+  "sw": "Kitu kilichofichwa",
+  "en": "Hidden thing",
+  "note": "Mystère, secret sacré",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 261,
+  "kilega": "Kungwa",
+  "fr": "Jumelle aînée / sœur de Kito",
+  "sw": "Dada mkubwa wa Kito",
+  "en": "Elder twin",
+  "note": "Lignée, autorité familiale",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 262,
+  "kilega": "Kwabêne",
+  "fr": "Celui qui est exposé / visible",
+  "sw": "Aliye wazi",
+  "en": "Exposed one",
+  "note": "Transparence, vulnérabilité",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 263,
+  "kilega": "Kyabangwa",
+  "fr": "Maladif / fragile",
+  "sw": "Mgonjwa /mnyonge",
+  "en": "Sickly / weak",
+  "note": "Vulnérabilité, compassion",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 264,
+  "kilega": "Kyabusambo",
+  "fr": "Propriétaire de miel",
+  "sw": "Mwenye asali",
+  "en": "Honey owner",
+  "note": "Douceur, richesse, sagesse",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 265,
+  "kilega": "Kyalangalilwa",
+  "fr": "Celui qu’on surveille",
+  "sw": "Mwenye kuchunguzwa",
+  "en": "One who is watched",
+  "note": "Méfiance, responsabilité",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 266,
+  "kilega": "Kyalemaninwa",
+  "fr": "Celui en qui on a confiance",
+  "sw": "Mwenye kutumainiwa",
+  "en": "Trusted one",
+  "note": "Fidélité, loyauté",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 267,
+  "kilega": "Kyalondawa",
+  "fr": "Ce qu’on retrouve après recherche",
+  "sw": "Kitu kilichopatikana",
+  "en": "Found after seeking",
+  "note": "Récompense, persévérance",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 268,
+  "kilega": "Kyalumba",
+  "fr": "Homme renommé",
+  "sw": "Mtu maarufu",
+  "en": "Renowned man",
+  "note": "Réputation, influence",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 269,
+  "kilega": "Kyambikwa",
+  "fr": "Concubin de ma mère",
+  "sw": "Mpenzi wa mama",
+  "en": "Mother’s partner",
+  "note": "Satire sociale, tabou",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 270,
+  "kilega": "Kyamulukusa",
+  "fr": "Homme toujours bien habillé",
+  "sw": "Mwenye mavazi mazuri",
+  "en": "Well-dressed man",
+  "note": "Élégance, respect de soi",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 271,
+  "kilega": "Kyanga",
+  "fr": "Homme sale / négligé",
+  "sw": "Mtu mchafu",
+  "en": "Dirty man",
+  "note": "Rejet, critique sociale",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 272,
+  "kilega": "Kyanza",
+  "fr": "Argile pour statuettes",
+  "sw": "Udongo wa sanamu",
+  "en": "Clay for figurines",
+  "note": "Création, tradition artistique",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 273,
+  "kilega": "Kyanzila",
+  "fr": "Enfant né en chemin",
+  "sw": "Mtoto njiani",
+  "en": "Child born on the road",
+  "note": "Voyage, imprévu, destin",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 274,
+  "kilega": "Kyaushi",
+  "fr": "Noirâtre / sombre",
+  "sw": "Mweusi",
+  "en": "Dark-skinned",
+  "note": "Couleur, identité, mystère",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 275,
+  "kilega": "Kyimba",
+  "fr": "Caméléon qu’on provoque",
+  "sw": "Kinyonga anayechokozwa",
+  "en": "Provoked chameleon",
+  "note": "Adaptabilité, prudence",
+  "proverb": "",
+  "type": "nom",
+  "letter": "K",
+  "auto": []
+ },
+ {
+  "id": 276,
+  "kilega": "Lubaluba",
+  "fr": "Celui qui oublie souvent",
+  "sw": "Mwenye kusahau",
+  "en": "Forgetful one",
+  "note": "Mémoire instable, distraction",
+  "proverb": "",
+  "type": "nom",
+  "letter": "L",
+  "auto": []
+ },
+ {
+  "id": 277,
+  "kilega": "Lubanda",
+  "fr": "Palmeraie / plantation",
+  "sw": "Shamba la ngazi",
+  "en": "Palm grove",
+  "note": "Fertilité, richesse naturelle",
+  "proverb": "",
+  "type": "nom",
+  "letter": "L",
+  "auto": []
+ },
+ {
+  "id": 278,
+  "kilega": "Lubango",
+  "fr": "Homme de la lignée des Bangwa",
+  "sw": "Mtu wa ukoo wa Bangwa",
+  "en": "Lineage bearer",
+  "note": "Noblesse, héritage clanique",
+  "proverb": "",
+  "type": "nom",
+  "letter": "L",
+  "auto": []
+ },
+ {
+  "id": 279,
+  "kilega": "Lubemba",
+  "fr": "Celui qui coupe / tranche",
+  "sw": "Mwenye kukata",
+  "en": "Cutter",
+  "note": "Décision, séparation, autorité",
+  "proverb": "",
+  "type": "nom",
+  "letter": "L",
+  "auto": []
+ },
+ {
+  "id": 280,
+  "kilega": "Lubenga",
+  "fr": "Bagage porté sur les épaules",
+  "sw": "Mzigo wa mabega",
+  "en": "Shoulder load",
+  "note": "Fardeau, responsabilité",
+  "proverb": "",
+  "type": "nom",
+  "letter": "L",
+  "auto": []
+ },
+ {
+  "id": 281,
+  "kilega": "Lubingo",
+  "fr": "Corde douce utilisée en initiation",
+  "sw": "Kamba ya upole",
+  "en": "Gentle rope",
+  "note": "Initiation, souplesse, sagesse",
+  "proverb": "",
+  "type": "nom",
+  "letter": "L",
+  "auto": []
+ },
+ {
+  "id": 282,
+  "kilega": "Lubondo",
+  "fr": "Corde rituelle",
+  "sw": "Kamba ya sherehe",
+  "en": "Ritual cord",
+  "note": "Lien sacré, tradition",
+  "proverb": "",
+  "type": "nom",
+  "letter": "L",
+  "auto": []
+ },
+ {
+  "id": 283,
+  "kilega": "Lubula",
+  "fr": "Brume qui produit la grêle",
+  "sw": "Ukungu wa mvua ya mawe",
+  "en": "Mist that brings hail",
+  "note": "Mystère, force naturelle",
+  "proverb": "",
+  "type": "nom",
+  "letter": "L",
+  "auto": []
+ },
+ {
+  "id": 284,
+  "kilega": "Lubunga",
+  "fr": "Assemblée / espace communautaire",
+  "sw": "Baraza / mkutano",
+  "en": "Gathering place",
+  "note": "Dialogue, sagesse collective",
+  "proverb": "",
+  "type": "nom",
+  "letter": "L",
+  "auto": []
+ },
+ {
+  "id": 285,
+  "kilega": "Lugendo",
+  "fr": "Voyage / chemin",
+  "sw": "Safari",
+  "en": "Journey",
+  "note": "Destin, apprentissage, diversité humaine",
+  "proverb": "",
+  "type": "nom",
+  "letter": "L",
+  "auto": []
+ },
+ {
+  "id": 286,
+  "kilega": "Lukamba",
+  "fr": "Corde",
+  "sw": "Kamba",
+  "en": "Rope",
+  "note": "Lien, attache, union",
+  "proverb": "",
+  "type": "nom",
+  "letter": "L",
+  "auto": []
+ },
+ {
+  "id": 287,
+  "kilega": "Lukambala",
+  "fr": "Génératrice de lignées féminines",
+  "sw": "Mzaa wa kizazi cha wanawake",
+  "en": "Female lineage bearer",
+  "note": "Fécondité, transmission",
+  "proverb": "",
+  "type": "nom",
+  "letter": "L",
+  "auto": []
+ },
+ {
+  "id": 288,
+  "kilega": "Lukenge",
+  "fr": "Belle fille",
+  "sw": "Msichana mrembo",
+  "en": "Beautiful girl",
+  "note": "Beauté, grâce, avenir",
+  "proverb": "",
+  "type": "nom",
+  "letter": "L",
+  "auto": []
+ },
+ {
+  "id": 289,
+  "kilega": "Lukombelwa",
+  "fr": "Éblouissant",
+  "sw": "Kinachoangaza",
+  "en": "Dazzling one",
+  "note": "Lumière, attraction",
+  "proverb": "",
+  "type": "nom",
+  "letter": "L",
+  "auto": []
+ },
+ {
+  "id": 290,
+  "kilega": "Lulimbi",
+  "fr": "Destin réservé au malheur",
+  "sw": "Mwenye bahati mbaya",
+  "en": "Doomed one",
+  "note": "Tragédie, fatalité",
+  "proverb": "",
+  "type": "nom",
+  "letter": "L",
+  "auto": []
+ },
+ {
+  "id": 291,
+  "kilega": "Lulindi",
+  "fr": "Petite colline",
+  "sw": "Mlima mdogo",
+  "en": "Small hill",
+  "note": "Élévation, discrétion",
+  "proverb": "",
+  "type": "nom",
+  "letter": "L",
+  "auto": []
+ },
+ {
+  "id": 292,
+  "kilega": "Lunanga",
+  "fr": "Étincelle sous la cendre",
+  "sw": "Cheche chini ya majivu",
+  "en": "Spark under ashes",
+  "note": "Résilience, feu intérieur",
+  "proverb": "",
+  "type": "nom",
+  "letter": "L",
+  "auto": []
+ },
+ {
+  "id": 293,
+  "kilega": "Lunonge",
+  "fr": "Insectes volants",
+  "sw": "Vidudu vya kuruka",
+  "en": "Flying insects",
+  "note": "Fragilité, agitation",
+  "proverb": "",
+  "type": "nom",
+  "letter": "L",
+  "auto": []
+ },
+ {
+  "id": 294,
+  "kilega": "Lunyungu",
+  "fr": "Celui qui endure la souffrance",
+  "sw": "Mwenye kuvumilia",
+  "en": "Enduring one",
+  "note": "Courage, patience",
+  "proverb": "",
+  "type": "nom",
+  "letter": "L",
+  "auto": []
+ },
+ {
+  "id": 295,
+  "kilega": "Luonga",
+  "fr": "Celui qui rassemble les paroles",
+  "sw": "Mwenye kukusanya maneno",
+  "en": "Word gatherer",
+  "note": "Médiation, mémoire orale",
+  "proverb": "",
+  "type": "nom",
+  "letter": "L",
+  "auto": []
+ },
+ {
+  "id": 296,
+  "kilega": "Lupupu",
+  "fr": "Vent qu’on ne peut piéger",
+  "sw": "Pepo isiyonaswa",
+  "en": "Uncatchable wind",
+  "note": "Liberté, mystère",
+  "proverb": "",
+  "type": "nom",
+  "letter": "L",
+  "auto": []
+ },
+ {
+  "id": 297,
+  "kilega": "Lusambya",
+  "fr": "Rassembleur d’hommes",
+  "sw": "Mwenye kukusanya watu",
+  "en": "People gatherer",
+  "note": "Leadership, unité",
+  "proverb": "",
+  "type": "nom",
+  "letter": "L",
+  "auto": []
+ },
+ {
+  "id": 298,
+  "kilega": "Lusenda",
+  "fr": "Piment",
+  "sw": "Pilipili",
+  "en": "Chili pepper",
+  "note": "Force, piquant, provocation",
+  "proverb": "",
+  "type": "nom",
+  "letter": "L",
+  "auto": []
+ },
+ {
+  "id": 299,
+  "kilega": "Lushuli",
+  "fr": "Celui qui attire les malheurs",
+  "sw": "Mwenye kuvuta mabaya",
+  "en": "Misfortune magnet",
+  "note": "Destin sombre, avertissement",
+  "proverb": "",
+  "type": "nom",
+  "letter": "L",
+  "auto": []
+ },
+ {
+  "id": 300,
+  "kilega": "Lusolo",
+  "fr": "Jeu / distraction",
+  "sw": "Mchezo",
+  "en": "Game",
+  "note": "Légèreté, enfance, plaisir",
+  "proverb": "",
+  "type": "nom",
+  "letter": "L",
+  "auto": []
+ },
+ {
+  "id": 301,
+  "kilega": "Lusombo",
+  "fr": "Celui qu’on n’aime pas",
+  "sw": "Mwenye kuchukiwa",
+  "en": "Unlike d one",
+  "note": "Rejet, solitude",
+  "proverb": "",
+  "type": "nom",
+  "letter": "L",
+  "auto": []
+ },
+ {
+  "id": 302,
+  "kilega": "Lusoota",
+  "fr": "Tres s eur",
+  "sw": "Mwenye kusuka",
+  "en": "B raider",
+  "note": "Créativité, soin, tradition féminine",
+  "proverb": "",
+  "type": "nom",
+  "letter": "L",
+  "auto": []
+ },
+ {
+  "id": 303,
+  "kilega": "Lutakayo",
+  "fr": "Parole qui attise la haine",
+  "sw": "Maneno ya kuchochea chuki",
+  "en": "Hate-provoking word",
+  "note": "Conflit, manipulation",
+  "proverb": "",
+  "type": "nom",
+  "letter": "L",
+  "auto": []
+ },
+ {
+  "id": 304,
+  "kilega": "Lutala",
+  "fr": "Nid de l’épervier",
+  "sw": "Kiota cha tai",
+  "en": "Hawk’s nest",
+  "note": "Origine noble, protection",
+  "proverb": "",
+  "type": "nom",
+  "letter": "L",
+  "auto": []
+ },
+ {
+  "id": 305,
+  "kilega": "Lutanda",
+  "fr": "Celui qui dénigre",
+  "sw": "Mwenye kusemasema",
+  "en": "Slander e r",
+  "note": "Médisance, satire sociale",
+  "proverb": "",
+  "type": "nom",
+  "letter": "L",
+  "auto": []
+ },
+ {
+  "id": 306,
+  "kilega": "Lutebele",
+  "fr": "Perle / bijou",
+  "sw": "Ushanga",
+  "en": "Pearl",
+  "note": "Beauté, richesse, dot",
+  "proverb": "",
+  "type": "nom",
+  "letter": "L",
+  "auto": []
+ },
+ {
+  "id": 307,
+  "kilega": "Lutete",
+  "fr": "Plante de courge qui donne en hauteur",
+  "sw": "Mbegu ya maboga",
+  "en": "Gourd vine",
+  "note": "Croissance, élévation",
+  "proverb": "",
+  "type": "nom",
+  "letter": "L",
+  "auto": []
+ },
+ {
+  "id": 308,
+  "kilega": "Lutili",
+  "fr": "Personne induite en erreur",
+  "sw": "Aliyeshawishiwa",
+  "en": "Misled person",
+  "note": "Manipulation, naïveté",
+  "proverb": "",
+  "type": "nom",
+  "letter": "L",
+  "auto": []
+ },
+ {
+  "id": 309,
+  "kilega": "Lutimba",
+  "fr": "Montagne",
+  "sw": "Mlima",
+  "en": "Mountain",
+  "note": "Force, stabilité, grandeur",
+  "proverb": "",
+  "type": "nom",
+  "letter": "L",
+  "auto": []
+ },
+ {
+  "id": 310,
+  "kilega": "Lutindi",
+  "fr": "Faible qui rate ses opportunités",
+  "sw": "Mnyonge anayeshindwa",
+  "en": "Weak one who misses chances",
+  "note": "Manque, regret",
+  "proverb": "",
+  "type": "nom",
+  "letter": "L",
+  "auto": []
+ },
+ {
+  "id": 311,
+  "kilega": "Lutombo",
+  "fr": "Nouveau-né qui remplace un défunt",
+  "sw": "Mtoto anayechukua nafasi ya marehemu",
+  "en": "Replacement child",
+  "note": "Cycle de vie, consolation",
+  "proverb": "",
+  "type": "nom",
+  "letter": "L",
+  "auto": []
+ },
+ {
+  "id": 312,
+  "kilega": "Lutonde",
+  "fr": "Étoile / lumière",
+  "sw": "Nyota",
+  "en": "Star",
+  "note": "Espoir, orientation",
+  "proverb": "",
+  "type": "nom",
+  "letter": "L",
+  "auto": []
+ },
+ {
+  "id": 313,
+  "kilega": "Luu talu’ikyi iamina",
+  "fr": "On ne peut pas fuir la mort",
+  "sw": "Haiwezekani kukimbia kifo",
+  "en": "No one can escape death",
+  "note": "Réflexion sur la fatalité humaine.",
+  "proverb": "",
+  "type": "expression",
+  "letter": "L",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 314,
+  "kilega": "Luzuza",
+  "fr": "Barrière entre esprits et hommes",
+  "sw": "Kizuio kati ya roho na watu",
+  "en": "Barrier between spirits and humans",
+  "note": "Mystique, protection",
+  "proverb": "",
+  "type": "nom",
+  "letter": "L",
+  "auto": []
+ },
+ {
+  "id": 315,
+  "kilega": "Lûssu",
+  "fr": "Lieu de décision masculine",
+  "sw": "Mahali pa maamuzi ya wanaume",
+  "en": "Men’s council hut",
+  "note": "Pouvoir, sagesse, tradition",
+  "proverb": "",
+  "type": "nom",
+  "letter": "L",
+  "auto": []
+ },
+ {
+  "id": 316,
+  "kilega": "Lwei’a",
+  "fr": "Portefaix / maquisard",
+  "sw": "Mwenye kubeba mzigo",
+  "en": "Load bearer",
+  "note": "Résistance, effort",
+  "proverb": "",
+  "type": "nom",
+  "letter": "L",
+  "auto": []
+ },
+ {
+  "id": 317,
+  "kilega": "Lwesso",
+  "fr": "Critique / jugement",
+  "sw": "Ukosoaji",
+  "en": "Criticism",
+  "note": "Réflexion, correction",
+  "proverb": "",
+  "type": "nom",
+  "letter": "L",
+  "auto": []
+ },
+ {
+  "id": 318,
+  "kilega": "Lwênge",
+  "fr": "Éclairage / lumière",
+  "sw": "Mwangaza",
+  "en": "Light",
+  "note": "Clarté, vérité",
+  "proverb": "",
+  "type": "nom",
+  "letter": "L",
+  "auto": []
+ },
+ {
+  "id": 319,
+  "kilega": "Lwiho",
+  "fr": "Toilettes (satire)",
+  "sw": "Choo",
+  "en": "Toilet",
+  "note": "Humour, tabou, quotidien",
+  "proverb": "",
+  "type": "nom",
+  "letter": "L",
+  "auto": []
+ },
+ {
+  "id": 320,
+  "kilega": "Lyelye",
+  "fr": "Prétend connaître la forêt sans la connaître",
+  "sw": "Anayedai kujua pori bila kujua",
+  "en": "Claims forest wisdom falsely",
+  "note": "Arrogance, ignorance",
+  "proverb": "",
+  "type": "nom",
+  "letter": "L",
+  "auto": []
+ },
+ {
+  "id": 321,
+  "kilega": "Mabanga",
+  "fr": "Lutte, conflit",
+  "sw": "Kupigana",
+  "en": "Struggle / conflict",
+  "note": "Résistance, tension familiale",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": []
+ },
+ {
+  "id": 322,
+  "kilega": "Mabengele",
+  "fr": "Celui qui souffre de pertes familiales",
+  "sw": "Mwenye huzuni ya familia",
+  "en": "One who suffers family loss",
+  "note": "Douleur, deuil",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": []
+ },
+ {
+  "id": 323,
+  "kilega": "Mabonge",
+  "fr": "Préféré",
+  "sw": "Mwenye kupendeza",
+  "en": "Favored one",
+  "note": "Affection, distinction",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": []
+ },
+ {
+  "id": 324,
+  "kilega": "Mabulayi",
+  "fr": "Loin ne soulage pas",
+  "sw": "Maji ya mbali haikate kiu",
+  "en": "Distant help is ineffective",
+  "note": "Distance, solitude",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": []
+ },
+ {
+  "id": 325,
+  "kilega": "Magamba",
+  "fr": "Objet suspendu noirci",
+  "sw": "Kitu kilichoning’inizwa",
+  "en": "Suspended object",
+  "note": "Mystère, tabou",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": []
+ },
+ {
+  "id": 326,
+  "kilega": "Maganga",
+  "fr": "Né grâce au médecin",
+  "sw": "Aliyezaliwa kwa msaada wa daktari",
+  "en": "Born with medical help",
+  "note": "Fragilité, miracle",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": []
+ },
+ {
+  "id": 327,
+  "kilega": "Magunda",
+  "fr": "Broussailles qui cachent",
+  "sw": "Majani yanayoficha",
+  "en": "Bushes that hide",
+  "note": "Secret, protection naturelle",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": []
+ },
+ {
+  "id": 328,
+  "kilega": "Makambo",
+  "fr": "Problèmes",
+  "sw": "Shida",
+  "en": "Problems",
+  "note": "Difficultés, conflits",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": []
+ },
+ {
+  "id": 329,
+  "kilega": "Makano",
+  "fr": "À la bifurcation",
+  "sw": "Kwenye mashanganjia",
+  "en": "At the crossroads",
+  "note": "Choix, hésitation",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": []
+ },
+ {
+  "id": 330,
+  "kilega": "Makindu",
+  "fr": "Celui qui chasse son frère",
+  "sw": "Mwenye kumfukuza ndugu",
+  "en": "One who expels his brother",
+  "note": "Rejet, conséquences",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": []
+ },
+ {
+  "id": 331,
+  "kilega": "Makobo",
+  "fr": "Querelleur",
+  "sw": "Mchokozi",
+  "en": "Troublemaker",
+  "note": "Provocation, conflit",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": []
+ },
+ {
+  "id": 332,
+  "kilega": "Makulola",
+  "fr": "Regarde comme ennemi",
+  "sw": "Kuangalia kama adui",
+  "en": "Looks like an enemy",
+  "note": "Méfiance, ambiguïté",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": []
+ },
+ {
+  "id": 333,
+  "kilega": "Malenge",
+  "fr": "Canne à sucre",
+  "sw": "Muwa",
+  "en": "Sugarcane",
+  "note": "Douceur, fertilité",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": []
+ },
+ {
+  "id": 334,
+  "kilega": "Malinga",
+  "fr": "Pensées profondes",
+  "sw": "Mawazo ya ndani",
+  "en": "Deep thoughts",
+  "note": "Réflexion, douleur intérieure",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": []
+ },
+ {
+  "id": 335,
+  "kilega": "Mango / Ma-nyumba",
+  "fr": "Problèmes familiaux",
+  "sw": "Shida za kifamilia",
+  "en": "Family problems",
+  "note": "Secret, complexité",
+  "proverb": "",
+  "type": "expression",
+  "letter": "M",
+  "auto": []
+ },
+ {
+  "id": 336,
+  "kilega": "Maoela",
+  "fr": "Marche lente",
+  "sw": "Mwendo polepole",
+  "en": "Slow walk",
+  "note": "Patience, prudence",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": []
+ },
+ {
+  "id": 337,
+  "kilega": "Mapanga",
+  "fr": "Homme brun",
+  "sw": "Mtu mwekundu",
+  "en": "Brown-skinned man",
+  "note": "Apparence, identité",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": []
+ },
+ {
+  "id": 338,
+  "kilega": "Masamba",
+  "fr": "Né lors de la distribution des champs",
+  "sw": "Aliyezaliwa siku ya kugawa mashamba",
+  "en": "Born during land division",
+  "note": "Destin colonial, mémoire",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": []
+ },
+ {
+  "id": 339,
+  "kilega": "Masembe",
+  "fr": "Problèmes conjugaux transmis",
+  "sw": "Shida za ndoa zinazoendelea",
+  "en": "Marital problems passed on",
+  "note": "Hérédité émotionnelle",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": []
+ },
+ {
+  "id": 340,
+  "kilega": "Masende",
+  "fr": "Polygamie sans entente",
+  "sw": "Wake wengi bila maelewano",
+  "en": "Polygamy without harmony",
+  "note": "Conflit générationnel",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": []
+ },
+ {
+  "id": 341,
+  "kilega": "Masengo",
+  "fr": "Sac coutumier",
+  "sw": "Ndala ya bwami",
+  "en": "Chief’s ritual bag",
+  "note": "Pouvoir, tradition",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": []
+ },
+ {
+  "id": 342,
+  "kilega": "Mashimango",
+  "fr": "Homme critiqué",
+  "sw": "Mwenye kushutumiwa",
+  "en": "Criticized man",
+  "note": "Réputation, parole publique",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": []
+ },
+ {
+  "id": 343,
+  "kilega": "Mashimo",
+  "fr": "Haine / vengeance",
+  "sw": "Chuki / kisasi",
+  "en": "Hatred / revenge",
+  "note": "Violence, rupture familiale",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": []
+ },
+ {
+  "id": 344,
+  "kilega": "Mashishi",
+  "fr": "Tâche / souillure",
+  "sw": "Dowa",
+  "en": "Stain / blemish",
+  "note": "Honte, marque sociale",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": []
+ },
+ {
+  "id": 345,
+  "kilega": "Masilya",
+  "fr": "Grenouilles sans conseil",
+  "sw": "Vyura visivyo na shauri",
+  "en": "Frogs without counsel",
+  "note": "Folie collective, satire",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": []
+ },
+ {
+  "id": 346,
+  "kilega": "Masoga",
+  "fr": "Bonté / bonne action",
+  "sw": "Wema",
+  "en": "Goodness",
+  "note": "Vertu, richesse morale",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": []
+ },
+ {
+  "id": 347,
+  "kilega": "Mateka",
+  "fr": "Embuscade / captivité",
+  "sw": "Kutekwa nyara",
+  "en": "Ambush / captivity",
+  "note": "Danger, guerre",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": []
+ },
+ {
+  "id": 348,
+  "kilega": "Matele",
+  "fr": "Champignon tremblant",
+  "sw": "Uyoga unaotetemeka",
+  "en": "Shaking mushroom",
+  "note": "Fragilité, sensibilité",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": []
+ },
+ {
+  "id": 349,
+  "kilega": "Matenda",
+  "fr": "Paroles / problèmes",
+  "sw": "Maneno / shida",
+  "en": "Words / troubles",
+  "note": "Discours, tension",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": []
+ },
+ {
+  "id": 350,
+  "kilega": "Matona",
+  "fr": "Paroles douces / bénies",
+  "sw": "Maneno ya baraka",
+  "en": "Blessed words",
+  "note": "Espoir, sagesse",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": []
+ },
+ {
+  "id": 351,
+  "kilega": "Matunga",
+  "fr": "Tâche / marque",
+  "sw": "Dowa",
+  "en": "Spot / mark",
+  "note": "Souvenir, stigmate",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": []
+ },
+ {
+  "id": 352,
+  "kilega": "Mauno",
+  "fr": "Prière / supplication",
+  "sw": "Sala",
+  "en": "Prayer",
+  "note": "Spiritualité, appel à Dieu",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": []
+ },
+ {
+  "id": 353,
+  "kilega": "Mazambi",
+  "fr": "Accouchement difficile",
+  "sw": "Uzazi mgumu",
+  "en": "Difficult birth",
+  "note": "Douleur, miracle",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": []
+ },
+ {
+  "id": 354,
+  "kilega": "Mazombo",
+  "fr": "Guerrier / homme de guerre",
+  "sw": "Mtu wa vita",
+  "en": "Warrior",
+  "note": "Force, bravoure",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": []
+ },
+ {
+  "id": 355,
+  "kilega": "Mbaka",
+  "fr": "Famille de tel",
+  "sw": "Jamaa ya fulani",
+  "en": "Family of so-and-so",
+  "note": "Lignée, appartenance",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": []
+ },
+ {
+  "id": 356,
+  "kilega": "Mbale",
+  "fr": "Nom de naissance / victoire en l’absence",
+  "sw": "Ushindi bila kuwepo",
+  "en": "Victory in absence",
+  "note": "Héritage, honneur",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": []
+ },
+ {
+  "id": 357,
+  "kilega": "Mbeleke",
+  "fr": "Dot / richesse matrimoniale",
+  "sw": "Mahari",
+  "en": "Bride wealth",
+  "note": "Mariage, tradition",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": []
+ },
+ {
+  "id": 358,
+  "kilega": "Mbila",
+  "fr": "Tambour / appel rituel",
+  "sw": "Ngoma",
+  "en": "Drum",
+  "note": "Communication, rituel",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": []
+ },
+ {
+  "id": 359,
+  "kilega": "Mbilizi",
+  "fr": "Né après les jumeaux",
+  "sw": "Aliyezaliwa baada ya mapacha",
+  "en": "Born after the twins",
+  "note": "Frère aîné de Mulonda",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 360,
+  "kilega": "Mboko",
+  "fr": "Personne qu’on ne peut mépriser",
+  "sw": "Hakuna anayekuzarau",
+  "en": "A person no one can despise",
+  "note": "Respect, dignité",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 361,
+  "kilega": "Mboko-mboko",
+  "fr": "Né dans la joie",
+  "sw": "Aliyezaliwa kwa furaha",
+  "en": "Born in joy",
+  "note": "Bon augure, bénédiction",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 362,
+  "kilega": "Mbulanga",
+  "fr": "Chèvre de la dot",
+  "sw": "Mbuzi ya mali",
+  "en": "Bridewealth goat",
+  "note": "Symbole de mariage",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 363,
+  "kilega": "Messo",
+  "fr": "Yeux, vision",
+  "sw": "Macho",
+  "en": "Eyes, vision",
+  "note": "Clairvoyance, sagesse",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 364,
+  "kilega": "Miambo",
+  "fr": "Travail",
+  "sw": "Kazi",
+  "en": "Work",
+  "note": "Responsabilité, effort",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 365,
+  "kilega": "Migilima",
+  "fr": "Décideur du travail",
+  "sw": "Mwenye kuchukua jukumu",
+  "en": "Work decision-maker",
+  "note": "Leadership, initiative",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 366,
+  "kilega": "Mikambo",
+  "fr": "Problèmes",
+  "sw": "Shida",
+  "en": "Problems",
+  "note": "Tension, conflit",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 367,
+  "kilega": "Mikindo",
+  "fr": "Étonnement",
+  "sw": "Kushangaa",
+  "en": "Astonishment",
+  "note": "Surprise, émerveillement",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 368,
+  "kilega": "Milandu",
+  "fr": "Affaires / procès",
+  "sw": "Mashtaka",
+  "en": "Affairs / lawsuits",
+  "note": "Justice, responsabilité",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 369,
+  "kilega": "Milenge",
+  "fr": "Cri de deuil",
+  "sw": "Kilio",
+  "en": "Mourning cry",
+  "note": "Larmes, tristesse",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 370,
+  "kilega": "Milinganyo",
+  "fr": "Pensées de l’orphelin",
+  "sw": "Mawazo ya yatima",
+  "en": "The orphan’s thoughts",
+  "note": "Douleur intérieure",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 371,
+  "kilega": "Milomo",
+  "fr": "Critiques",
+  "sw": "Lutetano",
+  "en": "Parole bless ante",
+  "note": "",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": []
+ },
+ {
+  "id": 372,
+  "kilega": "Milulu",
+  "fr": "Poisson d’eau stagnante",
+  "sw": "Samaki wa visiwa",
+  "en": "Fish of stagnant water",
+  "note": "Isolement, rareté",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 373,
+  "kilega": "Milundulano",
+  "fr": "Querelles",
+  "sw": "Kugombana",
+  "en": "Quarrels",
+  "note": "Conflit, discorde",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 374,
+  "kilega": "Minyanya",
+  "fr": "Soleil levant",
+  "sw": "Jua la asubuhi",
+  "en": "Rising sun",
+  "note": "Espoir, renouveau",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 375,
+  "kilega": "Minyeko",
+  "fr": "Méprisé",
+  "sw": "Mwenye kuzarauliwa",
+  "en": "The despised one",
+  "note": "Rejet, marginalisation",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 376,
+  "kilega": "Misanzila",
+  "fr": "Bain froid volontaire",
+  "sw": "Kuoga baridi kwa hiari",
+  "en": "Voluntary cold bath",
+  "note": "Courage, résilience",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 377,
+  "kilega": "Mishumbi",
+  "fr": "Enfant né sous la pluie",
+  "sw": "Mtoto wa mvua",
+  "en": "Child born in the rain",
+  "note": "Mélancolie, destin",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 378,
+  "kilega": "Misona",
+  "fr": "Haine",
+  "sw": "Chuki",
+  "en": "Hatred",
+  "note": "Violence, rancune",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 379,
+  "kilega": "Mitamba",
+  "fr": "Jeunes filles / dot",
+  "sw": "Wasichana / mali",
+  "en": "Young girls / bridewealth",
+  "note": "Mariage, richesse sociale",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 380,
+  "kilega": "Mombo",
+  "fr": "Oiseau rare (fille)",
+  "sw": "Ndege mzuri sana",
+  "en": "Rare bird (girl)",
+  "note": "Beauté féminine",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": []
+ },
+ {
+  "id": 381,
+  "kilega": "Monâbyobe",
+  "fr": "Consomme ce que tu trouves",
+  "sw": "Kula unachopata",
+  "en": "Eat what you find",
+  "note": "Acceptation, pragmatisme",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 382,
+  "kilega": "Mtila",
+  "fr": "Responsabilité personnelle",
+  "sw": "Kujitakia mambo",
+  "en": "Personal responsibility",
+  "note": "Libre arbitre",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 383,
+  "kilega": "Mubake",
+  "fr": "Personne investie du pouvoir",
+  "sw": "Mwami",
+  "en": "Person vested with power",
+  "note": "Autorité, chef coutumier",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 384,
+  "kilega": "Mubande",
+  "fr": "Remède traditionnel",
+  "sw": "Dawa ya mimba",
+  "en": "Traditional remedy",
+  "note": "Soin, protection maternelle",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 385,
+  "kilega": "Mubi-umoyi",
+  "fr": "Méchant ne détruit pas tout",
+  "sw": "Mtu mbaya hawezi kumaliza ukoo",
+  "en": "The wicked cannot destroy everything",
+  "note": "Résilience collective",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 386,
+  "kilega": "Mubigalo",
+  "fr": "Homme riche",
+  "sw": "Mtajiri",
+  "en": "Rich man",
+  "note": "Prospérité, abondance",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 387,
+  "kilega": "Mubingwa",
+  "fr": "Celui qu’on chasse souvent",
+  "sw": "Anayefukuzwa mara kwa mara",
+  "en": "One who is often chased away",
+  "note": "Exilé, marginal",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": []
+ },
+ {
+  "id": 388,
+  "kilega": "Mubumbi",
+  "fr": "Potier",
+  "sw": "Mfinyanzi",
+  "en": "Potter",
+  "note": "Créateur, artisan",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 389,
+  "kilega": "Mubunde",
+  "fr": "Mieux vaut l’exil que l’amputation",
+  "sw": "Heri kufukuzwa kuliko kukatwa",
+  "en": "Sacrifice, sur vie",
+  "note": "",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": []
+ },
+ {
+  "id": 390,
+  "kilega": "Mubungikwa",
+  "fr": "Celui à qui tout incombe",
+  "sw": "Mwenye majukumu yote",
+  "en": "The one on whom everything falls",
+  "note": "Fardeau, responsabilité",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 391,
+  "kilega": "Mubuto",
+  "fr": "Famille comme roseaux",
+  "sw": "Jamaa ni kama matete",
+  "en": "A family is like reeds",
+  "note": "Solidarité, unité",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 392,
+  "kilega": "Muchiko",
+  "fr": "Foyer soutenu ne s’éteint pas",
+  "sw": "Moto wenye muwashaji hauzimiki",
+  "en": "A tended fire never goes out",
+  "note": "Stabilité, amour",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 393,
+  "kilega": "Mufu",
+  "fr": "Mort",
+  "sw": "Maiti",
+  "en": "Dead person",
+  "note": "Fin, passage",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 394,
+  "kilega": "Mugambwa",
+  "fr": "Personne critiquée",
+  "sw": "Mwenye kutetwa",
+  "en": "The criticized one",
+  "note": "Réputation, parole publique",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 395,
+  "kilega": "Muganda",
+  "fr": "Né pendant la disette",
+  "sw": "Mtoto wa njaa",
+  "en": "Born during a famine",
+  "note": "Résilience, survie",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 396,
+  "kilega": "Muganza",
+  "fr": "Petit frère de jumeaux",
+  "sw": "Mdogo wa mapacha",
+  "en": "Younger sibling of twins",
+  "note": "Fraternité, ordre de naissance",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 397,
+  "kilega": "Mugone",
+  "fr": "Une main ne bat pas le tambour",
+  "sw": "Mkono mmoja haupigi ngoma",
+  "en": "One hand cannot beat the drum",
+  "note": "Coopération, entraide",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 398,
+  "kilega": "Mukama-kama",
+  "fr": "Source tarie en saison sèche",
+  "sw": "Kisima hukauka wakati wa kiangazi",
+  "en": "Spring that dries up in the dry season",
+  "note": "Fragilité, impermanence",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": []
+ },
+ {
+  "id": 399,
+  "kilega": "Mukamba",
+  "fr": "Enfant né avec le cordon ombilical enroulé",
+  "sw": "Mtoto aliyezaliwa na kamba ya kitovu",
+  "en": "Child born with the umbilical cord wrapped around",
+  "note": "Destin particulier, lien sacré",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 400,
+  "kilega": "Mukambilwa",
+  "fr": "Personne provoquée",
+  "sw": "Mwenye kuchokozwa",
+  "en": "The provoked one",
+  "note": "Nom de naissance lié à la dispute",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 401,
+  "kilega": "Mukandikwa",
+  "fr": "Celui sur qui tombent tous les problèmes",
+  "sw": "Mwenye kuangukiwa na maneno yote",
+  "en": "The one on whom all problems fall",
+  "note": "Bouc émissaire, porteur de fardeau",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 402,
+  "kilega": "Mukelelwa",
+  "fr": "Provoqué dès l’aube",
+  "sw": "Mwenye kuchokozwa asubuhi",
+  "en": "Provoked at dawn",
+  "note": "Victime de palabres matinales",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 403,
+  "kilega": "Mukelo",
+  "fr": "Né au clair de lune",
+  "sw": "Aliyezaliwa wakati mwezi unaangaza",
+  "en": "Born in the moonlight",
+  "note": "Mystique, retard, lumière nocturne",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 404,
+  "kilega": "Mukile-kile",
+  "fr": "Esprit de la plaine, visiteur imprévu",
+  "sw": "Mtu wa kutokea bila kuarifu",
+  "en": "Spirit of the plain, unexpected visitor",
+  "note": "Apparition, surprise",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 405,
+  "kilega": "Mukindje",
+  "fr": "Né après guérison d’une maladie",
+  "sw": "Mtoto wa mama aliyekuwa mgonjwa",
+  "en": "Born after recovery from an illness",
+  "note": "Résilience, renaissance",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 406,
+  "kilega": "Mukobelwa",
+  "fr": "Celui qu’on guette",
+  "sw": "Mwenye kuviziwa",
+  "en": "The one being watched for",
+  "note": "Méfiance, cible silencieuse",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 407,
+  "kilega": "Mukoko",
+  "fr": "Tronc utile en temps de crue",
+  "sw": "Mgogo wa mto",
+  "en": "Trunk that helps in times of flood",
+  "note": "Importance contextuelle",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 408,
+  "kilega": "Mukokya",
+  "fr": "Dernier régime de banane",
+  "sw": "Ndizi ya mwisho",
+  "en": "Last bunch of bananas",
+  "note": "Survivant, dernier-né",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 409,
+  "kilega": "Mukombo",
+  "fr": "Cadet de la famille",
+  "sw": "Mdogo wa jamaa",
+  "en": "Youngest of the family",
+  "note": "Héritier, chance génétique",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 410,
+  "kilega": "Mukongo",
+  "fr": "Nom d’un arbre",
+  "sw": "Jina la mti",
+  "en": "Name of a tree",
+  "note": "Force, enracinement",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 411,
+  "kilega": "Mukulungu",
+  "fr": "Arbre mal tombé",
+  "sw": "Mti uliokwama",
+  "en": "Tree that fell badly",
+  "note": "Obstacle, destin contrarié",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 412,
+  "kilega": "Mukunda",
+  "fr": "Riche qui gaspille",
+  "sw": "Tajiri anayeharibu",
+  "en": "Wasteful rich man",
+  "note": "Abondance sans sagesse",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 413,
+  "kilega": "Mukungukilwa",
+  "fr": "Celui sur qui on décharge tout",
+  "sw": "Mwenye kubebeshwa kila kitu",
+  "en": "The one everything is dumped on",
+  "note": "Victime, porteur de poids",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 414,
+  "kilega": "Mukuninwa",
+  "fr": "Celui qu’on hait",
+  "sw": "Mwenye kuchukiwa",
+  "en": "The hated one",
+  "note": "Rejet, solitude",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 415,
+  "kilega": "Mukupi",
+  "fr": "Né le jour de l’investiture du chef",
+  "sw": "Mtoto wa siku ya kushimika",
+  "en": "Born on the chief’s investiture day",
+  "note": "Prestige, pouvoir symbolique",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 416,
+  "kilega": "Mukwandume",
+  "fr": "Il ne reste que le souvenir",
+  "sw": "Ukumbusho wa marehemu",
+  "en": "Only the memory remains",
+  "note": "Mémoire, séparation",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 417,
+  "kilega": "Mulaganinwa",
+  "fr": "Séparation",
+  "sw": "Kuagana",
+  "en": "Separation",
+  "note": "Fin de lien, adieu",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 418,
+  "kilega": "Mulanga",
+  "fr": "Arbre dur qui casse les haches",
+  "sw": "Mti mgumu",
+  "en": "Hard tree that breaks axes",
+  "note": "Résistance, force brute",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 419,
+  "kilega": "Mulibya",
+  "fr": "Cadet de la famille",
+  "sw": "Mdogo wa jamaa",
+  "en": "Youngest of the family",
+  "note": "Jeunesse, succession",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 420,
+  "kilega": "Mulinda",
+  "fr": "Caissier",
+  "sw": "Mwenye kuhifadhi mali",
+  "en": "Treasurer",
+  "note": "Gardien de biens",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 421,
+  "kilega": "Mulindwa",
+  "fr": "Nom lié à la protection",
+  "sw": "Mlinzi",
+  "en": "Name linked to protection",
+  "note": "Défenseur, protecteur",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 422,
+  "kilega": "Muloba",
+  "fr": "Terre alcaline pour bétail",
+  "sw": "Ardhi ya kulisha ng’ombe",
+  "en": "Salt lick for cattle",
+  "note": "Fertilité, richesse agricole",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 423,
+  "kilega": "Mulolwa",
+  "fr": "Ce qu’on admire",
+  "sw": "Kitu kinachopendwa",
+  "en": "What one admires",
+  "note": "Beauté, valeur sociale",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 424,
+  "kilega": "Mulonda",
+  "fr": "Vient après Mbilishi",
+  "sw": "Mdogo wa Mbilishi",
+  "en": "Comes after Mbilishi",
+  "note": "Ordre de naissance",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 425,
+  "kilega": "Mulondanyi",
+  "fr": "Héritier légitime",
+  "sw": "Mrithi halali",
+  "en": "Rightful heir",
+  "note": "Lignée, droit coutumier",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 426,
+  "kilega": "Mulungula",
+  "fr": "Progéniture qui élargit la famille",
+  "sw": "Watoto wanaongeza jamaa",
+  "en": "Offspring that enlarge the family",
+  "note": "Croissance familiale",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 427,
+  "kilega": "Mumeme",
+  "fr": "Gourmand",
+  "sw": "Mwenye kula sana",
+  "en": "Glutton",
+  "note": "Désir excessif, insatiabilité",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 428,
+  "kilega": "Munganga",
+  "fr": "Médecin, guérisseur",
+  "sw": "Mganga",
+  "en": "Doctor, healer",
+  "note": "Soin, savoir ancestral",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 429,
+  "kilega": "Munyangi",
+  "fr": "Fille élancée",
+  "sw": "Binti mrefu",
+  "en": "Slender girl",
+  "note": "Élégance, beauté féminine",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 430,
+  "kilega": "Munyololo",
+  "fr": "Enfant né pendant l’emprisonnement du père",
+  "sw": "Mtoto wa mfungwa",
+  "en": "Child born while the father was imprisoned",
+  "note": "Destin lié à l’absence",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 431,
+  "kilega": "Mupenge",
+  "fr": "Nom de renommée, préféré",
+  "sw": "Jina la sifa",
+  "en": "Name of renown, favourite",
+  "note": "Prestige, affection sociale",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 432,
+  "kilega": "Mupila",
+  "fr": "Né pendant la récolte d’hévéa",
+  "sw": "Mtoto wa kuvuna mpira",
+  "en": "Born during the rubber harvest",
+  "note": "Travail, saison productive",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 433,
+  "kilega": "Musamba",
+  "fr": "Gaspilleur d’argent, jamais de dot",
+  "sw": "Mwenye kutumia pesa bila mali ya ndoa",
+  "en": "Squanderer of money, never of bridewealth",
+  "note": "Déséquilibre, irresponsabilité",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 434,
+  "kilega": "Museke",
+  "fr": "Le sable ne fait pas de pot",
+  "sw": "Mchanga hauwezi kutengeneza chungu",
+  "en": "Sand cannot make a pot",
+  "note": "Fragilité, incapacité",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 435,
+  "kilega": "Musekwa",
+  "fr": "Méprisé dans la famille",
+  "sw": "Mwenye kuzarauliwa",
+  "en": "Despised within the family",
+  "note": "Rejet, marginalisation",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 436,
+  "kilega": "Museme",
+  "fr": "Proverbe",
+  "sw": "Methali",
+  "en": "Proverb",
+  "note": "Sagesse populaire",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 437,
+  "kilega": "Mushikwa",
+  "fr": "Nom de naissance lié à des récits sans fin",
+  "sw": "Jina la hadithi isiyoisha",
+  "en": "Birth name linked to endless stories",
+  "note": "Mystère, narration",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 438,
+  "kilega": "Mushilungu",
+  "fr": "À l’étranger, pas de parole",
+  "sw": "Ugenini hauna sauti",
+  "en": "Abroad, you have no voice",
+  "note": "Silence, exil",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 439,
+  "kilega": "Mushimbwa",
+  "fr": "Homme aux problèmes",
+  "sw": "Mwenye matatizo",
+  "en": "Man of troubles",
+  "note": "Fardeau, complexité",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 440,
+  "kilega": "Mushindikwa",
+  "fr": "Repoussé",
+  "sw": "Mwenye kusukumwa",
+  "en": "The rejected one",
+  "note": "Rejet, exclusion",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 441,
+  "kilega": "Mushingilwa",
+  "fr": "Celui qu’on attaque",
+  "sw": "Mwenye kushambuliwa",
+  "en": "The one who is attacked",
+  "note": "Victime collective",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 442,
+  "kilega": "Mushingwa",
+  "fr": "Nom lié à la charge",
+  "sw": "Mwenye mzigo",
+  "en": "Name linked to burden",
+  "note": "Porteur de responsabilité",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 443,
+  "kilega": "Musimbi",
+  "fr": "Né pendant l’initiation",
+  "sw": "Mtoto wa mafunzo ya mababu",
+  "en": "Born during the initiation",
+  "note": "Spiritualité, transmission",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 444,
+  "kilega": "Musingi",
+  "fr": "Bois du tam-tam ou du nid du perroquet",
+  "sw": "Mti wa ngoma / kasuku",
+  "en": "Wood of the drum or the parrot’s nest",
+  "note": "Fondement, tradition",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 445,
+  "kilega": "Musobokelwa",
+  "fr": "Accusé par tous",
+  "sw": "Mwenye kushutumiwa",
+  "en": "Accused by everyone",
+  "note": "Bouc émissaire",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 446,
+  "kilega": "Musolo",
+  "fr": "Bout métallique de la lance / intestins",
+  "sw": "Sehemu ya mkuki / matumbo",
+  "en": "Iron tip of the spear / intestines",
+  "note": "Force, vitalité",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 447,
+  "kilega": "Musombwa",
+  "fr": "Haï, devient haineux",
+  "sw": "Mwenye kuchukiwa anachukia",
+  "en": "Hated, becomes hateful",
+  "note": "Cycle de haine",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 448,
+  "kilega": "Musongesonge",
+  "fr": "Voyageur qui n’oublie pas ses origines",
+  "sw": "Msafiri anayekumbuka nyumbani",
+  "en": "Traveller who never forgets his roots",
+  "note": "Mémoire, attachement",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 449,
+  "kilega": "Mutambo",
+  "fr": "Chef héritier",
+  "sw": "Mrithi wa uongozi",
+  "en": "Heir to the chieftaincy",
+  "note": "Pouvoir, succession",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 450,
+  "kilega": "Mutandi",
+  "fr": "Surface plane",
+  "sw": "Bonde",
+  "en": "Flat land",
+  "note": "Étendue, espace",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 451,
+  "kilega": "Mutekesha",
+  "fr": "Gardien aussi important que le propriétaire",
+  "sw": "Mlinzi ni wa maana kama mwenye mali",
+  "en": "The guardian matters as much as the owner",
+  "note": "Responsabilité partagée",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 452,
+  "kilega": "Mutekulwa",
+  "fr": "Élu, désigné",
+  "sw": "Mteuliwa",
+  "en": "The chosen, the appointed",
+  "note": "Choix, reconnaissance",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 453,
+  "kilega": "Muteleka",
+  "fr": "Isolé",
+  "sw": "Kitu kilicho peke yake",
+  "en": "The isolated one",
+  "note": "Solitude, singularité",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 454,
+  "kilega": "Mutewa",
+  "fr": "Celui dont on parle beaucoup",
+  "sw": "Mwenye kusemwa",
+  "en": "The one much talked about",
+  "note": "Réputation, notoriété",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 455,
+  "kilega": "Mutima",
+  "fr": "Cœur",
+  "sw": "Moyo",
+  "en": "Heart",
+  "note": "Émotion, centre vital",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 456,
+  "kilega": "Mutima wa ôma",
+  "fr": "Homme au cœur dur",
+  "sw": "Mtu mwenye moyo mgumu",
+  "en": "Hard-hearted man",
+  "note": "",
+  "proverb": "",
+  "type": "expression",
+  "letter": "M",
+  "auto": [
+   "sw",
+   "en"
+  ]
+ },
+ {
+  "id": 457,
+  "kilega": "Mutimanwa",
+  "fr": "Cœur blessé",
+  "sw": "Moyo ulioumia",
+  "en": "Wounded heart",
+  "note": "Douleur intérieure",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 458,
+  "kilega": "Mutimbwa",
+  "fr": "Nom lié à la souffrance",
+  "sw": "Jina la mateso",
+  "en": "Name linked to suffering",
+  "note": "Résilience, mémoire",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 459,
+  "kilega": "Mutingamo",
+  "fr": "Nom de sagesse",
+  "sw": "Jina la hekima",
+  "en": "Name of wisdom",
+  "note": "Réflexion, équilibre",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 460,
+  "kilega": "Mutondo",
+  "fr": "Nom d’un arbre",
+  "sw": "Jina la mti",
+  "en": "Name of a tree",
+  "note": "Nature, force",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 461,
+  "kilega": "Mutu-ungi",
+  "fr": "Homme avec les autres",
+  "sw": "Mtu pamoja na wengine",
+  "en": "A man among others",
+  "note": "Communauté, unité",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 462,
+  "kilega": "Mutumbi",
+  "fr": "Nom lié à la tombe",
+  "sw": "Jina la kaburi",
+  "en": "Name linked to the grave",
+  "note": "Mémoire, repos",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 463,
+  "kilega": "Mutumbwa",
+  "fr": "Celui qui est souvent mentionné",
+  "sw": "Mwenye kusemwa mara kwa mara",
+  "en": "The one often mentioned",
+  "note": "Célébrité, impact social",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 464,
+  "kilega": "Mutumoyi",
+  "fr": "Un homme seul ne peut faire la guerre",
+  "sw": "Mtu peke hawezi kuchokoza vita",
+  "en": "One man alone cannot wage war",
+  "note": "Solidarité, force collective",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 465,
+  "kilega": "Mutunwa",
+  "fr": "Né d’une grossesse reniée",
+  "sw": "Mtoto wa mimba iliyokataliwa",
+  "en": "Born of a disowned pregnancy",
+  "note": "Rejet, origine contestée",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 466,
+  "kilega": "Muyengo",
+  "fr": "Sacrifice, offrande",
+  "sw": "Sadaka, matoleo",
+  "en": "Sacrifice, offering",
+  "note": "Spiritualité, don",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 467,
+  "kilega": "Muyikwa",
+  "fr": "Gêné par les paroles",
+  "sw": "Mwenye kushambuliwa na maneno",
+  "en": "Troubled by words",
+  "note": "Honte, parole blessante",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 468,
+  "kilega": "Muziko",
+  "fr": "Sans famille",
+  "sw": "Yule asiye na jamaa",
+  "en": "Without family",
+  "note": "Solitude, perte",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 469,
+  "kilega": "Mwagalwa",
+  "fr": "Jalousé",
+  "sw": "Mwenye kuonewa wivu",
+  "en": "The envied one",
+  "note": "Envie, rivalité",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 470,
+  "kilega": "Mwanda",
+  "fr": "Enseignant, initiateur",
+  "sw": "Mwalimu wa kufundisha",
+  "en": "Teacher, initiator",
+  "note": "Transmission, savoir",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 471,
+  "kilega": "Mwangato",
+  "fr": "Enfant qu’on disait incapable de procréer",
+  "sw": "Mtoto mdogo, mlinicheka",
+  "en": "Child of one said unable to have children",
+  "note": "Surprise, renversement des attentes",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 472,
+  "kilega": "Mwanyuke",
+  "fr": "Petit enfant",
+  "sw": "Mtoto mdogo",
+  "en": "Little child",
+  "note": "Innocence, début de vie",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 473,
+  "kilega": "Mwassa",
+  "fr": "A eu des jumeaux une seule fois",
+  "sw": "Aliyezaa mapacha mara moja",
+  "en": "Had twins only once",
+  "note": "Fécondité, rareté",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 474,
+  "kilega": "Mwati",
+  "fr": "Né de parents du même clan",
+  "sw": "Mtoto wa ukoo mmoja",
+  "en": "Born of parents from the same clan",
+  "note": "Pureté de lignée",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 475,
+  "kilega": "Mwawilaka mwashishii 'a",
+  "fr": "Vous disiez que vous les aviez exterminés",
+  "sw": "Mulizani munazimaliza",
+  "en": "You claimed to have wiped them out",
+  "note": "",
+  "proverb": "",
+  "type": "expression",
+  "letter": "M",
+  "auto": []
+ },
+ {
+  "id": 476,
+  "kilega": "Mwene-batende",
+  "fr": "Responsable des initiés",
+  "sw": "Mwenye kutangulia ku mafunzo",
+  "en": "Leader of the initiates",
+  "note": "Leadership spirituel",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 477,
+  "kilega": "Mwene-batu",
+  "fr": "Responsable des hommes",
+  "sw": "Mwenye kuwa na watu",
+  "en": "Leader of men",
+  "note": "Chef de famille, autorité",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 478,
+  "kilega": "Mwene-lukole",
+  "fr": "Compatissant",
+  "sw": "Mwenye huruma",
+  "en": "Compassionate",
+  "note": "Empathie, bonté",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 479,
+  "kilega": "Mwene-lusiba",
+  "fr": "Propriétaire de colline / source d’information",
+  "sw": "Mwenye habari zote",
+  "en": "Owner of the hill / source of information",
+  "note": "Savoir, pouvoir ancestral",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 480,
+  "kilega": "Mwene-mwenyi",
+  "fr": "Membre de famille influent",
+  "sw": "Ndugu mwenye heshima ao dharau",
+  "en": "Influential family member",
+  "note": "Respect ou humiliation familiale",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 481,
+  "kilega": "Mwenekyai",
+  "fr": "Le terrain suffit à son propriétaire",
+  "sw": "Fasi ya kuchezea ni ya mwenyewe",
+  "en": "The land is enough for its owner",
+  "note": "Satisfaction, contentement",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 482,
+  "kilega": "Mwenga",
+  "fr": "Je vois un peu",
+  "sw": "Naona kidogo",
+  "en": "I see a little",
+  "note": "Perception limitée",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 483,
+  "kilega": "Mwenge",
+  "fr": "Torche pour voir les belles",
+  "sw": "Mwanga wa kuona uzuri",
+  "en": "Torch to see the beauties",
+  "note": "Lumière, révélation",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 484,
+  "kilega": "Mweshi",
+  "fr": "Critiques",
+  "sw": "Masengenyo",
+  "en": "Gossip",
+  "note": "Jugement social",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 485,
+  "kilega": "Mwetaminwa",
+  "fr": "L’orphelin n’a pas de loi",
+  "sw": "Yatima hana sheria",
+  "en": "The orphan has no law",
+  "note": "Faiblesse sociale",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 486,
+  "kilega": "Mwila",
+  "fr": "Ami",
+  "sw": "Rafiki",
+  "en": "Friend",
+  "note": "Amitié, lien affectif",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 487,
+  "kilega": "Mwililikwa",
+  "fr": "Détesté pour sa richesse",
+  "sw": "Mwenye kuchukiwa kwa utajiri",
+  "en": "Hated for his wealth",
+  "note": "Envie, isolement",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 488,
+  "kilega": "Mwilomwihi",
+  "fr": "Petit village avec beaucoup de problèmes",
+  "sw": "Kijiji chenye matatizo",
+  "en": "Small village with many problems",
+  "note": "Complexité cachée",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 489,
+  "kilega": "Mwima",
+  "fr": "Responsable, chef",
+  "sw": "Mwenye kusimamia",
+  "en": "Leader, chief",
+  "note": "Leadership, autorité",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 490,
+  "kilega": "Mwinbilwa",
+  "fr": "N’accepte pas les conseils",
+  "sw": "Asiyesikia shauri",
+  "en": "Does not accept advice",
+  "note": "Têtu, difficile",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 491,
+  "kilega": "Mwindi",
+  "fr": "Fatigue (maigreur du tibia)",
+  "sw": "Uchovu",
+  "en": "Fatigue (thin shins)",
+  "note": "Épuisement, faiblesse",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 492,
+  "kilega": "Mwindo",
+  "fr": "Héros mythique nyanga",
+  "sw": "Mwindo wa Nyanga",
+  "en": "Mythical Nyanga hero",
+  "note": "Courage, épopée",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 493,
+  "kilega": "Mwisimbwa",
+  "fr": "Celui qu’on n’aime pas",
+  "sw": "Asiyependwa",
+  "en": "The unloved one",
+  "note": "Rejet, solitude",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 494,
+  "kilega": "Myalungu",
+  "fr": "Arbres unis par les branches",
+  "sw": "Miti inayounganishwa na majani",
+  "en": "Trees joined by their branches",
+  "note": "Connexion indirecte",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 495,
+  "kilega": "Myango",
+  "fr": "Discussions longues mènent aux querelles",
+  "sw": "Ubishi huleta ugomvi",
+  "en": "Long discussions lead to quarrels",
+  "note": "Parole, conflit",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 496,
+  "kilega": "Myengu",
+  "fr": "Haï à cause de sa richesse",
+  "sw": "Kuchukiwa kwa mali",
+  "en": "Hated because of his wealth",
+  "note": "Envie, rejet social",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 497,
+  "kilega": "Mzingwa",
+  "fr": "Accusé à tort",
+  "sw": "Mwenye kufungwa na maneno mabaya",
+  "en": "Wrongly accused",
+  "note": "Injustice, calomnie",
+  "proverb": "",
+  "type": "nom",
+  "letter": "M",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 498,
+  "kilega": "Na busungu na bubuu'a, akakyano tabou'e",
+  "fr": "Chaque douleur peut être soignée, mais pas la haine",
+  "sw": "Kila uchungu unatibika, lakini si chuki",
+  "en": "Every pain can be healed, but not hatred",
+  "note": "",
+  "proverb": "",
+  "type": "expression",
+  "letter": "N",
+  "auto": [
+   "sw",
+   "en"
+  ]
+ },
+ {
+  "id": 499,
+  "kilega": "Na-Iko",
+  "fr": "Nouveau-né vigoureux",
+  "sw": "Mtoto mwenye nguvu",
+  "en": "Vigorous newborn",
+  "note": "Vitalité, bon augure",
+  "proverb": "",
+  "type": "nom",
+  "letter": "N",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 500,
+  "kilega": "Nakibali",
+  "fr": "Mère de la puce",
+  "sw": "Mama ya kiroboto",
+  "en": "Mother of the flea",
+  "note": "Origine minuscule, ironie",
+  "proverb": "",
+  "type": "nom",
+  "letter": "N",
+  "auto": []
+ },
+ {
+  "id": 501,
+  "kilega": "Nakika",
+  "fr": "Mère de Kika",
+  "sw": "Mama ya Kika",
+  "en": "Mother of Kika",
+  "note": "Lignée, filiation",
+  "proverb": "",
+  "type": "nom",
+  "letter": "N",
+  "auto": [
+   "sw",
+   "en"
+  ]
+ },
+ {
+  "id": 502,
+  "kilega": "Nakilumba",
+  "fr": "Mère d’un homme renommé",
+  "sw": "Mama ya mtu maarufu",
+  "en": "Mother of a renowned man",
+  "note": "Prestige hérité",
+  "proverb": "",
+  "type": "nom",
+  "letter": "N",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 503,
+  "kilega": "Nakumba",
+  "fr": "Mère de Kumba (arbre)",
+  "sw": "Mama ya Kumba",
+  "en": "Mother of Kumba (a tree)",
+  "note": "Nature, force",
+  "proverb": "",
+  "type": "nom",
+  "letter": "N",
+  "auto": [
+   "sw",
+   "en"
+  ]
+ },
+ {
+  "id": 504,
+  "kilega": "Nakyembwa",
+  "fr": "Mère de celui qu’on nourrit abondamment",
+  "sw": "Mama ya anayelishwa sana",
+  "en": "Mother of the one who is fed abundantly",
+  "note": "Abondance, générosité",
+  "proverb": "",
+  "type": "nom",
+  "letter": "N",
+  "auto": [
+   "sw",
+   "en"
+  ]
+ },
+ {
+  "id": 505,
+  "kilega": "Namâbu",
+  "fr": "Né le jour du soutirage de la bière",
+  "sw": "Mtoto wa siku ya kupongoa pombe",
+  "en": "Born on the day the beer was drawn",
+  "note": "Fête, tradition",
+  "proverb": "",
+  "type": "nom",
+  "letter": "N",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 506,
+  "kilega": "Namusaki",
+  "fr": "Mère de Musaki (arbre pour pirogue)",
+  "sw": "Mama ya Musaki",
+  "en": "Mother of Musaki (tree used for canoes)",
+  "note": "Navigation, transmission",
+  "proverb": "",
+  "type": "nom",
+  "letter": "N",
+  "auto": []
+ },
+ {
+  "id": 507,
+  "kilega": "Namwembe",
+  "fr": "Né le jour du brassage de la bière",
+  "sw": "Mtoto wa siku ya kukamua pombe",
+  "en": "Born on the day the beer was brewed",
+  "note": "Joie, rituel",
+  "proverb": "",
+  "type": "nom",
+  "letter": "N",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 508,
+  "kilega": "Namwenge",
+  "fr": "Mère de la lumière",
+  "sw": "Mama ya mwanga",
+  "en": "Mother of light",
+  "note": "Espoir, clarté",
+  "proverb": "",
+  "type": "nom",
+  "letter": "N",
+  "auto": [
+   "sw",
+   "en"
+  ]
+ },
+ {
+  "id": 509,
+  "kilega": "Nashungo",
+  "fr": "Mère de Shungo",
+  "sw": "Mama ya Shungo",
+  "en": "Mother of Shungo",
+  "note": "Filiation directe",
+  "proverb": "",
+  "type": "nom",
+  "letter": "N",
+  "auto": [
+   "sw",
+   "en"
+  ]
+ },
+ {
+  "id": 510,
+  "kilega": "Nawasukwa",
+  "fr": "Corps qui brille",
+  "sw": "Mwili unaong’aa",
+  "en": "Shining body",
+  "note": "Beauté, éclat physique",
+  "proverb": "",
+  "type": "nom",
+  "letter": "N",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 511,
+  "kilega": "Nawenga",
+  "fr": "Mère de Wenga",
+  "sw": "Mama ya Wenga",
+  "en": "Mother of Wenga",
+  "note": "Lignée familiale",
+  "proverb": "",
+  "type": "nom",
+  "letter": "N",
+  "auto": []
+ },
+ {
+  "id": 512,
+  "kilega": "Nawiebula",
+  "fr": "Homme qui se sacrifie",
+  "sw": "Mwenye kujitolea",
+  "en": "Man who sacrifices himself",
+  "note": "Altruisme, courage",
+  "proverb": "",
+  "type": "nom",
+  "letter": "N",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 513,
+  "kilega": "Nawita",
+  "fr": "Mère de Wita",
+  "sw": "Mama ya Wita",
+  "en": "Mother of Wita",
+  "note": "Héritage, filiation",
+  "proverb": "",
+  "type": "nom",
+  "letter": "N",
+  "auto": []
+ },
+ {
+  "id": 514,
+  "kilega": "Ndjimya",
+  "fr": "Chef vivant dans un tronc d’arbre",
+  "sw": "Mwami ndani ya mgogo",
+  "en": "Chief living in a tree trunk",
+  "note": "Humilité, refuge",
+  "proverb": "",
+  "type": "nom",
+  "letter": "N",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 515,
+  "kilega": "Ndoba",
+  "fr": "Fétiche pour tuer",
+  "sw": "Majani ya uchawi",
+  "en": "Fetish used to kill",
+  "note": "Magie, danger",
+  "proverb": "",
+  "type": "nom",
+  "letter": "N",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 516,
+  "kilega": "Nengele",
+  "fr": "Objet qui résonne",
+  "sw": "Kitu kinacholia",
+  "en": "Resounding object",
+  "note": "Son, annonce",
+  "proverb": "",
+  "type": "nom",
+  "letter": "N",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 517,
+  "kilega": "Ngalya",
+  "fr": "Fille unique, dot de tous les garçons",
+  "sw": "Binti wa wavulana wote",
+  "en": "Only daughter, bridewealth for all the boys",
+  "note": "Précieuse, convoitée",
+  "proverb": "",
+  "type": "nom",
+  "letter": "N",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 518,
+  "kilega": "Ngama",
+  "fr": "Héros de guerre, pilier familial",
+  "sw": "Shujaa wa vita",
+  "en": "War hero, family pillar",
+  "note": "Force, confiance",
+  "proverb": "",
+  "type": "nom",
+  "letter": "N",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 519,
+  "kilega": "Ngambwa",
+  "fr": "Oiseau méchant",
+  "sw": "Ndege mkali",
+  "en": "Fierce bird",
+  "note": "Agressivité, solitude",
+  "proverb": "",
+  "type": "nom",
+  "letter": "N",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 520,
+  "kilega": "Ngandu",
+  "fr": "Vie suprême, grade du bwami",
+  "sw": "Cheo cha juu",
+  "en": "Supreme life, a Bwami grade",
+  "note": "Sagesse, autorité",
+  "proverb": "",
+  "type": "nom",
+  "letter": "N",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 521,
+  "kilega": "Ngena",
+  "fr": "Pitié",
+  "sw": "Huruma",
+  "en": "Pity",
+  "note": "Compassion, d ou c eu",
+  "proverb": "",
+  "type": "nom",
+  "letter": "N",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 522,
+  "kilega": "Ngendo",
+  "fr": "Né pendant un voyage",
+  "sw": "Mtoto wa safari",
+  "en": "Born during a journey",
+  "note": "Mouvement, destin nomade",
+  "proverb": "",
+  "type": "nom",
+  "letter": "N",
+  "auto": [
+   "sw",
+   "en"
+  ]
+ },
+ {
+  "id": 523,
+  "kilega": "Ngilingi",
+  "fr": "Seul après avoir été en groupe",
+  "sw": "Kubaki peke",
+  "en": "Alone after being in a group",
+  "note": "Isolement, mémoire",
+  "proverb": "",
+  "type": "nom",
+  "letter": "N",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 524,
+  "kilega": "Ngimbi",
+  "fr": "Nom lié à la parole",
+  "sw": "Maneno ya mulamba",
+  "en": "Name linked to speech",
+  "note": "Discours, sagesse orale",
+  "proverb": "",
+  "type": "nom",
+  "letter": "N",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 525,
+  "kilega": "Nginyi",
+  "fr": "Nom lié à la parole",
+  "sw": "Cfr Kanino",
+  "en": "Name linked to speech",
+  "note": "Communication",
+  "proverb": "",
+  "type": "nom",
+  "letter": "N",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 526,
+  "kilega": "Ngolombe",
+  "fr": "Bracelet",
+  "sw": "Kikomo",
+  "en": "Bracelet",
+  "note": "Ornement, lien",
+  "proverb": "",
+  "type": "nom",
+  "letter": "N",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 527,
+  "kilega": "Ngombe",
+  "fr": "Nom de garçon unique",
+  "sw": "Mtoto wa pekee",
+  "en": "Name of an only son",
+  "note": "Précieux, fragile",
+  "proverb": "",
+  "type": "nom",
+  "letter": "N",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 528,
+  "kilega": "Ngomu",
+  "fr": "Corde rompue, on reste nu",
+  "sw": "Kamba ikikatika unabaki uchi",
+  "en": "When the rope breaks, you are left naked",
+  "note": "Perte, vulnérabilité",
+  "proverb": "",
+  "type": "nom",
+  "letter": "N",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 529,
+  "kilega": "Ngulubya",
+  "fr": "Mauvais temps",
+  "sw": "Wakati mbaya",
+  "en": "Bad weather",
+  "note": "Difficulté, épreuve",
+  "proverb": "",
+  "type": "nom",
+  "letter": "N",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 530,
+  "kilega": "Ngyala",
+  "fr": "Manque de nourriture",
+  "sw": "Ukosefu wa chakula",
+  "en": "Lack of food",
+  "note": "Pauvreté, besoin",
+  "proverb": "",
+  "type": "nom",
+  "letter": "N",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 531,
+  "kilega": "Nombi",
+  "fr": "Oiseau bavard",
+  "sw": "Ndege anayesema sana",
+  "en": "Talkative bird",
+  "note": "Parole excessive",
+  "proverb": "",
+  "type": "nom",
+  "letter": "N",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 532,
+  "kilega": "Nondo",
+  "fr": "Marteau",
+  "sw": "Nyundo",
+  "en": "Hammer",
+  "note": "Force, outil",
+  "proverb": "",
+  "type": "nom",
+  "letter": "N",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 533,
+  "kilega": "Nyabusunga",
+  "fr": "Cf. Basunga",
+  "sw": "Tazama Basunga",
+  "en": "See Basunga",
+  "note": "Lignée, clan",
+  "proverb": "",
+  "type": "nom",
+  "letter": "N",
+  "auto": [
+   "sw",
+   "en"
+  ]
+ },
+ {
+  "id": 534,
+  "kilega": "Nyamashabo",
+  "fr": "Homme souvent frappé par le deuil",
+  "sw": "Mtu aliye fiwa mara nyingi",
+  "en": "Man often struck by bereavement",
+  "note": "Douleur répétée",
+  "proverb": "",
+  "type": "nom",
+  "letter": "N",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 535,
+  "kilega": "Nyamatomwa",
+  "fr": "Viande préférée",
+  "sw": "Nyama inayopendwa",
+  "en": "Favourite meat",
+  "note": "Désir, plaisir",
+  "proverb": "",
+  "type": "nom",
+  "letter": "N",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 536,
+  "kilega": "Nyangi",
+  "fr": "Homme brun",
+  "sw": "Mtu mwekundu",
+  "en": "Brown-skinned man",
+  "note": "Apparence, identité",
+  "proverb": "",
+  "type": "nom",
+  "letter": "N",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 537,
+  "kilega": "Nyongolo",
+  "fr": "Personne non aimée",
+  "sw": "Asiyependwa",
+  "en": "Unloved person",
+  "note": "Rejet, solitude",
+  "proverb": "",
+  "type": "nom",
+  "letter": "N",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 538,
+  "kilega": "Nyumba ya babo",
+  "fr": "Maison familiale, caractère héréditaire",
+  "sw": "Tabia ya jamaa",
+  "en": "Family house, inherited character",
+  "note": "Héritage, transmission",
+  "proverb": "",
+  "type": "expression",
+  "letter": "N",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 539,
+  "kilega": "Paa",
+  "fr": "Discussion",
+  "sw": "Uhishi",
+  "en": "Conversation / Debate",
+  "note": "",
+  "proverb": "",
+  "type": "nom",
+  "letter": "P",
+  "auto": []
+ },
+ {
+  "id": 540,
+  "kilega": "Palambibo",
+  "fr": "L’initiation ne se subit pas deux fois",
+  "sw": "Bwali haifanyiki mara mbili",
+  "en": "Initiation is sacred and unique",
+  "note": "",
+  "proverb": "",
+  "type": "nom",
+  "letter": "P",
+  "auto": []
+ },
+ {
+  "id": 541,
+  "kilega": "Pambala",
+  "fr": "Nom de gloire pour un orgueilleux",
+  "sw": "Jina la sifa kwa mwenye kiburi",
+  "en": "Title of pride",
+  "note": "",
+  "proverb": "",
+  "type": "nom",
+  "letter": "P",
+  "auto": []
+ },
+ {
+  "id": 542,
+  "kilega": "Pangilwa",
+  "fr": "Complot inconnu",
+  "sw": "Shauri lisilojulikana",
+  "en": "Hidden plot",
+  "note": "",
+  "proverb": "",
+  "type": "nom",
+  "letter": "P",
+  "auto": []
+ },
+ {
+  "id": 543,
+  "kilega": "Penge",
+  "fr": "Gros oiseau",
+  "sw": "Ndege mkubwa",
+  "en": "Large bird",
+  "note": "",
+  "proverb": "",
+  "type": "nom",
+  "letter": "P",
+  "auto": []
+ },
+ {
+  "id": 544,
+  "kilega": "Pika",
+  "fr": "Foyer inutilement fatigué",
+  "sw": "Moto unaochoka bure",
+  "en": "Fire that burns in vain",
+  "note": "",
+  "proverb": "",
+  "type": "nom",
+  "letter": "P",
+  "auto": []
+ },
+ {
+  "id": 545,
+  "kilega": "Pimbi",
+  "fr": "Bracelet d’investiture",
+  "sw": "Bangili ya heshima",
+  "en": "Ivory bracelet of initiation",
+  "note": "",
+  "proverb": "",
+  "type": "nom",
+  "letter": "P",
+  "auto": []
+ },
+ {
+  "id": 546,
+  "kilega": "Pinzi",
+  "fr": "Complot",
+  "sw": "Shauri ya kumzuru",
+  "en": "Scheme / conspiracy",
+  "note": "",
+  "proverb": "",
+  "type": "nom",
+  "letter": "P",
+  "auto": []
+ },
+ {
+  "id": 547,
+  "kilega": "Ponga",
+  "fr": "Pitié rare",
+  "sw": "Huruma adimu",
+  "en": "Rare compassion",
+  "note": "",
+  "proverb": "",
+  "type": "nom",
+  "letter": "P",
+  "auto": []
+ },
+ {
+  "id": 548,
+  "kilega": "Pongo",
+  "fr": "Une anguille ne prend pas toute la rivière",
+  "sw": "Samaki mmoja hawezi kuchukua mto",
+  "en": "One cannot dominate all",
+  "note": "",
+  "proverb": "",
+  "type": "nom",
+  "letter": "P",
+  "auto": []
+ },
+ {
+  "id": 549,
+  "kilega": "Poô",
+  "fr": "Indiscret",
+  "sw": "Asiye linda siri",
+  "en": "Indiscreet person",
+  "note": "",
+  "proverb": "",
+  "type": "nom",
+  "letter": "P",
+  "auto": []
+ },
+ {
+  "id": 550,
+  "kilega": "Punzu",
+  "fr": "Enfant né lors de l’intronisation d’un chef",
+  "sw": "Mtoto wa siku ya kusimikwa",
+  "en": "Child of enthronement",
+  "note": "",
+  "proverb": "",
+  "type": "nom",
+  "letter": "P",
+  "auto": []
+ },
+ {
+  "id": 551,
+  "kilega": "Pute",
+  "fr": "Brigand, homme vigoureux",
+  "sw": "Mtu wa vita",
+  "en": "Warrior / fighter",
+  "note": "",
+  "proverb": "",
+  "type": "nom",
+  "letter": "P",
+  "auto": []
+ },
+ {
+  "id": 552,
+  "kilega": "Salo",
+  "fr": "Discussion",
+  "sw": "Majadiliano",
+  "en": "Conversation",
+  "note": "",
+  "proverb": "",
+  "type": "nom",
+  "letter": "S",
+  "auto": []
+ },
+ {
+  "id": 553,
+  "kilega": "Sambulila",
+  "fr": "Saleté, querelle pour des déchets",
+  "sw": "Uchafu, ugomvi wa nyasi",
+  "en": "Quarrel over scraps",
+  "note": "",
+  "proverb": "",
+  "type": "nom",
+  "letter": "S",
+  "auto": []
+ },
+ {
+  "id": 554,
+  "kilega": "Samisange",
+  "fr": "Homme élancé",
+  "sw": "Mtu mrefu",
+  "en": "Tall man",
+  "note": "",
+  "proverb": "",
+  "type": "nom",
+  "letter": "S",
+  "auto": []
+ },
+ {
+  "id": 555,
+  "kilega": "Sanganyi",
+  "fr": "Belle fille",
+  "sw": "Msichana mrembo",
+  "en": "Beautiful girl",
+  "note": "",
+  "proverb": "",
+  "type": "nom",
+  "letter": "S",
+  "auto": []
+ },
+ {
+  "id": 556,
+  "kilega": "Sangya",
+  "fr": "Enfant né pendant le deuil",
+  "sw": "Mtoto wa kilio",
+  "en": "Child born in mourning",
+  "note": "",
+  "proverb": "",
+  "type": "nom",
+  "letter": "S",
+  "auto": []
+ },
+ {
+  "id": 557,
+  "kilega": "Sengo",
+  "fr": "Sac coutumier du chef",
+  "sw": "Ndala ya mwami",
+  "en": "Chief’s ceremonial bag",
+  "note": "",
+  "proverb": "",
+  "type": "nom",
+  "letter": "S",
+  "auto": []
+ },
+ {
+  "id": 558,
+  "kilega": "Shabilenge",
+  "fr": "Nom d’une jolie",
+  "sw": "Jina la binti",
+  "en": "Name of a",
+  "note": "",
+  "proverb": "",
+  "type": "nom",
+  "letter": "S",
+  "auto": []
+ },
+ {
+  "id": 559,
+  "kilega": "Shakalili",
+  "fr": "Beauté d’une femme",
+  "sw": "Uzuri wa mwanamke",
+  "en": "Woman’s beauty",
+  "note": "",
+  "proverb": "",
+  "type": "nom",
+  "letter": "S",
+  "auto": []
+ },
+ {
+  "id": 560,
+  "kilega": "Shakangana",
+  "fr": "Ceux dans le même sac ne s’entendent pas",
+  "sw": "Waliomo mfukoni hawapatani",
+  "en": "Those in the same bag don’t get along",
+  "note": "",
+  "proverb": "",
+  "type": "nom",
+  "letter": "S",
+  "auto": []
+ },
+ {
+  "id": 561,
+  "kilega": "Shamitamba",
+  "fr": "Garçon avec plusieurs sœurs",
+  "sw": "Mvulana mwenye dada wengi",
+  "en": "Boy with many sisters",
+  "note": "",
+  "proverb": "",
+  "type": "nom",
+  "letter": "S",
+  "auto": []
+ },
+ {
+  "id": 562,
+  "kilega": "Shamukindi",
+  "fr": "Noirâtre, noctambule",
+  "sw": "Mtu mweusi, anayependa usiku",
+  "en": "Dark-skinned, night wanderer",
+  "note": "",
+  "proverb": "",
+  "type": "nom",
+  "letter": "S",
+  "auto": []
+ },
+ {
+  "id": 563,
+  "kilega": "Shimamba",
+  "fr": "Se lever",
+  "sw": "Kusimama",
+  "en": "To rise",
+  "note": "",
+  "proverb": "",
+  "type": "nom",
+  "letter": "S",
+  "auto": []
+ },
+ {
+  "id": 564,
+  "kilega": "Sinda",
+  "fr": "Cimetière, tombe qui cache les beaux",
+  "sw": "Kaburi la wafu wazuri",
+  "en": "Grave hiding the beautiful",
+  "note": "",
+  "proverb": "",
+  "type": "nom",
+  "letter": "S",
+  "auto": []
+ },
+ {
+  "id": 565,
+  "kilega": "Sombolela",
+  "fr": "Choisissez comme vous voulez",
+  "sw": "Chagua unavyopenda",
+  "en": "Choose as you wish",
+  "note": "",
+  "proverb": "",
+  "type": "nom",
+  "letter": "S",
+  "auto": []
+ },
+ {
+  "id": 566,
+  "kilega": "Songa",
+  "fr": "Premier né des jumeaux",
+  "sw": "Mtoto wa kwanza kati ya mapacha",
+  "en": "Firstborn twin",
+  "note": "",
+  "proverb": "",
+  "type": "nom",
+  "letter": "S",
+  "auto": []
+ },
+ {
+  "id": 567,
+  "kilega": "Subya",
+  "fr": "Rentre dans ta maison, elle ne mord pas",
+  "sw": "Rudi nyumbani, haikuli mtu",
+  "en": "Return home, it won’t harm you",
+  "note": "",
+  "proverb": "",
+  "type": "nom",
+  "letter": "S",
+  "auto": []
+ },
+ {
+  "id": 568,
+  "kilega": "Tabatu",
+  "fr": "Personnes sans bon caractère",
+  "sw": "Wasiokuwa na tabia nzuri",
+  "en": "People of bad character",
+  "note": "Référence morale à la conduite sociale.",
+  "proverb": "",
+  "type": "nom",
+  "letter": "T",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 569,
+  "kilega": "Tabili byobe bibyo (lubolo)",
+  "fr": "Cela ne vous appartient pas",
+  "sw": "Hiyo si yenu",
+  "en": "This does not belong to you",
+  "note": "Expression de rejet ou de ségrégation.",
+  "proverb": "",
+  "type": "expression",
+  "letter": "T",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 570,
+  "kilega": "Tabilumbe",
+  "fr": "Ceux qui n’auront jamais la renommée (nom de deuil)",
+  "sw": "Watu wasiovuma",
+  "en": "Those who will never be renowned (mourning name)",
+  "note": "Nom donné dans le contexte du deuil, marque d’humilité ou de destin.",
+  "proverb": "",
+  "type": "nom",
+  "letter": "T",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 571,
+  "kilega": "Takibike / Takubusoga / Talikaninwe",
+  "fr": "Celui qui ne sait pas unir les siens",
+  "sw": "Asiyeunganisha jamaa",
+  "en": "One who cannot unite his own people",
+  "note": "Figure du chef défaillant ou du membre isolé",
+  "proverb": "",
+  "type": "expression",
+  "letter": "T",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 572,
+  "kilega": "Tambwe",
+  "fr": "Le lion est un animal dangereux",
+  "sw": "Simba ni mnyama hatari",
+  "en": "The lion is a dangerous animal",
+  "note": "Symbole de puissance et de menace.",
+  "proverb": "",
+  "type": "nom",
+  "letter": "T",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 573,
+  "kilega": "Tamitunda",
+  "fr": "Nous vous respectons",
+  "sw": "Tunawaheshimu",
+  "en": "We respect you",
+  "note": "Expression de respect collectif.",
+  "proverb": "",
+  "type": "nom",
+  "letter": "T",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 574,
+  "kilega": "Tamuli ilongo isoka",
+  "fr": "Vous ne formez pas un bon clan",
+  "sw": "Ninyi si kabila nzuri",
+  "en": "You do not make a good clan",
+  "note": "Critique sur la cohésion familiale.",
+  "proverb": "",
+  "type": "expression",
+  "letter": "T",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 575,
+  "kilega": "Tauli busoka mw’ilako",
+  "fr": "La bonté n’est pas de ce monde",
+  "sw": "Dunia hii haina wema",
+  "en": "Goodness is not of this world",
+  "note": "Proverbe philosophique sur la dureté du monde.",
+  "proverb": "",
+  "type": "expression",
+  "letter": "T",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 576,
+  "kilega": "Tawamo",
+  "fr": "Celui qui se sépare de la famille",
+  "sw": "Yule anayejitenga na jamaa",
+  "en": "One who breaks away from the family",
+  "note": "Image de rupture sociale ou d’exil volontaire.",
+  "proverb": "",
+  "type": "nom",
+  "letter": "T",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 577,
+  "kilega": "Tawimbo",
+  "fr": "Celui qui n’est pas de cette famille",
+  "sw": "Asiye wa jamaa hii",
+  "en": "One who is not of this family",
+  "note": "Marque d’exclusion ou d’origine étrangère.",
+  "proverb": "",
+  "type": "nom",
+  "letter": "T",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 578,
+  "kilega": "Tendilonge",
+  "fr": "Marchons avec prudence",
+  "sw": "Twende kwa tahadhari",
+  "en": "Let us walk carefully",
+  "note": "Appel à la sagesse et à l’ordre.",
+  "proverb": "",
+  "type": "nom",
+  "letter": "T",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 579,
+  "kilega": "Tenga",
+  "fr": "Celui qui bouscule les autres",
+  "sw": "Anaye sukuma wengine",
+  "en": "One who pushes others around",
+  "note": "Personne agitée ou perturbatrice.",
+  "proverb": "",
+  "type": "nom",
+  "letter": "T",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 580,
+  "kilega": "Tikwima (Kigonza)",
+  "fr": "C’est la famille royale qui doit régner",
+  "sw": "Ni ukoo wa kifalme unapaswa kutawala",
+  "en": "It is the royal family that must reign",
+  "note": "Affirmation de légitimité politique ou coutumière.",
+  "proverb": "",
+  "type": "nom",
+  "letter": "T",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 581,
+  "kilega": "Tombo",
+  "fr": "Nouveau-né qui remplace un défunt",
+  "sw": "Mtoto anayechukua nafasi ya marehemu",
+  "en": "Newborn who replaces a deceased person",
+  "note": "Symbole de continuité et de renaissance.",
+  "proverb": "",
+  "type": "nom",
+  "letter": "T",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 582,
+  "kilega": "Tubembe / Tubombe",
+  "fr": "Filles de... (lignée féminine)",
+  "sw": "Wasichana wa...",
+  "en": "Daughters of… (female lineage)",
+  "note": "Marque d’appartenance généalogique.",
+  "proverb": "",
+  "type": "expression",
+  "letter": "T",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 583,
+  "kilega": "Tubongye, Tumunwe",
+  "fr": "Parlons et restons ensemble",
+  "sw": "Tusemezane na tubaki pamoja",
+  "en": "Let us talk and stay together",
+  "note": "Invitation à la cohésion et au dialogue.",
+  "proverb": "",
+  "type": "expression",
+  "letter": "T",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 584,
+  "kilega": "Tumunwe wa basoshu na babibu muonga",
+  "fr": "Reposons-nous, les paresseux et les vigoureux se séparent",
+  "sw": "Tupumzike, wavivu na wenye nguvu kila mmoja mahali pake",
+  "en": "Let us rest: the lazy and the strong part ways",
+  "note": "Proverbe sur la répartition naturelle des rôles.",
+  "proverb": "",
+  "type": "expression",
+  "letter": "T",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 585,
+  "kilega": "Twikile, tuye, tushinge",
+  "fr": "Partons, allons, construisons",
+  "sw": "Tuende, twende, tujenge",
+  "en": "Let’s leave, let’s go, let’s build",
+  "note": "Appel à l’action collective.",
+  "proverb": "",
+  "type": "expression",
+  "letter": "T",
+  "auto": [
+   "en"
+  ]
+ },
+ {
+  "id": 586,
+  "kilega": "Uba tindulwe mbula na ngoyi tindulwe injikolo",
+  "fr": "On ne prononce pas le nom de la foudre pendant la pluie ni celui du léopard la nuit",
+  "sw": "Usitaje jina la radi wakati wa mvua wala jina la simba usiku",
+  "en": "Do not mention lightning during rain nor leopard at night",
+  "note": "",
+  "proverb": "",
+  "type": "expression",
+  "letter": "U",
+  "auto": []
+ },
+ {
+  "id": 587,
+  "kilega": "Ubota u’a lweu ûamwiishe u pala",
+  "fr": "La douceur de la corde lisse du palmier lui permet de participer à la fête royale",
+  "sw": "Kwa ajili ya ulegevu yake, kamba ya ibondo ilifika kwenye sherehe ya kifalme",
+  "en": "The softness of the smooth palm rope earned it a place at the royal feast",
+  "note": "",
+  "proverb": "",
+  "type": "expression",
+  "letter": "U",
+  "auto": []
+ },
+ {
+  "id": 588,
+  "kilega": "Ulinganya u’atinga umona",
+  "fr": "La réflexion dépasse la vue",
+  "sw": "Mawazo yanashinda kuona",
+  "en": "Thought surpasses sight",
+  "note": "",
+  "proverb": "",
+  "type": "expression",
+  "letter": "U",
+  "auto": []
+ },
+ {
+  "id": 589,
+  "kilega": "Unakôna ikabobisoka alingeumona",
+  "fr": "Pour bien partager, il faut savoir le faire",
+  "sw": "Kugawa vizuri kunahitaji hekima",
+  "en": "To share well, one must knowhow",
+  "note": "",
+  "proverb": "",
+  "type": "expression",
+  "letter": "U",
+  "auto": []
+ },
+ {
+  "id": 590,
+  "kilega": "Ungnbyetutabikonwe",
+  "fr": "Protège nos biens",
+  "sw": "Linda mali yetu",
+  "en": "Protect our belongings",
+  "note": "",
+  "proverb": "",
+  "type": "nom",
+  "letter": "U",
+  "auto": []
+ },
+ {
+  "id": 591,
+  "kilega": "Uno mutu atu'inya",
+  "fr": "Nous avons assez avec cet homme",
+  "sw": "Tumetosheka na mtu huyu",
+  "en": "We have had enough of this man",
+  "note": "",
+  "proverb": "",
+  "type": "expression",
+  "letter": "U",
+  "auto": [
+   "sw",
+   "en"
+  ]
+ },
+ {
+  "id": 592,
+  "kilega": "U’abene",
+  "fr": "Chez autrui, on ne peut rien dire",
+  "sw": "Kwa wengine huwezi kusema",
+  "en": "At others’ place, you can’t speak",
+  "note": "Silence imposé, soumission sociale",
+  "proverb": "",
+  "type": "nom",
+  "letter": "U",
+  "auto": []
+ },
+ {
+  "id": 593,
+  "kilega": "Wa nduma alamatabeshe",
+  "fr": "Le rancunier vit longtemps mais ne récolte pas",
+  "sw": "Mtu mwenye chukihuishi sana lakinihavuni",
+  "en": "The resentful lives long but reap s nothing",
+  "note": "",
+  "proverb": "",
+  "type": "expression",
+  "letter": "W",
+  "auto": []
+ },
+ {
+  "id": 594,
+  "kilega": "Wa nduma tiyilemakyi",
+  "fr": "Le rancunier ne peut faire le lavement seul",
+  "sw": "Mtu mwenye rohombaya hawezi kujisaidia",
+  "en": "The bitter person cannot cleanse himself alone",
+  "note": "",
+  "proverb": "",
+  "type": "expression",
+  "letter": "W",
+  "auto": []
+ },
+ {
+  "id": 595,
+  "kilega": "Wa-mutù i wikyi umulondâ shishi",
+  "fr": "L’ennemi d’une personne se trouve souvent dans sa famille",
+  "sw": "Adui wa mtu ni wa nyumbani mwake",
+  "en": "A person’s enemy is often within their own family",
+  "note": "",
+  "proverb": "",
+  "type": "expression",
+  "letter": "W",
+  "auto": []
+ },
+ {
+  "id": 596,
+  "kilega": "Waba",
+  "fr": "Nom personnel ou clanique",
+  "sw": "Jina la ukoo",
+  "en": "Clan or personal name",
+  "note": "",
+  "proverb": "",
+  "type": "nom",
+  "letter": "W",
+  "auto": []
+ },
+ {
+  "id": 597,
+  "kilega": "Wababili",
+  "fr": "Ceux qui sont deux / jumeaux",
+  "sw": "Watu wawili /mapacha",
+  "en": "The two / twins",
+  "note": "",
+  "proverb": "",
+  "type": "nom",
+  "letter": "W",
+  "auto": []
+ },
+ {
+  "id": 598,
+  "kilega": "Wabatinga",
+  "fr": "Ceux qui bougent / qui remuent",
+  "sw": "Wanaosonga /wanaobadilika",
+  "en": "Movers / restless ones",
+  "note": "",
+  "proverb": "",
+  "type": "nom",
+  "letter": "W",
+  "auto": []
+ },
+ {
+  "id": 599,
+  "kilega": "Wabelile wa souboowamanyakaikyo",
+  "fr": "Tu avais fracturé le bras de ton frère en oubliant que laguerre viendra",
+  "sw": "Ulivunja mkonowa nduguyo bilakujua vita itakuja",
+  "en": "You broke your brother’s arm forgetting war may come",
+  "note": "",
+  "proverb": "",
+  "type": "expression",
+  "letter": "W",
+  "auto": []
+ },
+ {
+  "id": 600,
+  "kilega": "Wabenga",
+  "fr": "Ceux qui sont appelés / convoqués",
+  "sw": "Waliyoitwa",
+  "en": "The called ones",
+  "note": "",
+  "proverb": "",
+  "type": "nom",
+  "letter": "W",
+  "auto": []
+ },
+ {
+  "id": 601,
+  "kilega": "Wabesha",
+  "fr": "Ceux nés avec dela mousse dans la bouche",
+  "sw": "Waliyozaliwa napovu mdomoni",
+  "en": "Those born with foam in the mouth",
+  "note": "",
+  "proverb": "",
+  "type": "nom",
+  "letter": "W",
+  "auto": []
+ },
+ {
+  "id": 602,
+  "kilega": "Wabilindila",
+  "fr": "Ceux qui protègent",
+  "sw": "Wanaolinda",
+  "en": "The protectors",
+  "note": "",
+  "proverb": "",
+  "type": "nom",
+  "letter": "W",
+  "auto": []
+ },
+ {
+  "id": 603,
+  "kilega": "Wabisa-wami",
+  "fr": "Ceux qui cachent les chefs",
+  "sw": "Wanaoficha wakuu",
+  "en": "Those who hide the chiefs",
+  "note": "",
+  "proverb": "",
+  "type": "nom",
+  "letter": "W",
+  "auto": []
+ },
+ {
+  "id": 604,
+  "kilega": "Wabiwa",
+  "fr": "Nom donné à la fille après sa naissance",
+  "sw": "Jina la mtoto binti wakati anapozaliwa",
+  "en": "Name given to a newborn girl",
+  "note": "",
+  "proverb": "",
+  "type": "nom",
+  "letter": "W",
+  "auto": []
+ },
+ {
+  "id": 605,
+  "kilega": "Wabula Ombe tabusubye",
+  "fr": "La volonté de Dieu est irréversible",
+  "sw": "Neno la Mungu halibadiriki",
+  "en": "God’s will cannot be changed",
+  "note": "",
+  "proverb": "",
+  "type": "expression",
+  "letter": "W",
+  "auto": []
+ },
+ {
+  "id": 606,
+  "kilega": "Wabulanda tabusombwe",
+  "fr": "Tu le fabriques, mais ne te fâche pas plus tard",
+  "sw": "Unaitengeneza, ila usiichukie baadaye",
+  "en": "You made it, don’t resent it later",
+  "note": "",
+  "proverb": "",
+  "type": "nom",
+  "letter": "W",
+  "auto": []
+ },
+ {
+  "id": 607,
+  "kilega": "Wabulasa ali wau’ata itu",
+  "fr": "Celui qui détient quelque chose",
+  "sw": "Mwenye kuwa na kitu fulani",
+  "en": "The one who possesses something",
+  "note": "",
+  "proverb": "",
+  "type": "expression",
+  "letter": "W",
+  "auto": []
+ },
+ {
+  "id": 608,
+  "kilega": "Waiengo",
+  "fr": "Un roi mauvais est fui par tous",
+  "sw": "Mwami mbaya anakimbiliwa na wote",
+  "en": "A bad king is abandoned by all",
+  "note": "",
+  "proverb": "",
+  "type": "nom",
+  "letter": "W",
+  "auto": []
+ },
+ {
+  "id": 609,
+  "kilega": "Wakandwa",
+  "fr": "Le soupçonné l’est souvent pour rien",
+  "sw": "Anayezaniwa japo hakufanya kitu",
+  "en": "The suspected is often innocent",
+  "note": "",
+  "proverb": "",
+  "type": "nom",
+  "letter": "W",
+  "auto": []
+ },
+ {
+  "id": 610,
+  "kilega": "Wakenge",
+  "fr": "Dans la souche apparaît un autre zèbre",
+  "sw": "Twiga amezaliwa na twiga ingine",
+  "en": "From the stump, another zebra is born",
+  "note": "",
+  "proverb": "",
+  "type": "nom",
+  "letter": "W",
+  "auto": []
+ },
+ {
+  "id": 611,
+  "kilega": "Wakilongo",
+  "fr": "Un membre de famille est comme un fruit de palmier",
+  "sw": "Ndugu ni kama tunda la mnazi",
+  "en": "A relative is like a palm fruit",
+  "note": "",
+  "proverb": "",
+  "type": "nom",
+  "letter": "W",
+  "auto": []
+ },
+ {
+  "id": 612,
+  "kilega": "Wakubenga",
+  "fr": "Celui qui te hait amplifie tes fautes",
+  "sw": "Mwenye kukuchukia anazidisha makosa yako",
+  "en": "Your hater magnifies your flaws",
+  "note": "",
+  "proverb": "",
+  "type": "nom",
+  "letter": "W",
+  "auto": []
+ },
+ {
+  "id": 613,
+  "kilega": "Wakulikila",
+  "fr": "Le méprisé",
+  "sw": "Mwenye kuzarauliwa",
+  "en": "The despised one",
+  "note": "",
+  "proverb": "",
+  "type": "nom",
+  "letter": "W",
+  "auto": []
+ },
+ {
+  "id": 614,
+  "kilega": "Wakulungwa",
+  "fr": "Celui qui est encerclé",
+  "sw": "Mwenye kuzungukwa",
+  "en": "Surrounded person",
+  "note": "",
+  "proverb": "",
+  "type": "nom",
+  "letter": "W",
+  "auto": []
+ },
+ {
+  "id": 615,
+  "kilega": "Wakuneka",
+  "fr": "Tu transportes un bagage qui pèse",
+  "sw": "Mzigo mzito",
+  "en": "You carry a heavy burden",
+  "note": "",
+  "proverb": "",
+  "type": "nom",
+  "letter": "W",
+  "auto": []
+ },
+ {
+  "id": 616,
+  "kilega": "Wakusomba",
+  "fr": "Celui qui te hait ne loue pas tes bienfaits",
+  "sw": "Adui hawezi kusifia mema yako",
+  "en": "Your enemy won’t praise your good deeds",
+  "note": "",
+  "proverb": "",
+  "type": "nom",
+  "letter": "W",
+  "auto": []
+ },
+ {
+  "id": 617,
+  "kilega": "Wakuyika",
+  "fr": "Tu ne sauras jamais qui te guette",
+  "sw": "Huwezi kujua anayekuchunguza",
+  "en": "You never know who watches you",
+  "note": "",
+  "proverb": "",
+  "type": "nom",
+  "letter": "W",
+  "auto": []
+ },
+ {
+  "id": 618,
+  "kilega": "Walilakwa",
+  "fr": "Quelqu’un qu’on cherchait",
+  "sw": "Aliye tafutwa",
+  "en": "Someone who was sought",
+  "note": "",
+  "proverb": "",
+  "type": "nom",
+  "letter": "W",
+  "auto": []
+ },
+ {
+  "id": 619,
+  "kilega": "Walingile ulumbila imwene ndume",
+  "fr": "Qui se plaint le premier a raison",
+  "sw": "Anayelalamika kwanza ana haki",
+  "en": "First to complain is often right",
+  "note": "",
+  "proverb": "",
+  "type": "expression",
+  "letter": "W",
+  "auto": []
+ },
+ {
+  "id": 620,
+  "kilega": "Walisso wayanwa mubili tabuyanwe mishinga",
+  "fr": "Tu peux hériter la figure de ton père mais pas son caractère",
+  "sw": "Unaweza kurithi sura ya baba lakini si tabia yake",
+  "en": "You may inherit your father’s face, but not his character",
+  "note": "",
+  "proverb": "",
+  "type": "expression",
+  "letter": "W",
+  "auto": []
+ },
+ {
+  "id": 621,
+  "kilega": "Walolaka tutende ube washabia u pala",
+  "fr": "Si tu n’as pas contribué, tu n’as rien à dire",
+  "sw": "Usipotoa mchango hauna la kusema",
+  "en": "If you didn’t contribute, you have no say",
+  "note": "",
+  "proverb": "",
+  "type": "expression",
+  "letter": "W",
+  "auto": []
+ },
+ {
+  "id": 622,
+  "kilega": "Walubila (Mulobi)",
+  "fr": "Les pêcheurs se connaissent",
+  "sw": "Wavuaji wanajuana",
+  "en": "Fishermen know each other",
+  "note": "",
+  "proverb": "",
+  "type": "nom",
+  "letter": "W",
+  "auto": []
+ },
+ {
+  "id": 623,
+  "kilega": "Walumba mulumbo taushinde",
+  "fr": "Une personne renommée ne s’efface jamais",
+  "sw": "Mwenye sifa hawezi kusahaulika",
+  "en": "A renowned person is never forgotten",
+  "note": "",
+  "proverb": "",
+  "type": "expression",
+  "letter": "W",
+  "auto": []
+ },
+ {
+  "id": 624,
+  "kilega": "Walumbuka / Walumbua ali mutu wikyiwi",
+  "fr": "Celui qui est connu",
+  "sw": "Mwenye kujulikana",
+  "en": "The one who is known",
+  "note": "",
+  "proverb": "",
+  "type": "expression",
+  "letter": "W",
+  "auto": []
+ },
+ {
+  "id": 625,
+  "kilega": "Walumona ali mwene sherehe",
+  "fr": "Celui qui connaît la cérémonie initie les autres",
+  "sw": "Mwenye kuelewa sherehe anaongoza wengine",
+  "en": "The one who knows the ritual leads others",
+  "note": "",
+  "proverb": "",
+  "type": "expression",
+  "letter": "W",
+  "auto": []
+ },
+ {
+  "id": 626,
+  "kilega": "Walumona i wasakanya lwoba",
+  "fr": "Le premier à voir les champignons est aussi le premier à les cueillir",
+  "sw": "Anayetangulia kuona uyoga ndiye anayechuma",
+  "en": "First to spot the mushrooms is first to harvest",
+  "note": "",
+  "proverb": "",
+  "type": "expression",
+  "letter": "W",
+  "auto": []
+ },
+ {
+  "id": 627,
+  "kilega": "Wambulisha bitu byani",
+  "fr": "Après avoir perdu mes biens, tu me critiques",
+  "sw": "Ukipoteza mali zangu, unanza kunishutumu",
+  "en": "After losing my goods, you start blaming me",
+  "note": "",
+  "proverb": "",
+  "type": "expression",
+  "letter": "W",
+  "auto": []
+ },
+ {
+  "id": 628,
+  "kilega": "Wamungyila aalya batingi",
+  "fr": "Une chose abandonnée sur la route sera à la merci des voyageurs",
+  "sw": "Kitu kilichoachwa njiani kitachukuliwa na wasafiri",
+  "en": "What is left on the road belongs to passersby",
+  "note": "",
+  "proverb": "",
+  "type": "expression",
+  "letter": "W",
+  "auto": []
+ },
+ {
+  "id": 629,
+  "kilega": "Wamusanza",
+  "fr": "Né en cours de route ou en voyage",
+  "sw": "Aliyezaliwa njiani au safarini",
+  "en": "Born during a journey",
+  "note": "",
+  "proverb": "",
+  "type": "nom",
+  "letter": "W",
+  "auto": []
+ },
+ {
+  "id": 630,
+  "kilega": "Wandjo",
+  "fr": "Nom lié au Bwami (Cfr Mubake)",
+  "sw": "Jina la bwami",
+  "en": "Name linked to Bwami initiation",
+  "note": "",
+  "proverb": "",
+  "type": "nom",
+  "letter": "W",
+  "auto": []
+ },
+ {
+  "id": 631,
+  "kilega": "Wangachumo alimwene mbuka(isi)",
+  "fr": "Celui qui dirige le village (le pays)",
+  "sw": "Mwenye kuongoza kijiji au nchi",
+  "en": "The one who governs the land",
+  "note": "",
+  "proverb": "",
+  "type": "expression",
+  "letter": "W",
+  "auto": []
+ },
+ {
+  "id": 632,
+  "kilega": "Wangalala ilema i’a mutu wakubaile nyumba amaano",
+  "fr": "C’est un idiot qui a construit sa maison à la bifurcation",
+  "sw": "Mpumbavu alijenga nyumba njiani",
+  "en": "A fool builds his house at the crossroads",
+  "note": "",
+  "proverb": "",
+  "type": "expression",
+  "letter": "W",
+  "auto": []
+ },
+ {
+  "id": 633,
+  "kilega": "Wangendo byawangendo wshiba messo",
+  "fr": "Le voyageur amasse des richesses",
+  "sw": "Msafiri hupata mali",
+  "en": "The traveler gathers wealth",
+  "note": "",
+  "proverb": "",
+  "type": "expression",
+  "letter": "W",
+  "auto": []
+ },
+ {
+  "id": 634,
+  "kilega": "Wanyakusi (kil. - ota)",
+  "fr": "Celui qui boit en amont ne sait pas ce qui se passe en aval",
+  "sw": "Anywaye juu hajui kinachotokea chini",
+  "en": "He who drinks upstream doesn’t know what happens downstream",
+  "note": "",
+  "proverb": "",
+  "type": "nom",
+  "letter": "W",
+  "auto": []
+ },
+ {
+  "id": 635,
+  "kilega": "Wapako",
+  "fr": "Celui qui boit en amont ne sait pas ce qui se passe en aval",
+  "sw": "Anywaye juu hajui kinachotokea chini",
+  "en": "He who drinks upstream doesn’t know what happens downstream",
+  "note": "",
+  "proverb": "",
+  "type": "nom",
+  "letter": "W",
+  "auto": []
+ },
+ {
+  "id": 636,
+  "kilega": "Wapao takeshealya (balya) wâke",
+  "fr": "Un querelleur ne satisfait pas les siens, il gaspille avec des étrangers",
+  "sw": "Mtu wa ubishi hafurahishi ndugu, anatumia kwamarafiki wa uongo",
+  "en": "A quarrelsome man neglects his kin and wastes on false friends",
+  "note": "",
+  "proverb": "",
+  "type": "expression",
+  "letter": "W",
+  "auto": []
+ },
+ {
+  "id": 637,
+  "kilega": "Wapawenge",
+  "fr": "Celui qui se vante ne partage pas avec ses frères",
+  "sw": "Mwenye kujisifu hagawanyi na ndugu zake",
+  "en": "The boastful one does not share with his kin",
+  "note": "",
+  "proverb": "",
+  "type": "nom",
+  "letter": "W",
+  "auto": []
+ },
+ {
+  "id": 638,
+  "kilega": "Washianga",
+  "fr": "Celui qui observe sans agir",
+  "sw": "Mwenye kuangalia bila kutenda",
+  "en": "One who watches but does not act",
+  "note": "",
+  "proverb": "",
+  "type": "nom",
+  "letter": "W",
+  "auto": []
+ },
+ {
+  "id": 639,
+  "kilega": "Wasimba",
+  "fr": "Les courageux / les forts",
+  "sw": "Wenye nguvu / mashujaa",
+  "en": "The brave ones",
+  "note": "",
+  "proverb": "",
+  "type": "nom",
+  "letter": "W",
+  "auto": []
+ },
+ {
+  "id": 640,
+  "kilega": "Wasolela",
+  "fr": "Ceux qui attendent / les patients",
+  "sw": "Wanaosubiri",
+  "en": "Those who wait patiently",
+  "note": "",
+  "proverb": "",
+  "type": "nom",
+  "letter": "W",
+  "auto": []
+ },
+ {
+  "id": 641,
+  "kilega": "Wasolu",
+  "fr": "Ceux qui sont silencieux / discrets",
+  "sw": "Wenye kimya",
+  "en": "The silent ones",
+  "note": "",
+  "proverb": "",
+  "type": "nom",
+  "letter": "W",
+  "auto": []
+ },
+ {
+  "id": 642,
+  "kilega": "Wasso",
+  "fr": "Tu donnes à boire à ton frère au cœur mauvais",
+  "sw": "Unamnywesha ndugu mwenye roho mbaya",
+  "en": "You give drink to a brother with a wicked heart",
+  "note": "",
+  "proverb": "",
+  "type": "nom",
+  "letter": "W",
+  "auto": []
+ },
+ {
+  "id": 643,
+  "kilega": "Watanga witangila miila indi",
+  "fr": "Le premier arrivé a choisi les queues courtes",
+  "sw": "Aliyetangulia alichagua mikia mifupi",
+  "en": "First to arrive picks the short tails",
+  "note": "",
+  "proverb": "",
+  "type": "expression",
+  "letter": "W",
+  "auto": []
+ },
+ {
+  "id": 644,
+  "kilega": "Watelaninwaali mutuwenena",
+  "fr": "Celui qui mérite",
+  "sw": "Mwenye kustahili",
+  "en": "The one who deserves",
+  "note": "",
+  "proverb": "",
+  "type": "nom",
+  "letter": "W",
+  "auto": []
+ },
+ {
+  "id": 645,
+  "kilega": "Watimbwamubale na mu i'ele",
+  "fr": "En cercle r l’anti lope jusqu’aux abois",
+  "sw": "Kuzunguka nakufuatilia mpakandani ya wavu",
+  "en": "Surrounding the antelope to exhaustion",
+  "note": "",
+  "proverb": "",
+  "type": "expression",
+  "letter": "W",
+  "auto": []
+ },
+ {
+  "id": 646,
+  "kilega": "Watingila muiwela i’a hulya hungi",
+  "fr": "Il remplace son frère décédé",
+  "sw": "Anamrithi ndugu aliyekufa",
+  "en": "He replaces his deceased brother",
+  "note": "",
+  "proverb": "",
+  "type": "expression",
+  "letter": "W",
+  "auto": []
+ },
+ {
+  "id": 647,
+  "kilega": "Watokya ali mutu wa ushabanâke",
+  "fr": "Celui qui fatigue ses frères",
+  "sw": "Mwenye kuchokesha nduguze",
+  "en": "One who wears out his brothers",
+  "note": "",
+  "proverb": "",
+  "type": "expression",
+  "letter": "W",
+  "auto": []
+ },
+ {
+  "id": 648,
+  "kilega": "Watua lûsu indiakâmbwa",
+  "fr": "Ne méprise pas le conseil des vieux",
+  "sw": "Usizarau shauri lawazee",
+  "en": "Do not despise elders’ advice",
+  "note": "",
+  "proverb": "",
+  "type": "expression",
+  "letter": "W",
+  "auto": []
+ },
+ {
+  "id": 649,
+  "kilega": "Watumina ali mutu wa kyenya batu",
+  "fr": "Celui qui opprime les gens",
+  "sw": "Mwenye kuwatesa watu",
+  "en": "One who oppresses others",
+  "note": "",
+  "proverb": "",
+  "type": "expression",
+  "letter": "W",
+  "auto": []
+ },
+ {
+  "id": 650,
+  "kilega": "Watuta-ubiwalinganyabiwalile na ise",
+  "fr": "Tu mal traites l’orphelin en oubliant ton amitié avec son père",
+  "sw": "Unatesa yatima nakusahau mema yababye",
+  "en": "You mistreat the orphan forgetting your bond with his father",
+  "note": "",
+  "proverb": "",
+  "type": "expression",
+  "letter": "W",
+  "auto": []
+ },
+ {
+  "id": 651,
+  "kilega": "Wauliila (waukyukila)",
+  "fr": "Celui qui te gronde te blesse moralement",
+  "sw": "Anayekukaripia anakukasirisha",
+  "en": "The one who rebukes you wounds you",
+  "note": "",
+  "proverb": "",
+  "type": "nom",
+  "letter": "W",
+  "auto": []
+ },
+ {
+  "id": 652,
+  "kilega": "Wenda namwana iutoshîwa",
+  "fr": "On interroge celui qui est parti avec l’enfant",
+  "sw": "Wanauliza aliyeenda na mtoto",
+  "en": "One questions the one who left with the child",
+  "note": "",
+  "proverb": "",
+  "type": "expression",
+  "letter": "W",
+  "auto": []
+ },
+ {
+  "id": 653,
+  "kilega": "Wendilungtau 'e bwoba",
+  "fr": "Qui voyage dansla forêt ne craint rien",
+  "sw": "Anayeenda porinihana woga",
+  "en": "He who travels the forest fears nothing",
+  "note": "",
+  "proverb": "",
+  "type": "expression",
+  "letter": "W",
+  "auto": []
+ },
+ {
+  "id": 654,
+  "kilega": "Wikonena alimutu wikonenabulalo",
+  "fr": "Celui qui détruit sa propre demeure",
+  "sw": "Mwenye kuharibumakao yake",
+  "en": "One who ruins his own dwelling",
+  "note": "",
+  "proverb": "",
+  "type": "expression",
+  "letter": "W",
+  "auto": []
+ },
+ {
+  "id": 655,
+  "kilega": "Wila",
+  "fr": "Amitié",
+  "sw": "Urafiki",
+  "en": "Friendship",
+  "note": "",
+  "proverb": "",
+  "type": "nom",
+  "letter": "W",
+  "auto": []
+ },
+ {
+  "id": 656,
+  "kilega": "Wilêla iweimwene",
+  "fr": "Celui qui se dorlote soi-même",
+  "sw": "Mwenye kujibembeleza",
+  "en": "One who pampers himself",
+  "note": "",
+  "proverb": "",
+  "type": "nom",
+  "letter": "W",
+  "auto": []
+ },
+ {
+  "id": 657,
+  "kilega": "Wilondja ubeimwene",
+  "fr": "Tu engendre s tes propres frères",
+  "sw": "Unajizalia nduguzako",
+  "en": "You beget your own brothers",
+  "note": "",
+  "proverb": "",
+  "type": "nom",
+  "letter": "W",
+  "auto": []
+ },
+ {
+  "id": 658,
+  "kilega": "Wimana",
+  "fr": "Nom lié à la descendance (cf. Bulambo)",
+  "sw": "Jina la ukoo /urithi",
+  "en": "Name linked to lineage",
+  "note": "",
+  "proverb": "",
+  "type": "nom",
+  "letter": "W",
+  "auto": []
+ },
+ {
+  "id": 659,
+  "kilega": "Wimba na nyumba tauu, ataka",
+  "fr": "Un trou qui suinte dans la toiture ne peut être bouché",
+  "sw": "Tundu ndani ya paa haliwezi kufungwa",
+  "en": "A leak in the roof cannot be sealed",
+  "note": "",
+  "proverb": "",
+  "type": "expression",
+  "letter": "W",
+  "auto": []
+ },
+ {
+  "id": 660,
+  "kilega": "Wimbilwa indi uukwa",
+  "fr": "L’arbre sur lequel est la cognée finira par tomber",
+  "sw": "Mti unaopigwa na shoka utaanguka",
+  "en": "The tree struck by the axe will fall",
+  "note": "",
+  "proverb": "",
+  "type": "expression",
+  "letter": "W",
+  "auto": []
+ },
+ {
+  "id": 661,
+  "kilega": "Wise ali mwana wa sokyi",
+  "fr": "Fils de ton père",
+  "sw": "Mtoto wa baba yako",
+  "en": "Son of your father",
+  "note": "",
+  "proverb": "",
+  "type": "expression",
+  "letter": "W",
+  "auto": []
+ },
+ {
+  "id": 662,
+  "kilega": "Wisoba (Cfr Tawamo)",
+  "fr": "Celui qui désorganise le voyage",
+  "sw": "Mwenye kuvuruga safari",
+  "en": "One who disrupts the journey",
+  "note": "",
+  "proverb": "",
+  "type": "nom",
+  "letter": "W",
+  "auto": []
+ },
+ {
+  "id": 663,
+  "kilega": "Witamulindi i wayaka lukendo",
+  "fr": "Celui qui désorganise le voyage",
+  "sw": "Anaye haribu safari",
+  "en": "One who ruins the journey",
+  "note": "",
+  "proverb": "",
+  "type": "expression",
+  "letter": "W",
+  "auto": []
+ },
+ {
+  "id": 664,
+  "kilega": "Witandayi angi wia",
+  "fr": "Mieux vaut faire le détour pourvu qu’on arrive",
+  "sw": "Heri kuzunguka kama utafika",
+  "en": "Better to take a detour and arrive",
+  "note": "",
+  "proverb": "",
+  "type": "expression",
+  "letter": "W",
+  "auto": []
+ },
+ {
+  "id": 665,
+  "kilega": "Witanene indi ausekwa",
+  "fr": "On demande à celui qui attrape un gros gibier",
+  "sw": "Wanaomba yule aliyewinda nyama kubwa",
+  "en": "One asks the one who caught the big game",
+  "note": "",
+  "proverb": "",
+  "type": "expression",
+  "letter": "W",
+  "auto": []
+ },
+ {
+  "id": 666,
+  "kilega": "Witangama i mushii’a ilongo",
+  "fr": "Qui tue le héros tue toute la famille",
+  "sw": "Anayeua shujaa anateketeza jamaa yote",
+  "en": "He who kills the hero destroys the whole family",
+  "note": "",
+  "proverb": "",
+  "type": "expression",
+  "letter": "W",
+  "auto": []
+ },
+ {
+  "id": 667,
+  "kilega": "Witangila iwea milayi",
+  "fr": "Le premier à arriver a porté de longues queues",
+  "sw": "Aliyefika kwanza amebeba mikia mirefu",
+  "en": "First to arrive carries long tails",
+  "note": "",
+  "proverb": "",
+  "type": "expression",
+  "letter": "W",
+  "auto": []
+ },
+ {
+  "id": 668,
+  "kilega": "Witula ali mutu waya u bubi",
+  "fr": "Celui qui se retire est souvent celui qui cache le mal",
+  "sw": "Mwenye kujitenga mara nyingi ndiye mwenye ubaya",
+  "en": "The one who withdraws often hides wrongdoing",
+  "note": "",
+  "proverb": "",
+  "type": "expression",
+  "letter": "W",
+  "auto": []
+ },
+ {
+  "id": 669,
+  "kilega": "Wituma ewimwène",
+  "fr": "Celui qui se sacrifie là où il y a la sanction",
+  "sw": "Yule anayejitolea mahali pa adhabu",
+  "en": "One who sacrifices himself where punishment awaits",
+  "note": "",
+  "proverb": "",
+  "type": "nom",
+  "letter": "W",
+  "auto": []
+ },
+ {
+  "id": 670,
+  "kilega": "Wiyalia mutende ushili na iundi",
+  "fr": "Nouveau initié sans guide",
+  "sw": "Mtahiriwa bila mwongozo",
+  "en": "Newly initiated without a guide",
+  "note": "",
+  "proverb": "",
+  "type": "expression",
+  "letter": "W",
+  "auto": []
+ },
+ {
+  "id": 671,
+  "kilega": "Wiyalika",
+  "fr": "Celui qui agit selon sa volonté sans consulter personne",
+  "sw": "Mwenye kufanya matakwa yake bila kuuliza wengine",
+  "en": "One who acts on his own will without consulting others",
+  "note": "",
+  "proverb": "",
+  "type": "nom",
+  "letter": "W",
+  "auto": []
+ },
+ {
+  "id": 672,
+  "kilega": "Yakashimba",
+  "fr": "Une cérémonie qui contourne finira par être célébrée",
+  "sw": "Siku kuu uliyoizunguka itasherekeywa",
+  "en": "A ceremony that is avoided will eventually be held",
+  "note": "",
+  "proverb": "",
+  "type": "nom",
+  "letter": "Y",
+  "auto": []
+ },
+ {
+  "id": 673,
+  "kilega": "Yamoneka",
+  "fr": "On chasse le gibier qu’on a vu",
+  "sw": "Nyama inayonekana ndiyo inawindwa",
+  "en": "One hunts the game that is seen",
+  "note": "",
+  "proverb": "",
+  "type": "nom",
+  "letter": "Y",
+  "auto": []
+ },
+ {
+  "id": 674,
+  "kilega": "Yandika",
+  "fr": "Un mort ne peut pas accuser un vivant",
+  "sw": "Aliyefariki hawezi kushitaki aliye hai",
+  "en": "The dead cannot accuse the living",
+  "note": "",
+  "proverb": "",
+  "type": "nom",
+  "letter": "Y",
+  "auto": []
+ },
+ {
+  "id": 675,
+  "kilega": "Yangilwa",
+  "fr": "Tu ne connaîtras jamais un complot tramé contre toi",
+  "sw": "Shauri wanayokuendea huwezi kuijua",
+  "en": "You will never know the plot against you",
+  "note": "",
+  "proverb": "",
+  "type": "nom",
+  "letter": "Y",
+  "auto": []
+ },
+ {
+  "id": 676,
+  "kilega": "Yango (Iyango lya bwami)",
+  "fr": "Morceau de bois enfoncé dans le sol au milieu du lubunga (symbole du pouvoir coutumier)",
+  "sw": "Kipande cha mti kilichochomekwa ardhini katikati ya baraza",
+  "en": "A piece of wood planted in the ground at the center of the council hut",
+  "note": "",
+  "proverb": "",
+  "type": "nom",
+  "letter": "Y",
+  "auto": []
+ },
+ {
+  "id": 677,
+  "kilega": "Zabakinga",
+  "fr": "Le secret des filles reste inconnu",
+  "sw": "Siri ya binti haijulikani",
+  "en": "The secret of girls remains unknown",
+  "note": "",
+  "proverb": "",
+  "type": "nom",
+  "letter": "Z",
+  "auto": []
+ },
+ {
+  "id": 678,
+  "kilega": "Zakalamo (Shaalamo)",
+  "fr": "La vie en plénitude. Le propriétaire de la",
+  "sw": "Mwenyezi wa maisha",
+  "en": "Fullness of life. The owner of life",
+  "note": "",
+  "proverb": "",
+  "type": "nom",
+  "letter": "Z",
+  "auto": []
+ },
+ {
+  "id": 679,
+  "kilega": "Zakamwilo",
+  "fr": "La chose du village",
+  "sw": "Kitu cha nyumbani",
+  "en": "The thing of the village",
+  "note": "",
+  "proverb": "",
+  "type": "nom",
+  "letter": "Z",
+  "auto": []
+ },
+ {
+  "id": 680,
+  "kilega": "Zamukulu",
+  "fr": "Dans le jeu, le vieux fait un détour mais finit par remporter",
+  "sw": "Katika mchezo, mzee huzunguka lakini hushinda",
+  "en": "In the game, the elder circles around but wins",
+  "note": "",
+  "proverb": "",
+  "type": "nom",
+  "letter": "Z",
+  "auto": []
+ }
+]
